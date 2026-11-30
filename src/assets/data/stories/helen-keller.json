@@ -2,14 +2,14 @@
   "id": 9,
   "slug": "helen-keller",
   "slugKey": "stories/helen-keller",
-  "title": "The Deaf-Blind Girl Who Learned the World Has No Walls",
+  "title": "The Girl Who Learned That Everything Had a Name",
   "personName": "Helen Keller",
   "person": {
     "name": "Helen Keller",
     "gender": "female",
     "bornLabel": "1880–1968"
   },
-  "shortDescription": "Struck deaf and blind by an illness before her second birthday, Helen Keller learned to read, write, and speak through the patient hands of Anne Sullivan — then became an author, a socialist, a co-founder of the American Civil Liberties Union, and a voice for the disabled recognized across the world.",
+  "shortDescription": "A girl in Alabama lost her sight and hearing at nineteen months. A teacher spelled words into her hand. She went to college, wrote books, and spent her life speaking for others.",
   "country": "United States",
   "state": "Alabama",
   "city": "Tuscumbia",
@@ -21,116 +21,236 @@
   ],
   "birthYear": 1880,
   "deathYear": 1968,
-  "storyDate": "1887",
+  "storyDate": "1880–1968",
   "heroImage": "assets/images/stories/helen-keller/hero.jpg",
-  "introduction": "On a hot Alabama June morning in 1887, a seven-year-old girl who could neither see nor hear stood at a water pump while her new teacher spelled letters into one of her hands. When at last the girl understood that the cold thing running over her fingers had a name — w-a-t-e-r — she later wrote, 'the mystery of language was revealed to me. I knew then that w-a-t-e-r meant the wonderful cool something that was flowing over my hand.' That single moment set her free. Twenty-two years later Helen Keller would graduate from Radcliffe with high honours, and forty years after that she would stand beside the leaders of the 20th century as one of the most famous women alive. This is the story of how a girl locked in silence and darkness used her hands to pull the whole world in.",
+  "introduction": "For five years, Helen Keller lived in a house full of words she could not reach. She could not see the faces that spoke them. She could not hear the voices. When she wanted bread, she pushed. When she wanted someone to come, she pulled. Then a young teacher came to Alabama and put one of Helen's hands under a water pump. One afternoon, water ran over her fingers and five letters were spelled into her palm. In that moment the world got a name. Helen went on to college, wrote books, and spoke for people other people had counted out. This is how it happened.",
   "chapters": [
     {
-      "heading": "A fever in the Alabama spring",
+      "heading": "The house went quiet",
       "paragraphs": [
-        "Helen Adams Keller was born on 27 June 1880 in Tuscumbia, a small town in northwestern Alabama, on the plantation estate her grandfather had called Ivy Green. Her father, Arthur Keller, was a former Confederate captain and a newspaper editor; her mother, Kate Adams Keller, came from a prominent Memphis family descended from Alexander Spottswood, one of twenty-one original signers of the Declaration of Independence. The family was comfortable, the household large, and the baby, her father recalled, was 'a good healthy child.' Then, when Helen was nineteen months old, in February 1882, she was struck by an illness her family called 'an acute congestion of the stomach and brain' — what doctors at the time variously called brain fever, and what modern medicine has since argued was probably scarlet fever or, more likely, meningitis. Whatever its name, the fever was brutal, and when it passed, it had stolen both her sight and her hearing.",
-        "The brightest memories of that first year and a half remained to her only as images she could never attach to sound or color — a rose arbour, a porch, the scent of the honeysuckle that climbed it. For the next five years Helen lived in a dark, silent world she could not explain to anyone, and that no one could explain to her. She devised a vocabulary of her own: a nod meant yes, a shake meant no, a pull meant come, a push meant go. She learned to distinguish people by the way they walked and the feel of their hands dropped her bread-and-butter and cloth napkins went rightly to whoever was holding them. But frustration grew with her, and with it a fury her family could no longer manage. By the age of six she had pushed her baby sister's cradle over; she pitched tantrums that emptied rooms; she hurled herself at doors. Her parents, heartsick and out of answers, began to fear their daughter was beyond all help. In 1886 her mother, who had read a travel account by Charles Dickens about a deaf-blind girl in Boston, took her to see an eye specialist; he sent them to Alexander Graham Bell in Washington. Bell — himself the son of a deaf mother — told them to write to the Perkins Institution for the Blind in Boston, where a teacher named Anne Sullivan was being sought to come and work with their daughter. It was the letter that would change everything."
+        "Helen Adams Keller was born on 27 June 1880 at Ivy Green, a white house in Tuscumbia, Alabama. Her father, Arthur Henley Keller, had been an officer in the Confederate army, the army of the southern states in the American Civil War. After the war he edited the local newspaper, the North Alabamian. Her mother, Kate Adams Keller, came from a family in Memphis. The house was full of papers and talk. The baby was healthy. Then, in February 1882, when Helen was nineteen months old, a fever struck her. Her family called it brain fever. Doctors now think it may have been scarlet fever or meningitis, an infection around the brain and spinal cord. No one ever knew for certain. When the fever passed, Helen could no longer see or hear.",
+        "Those years passed in a dark, silent world. She made her own signs. A nod meant yes. A shake of the head meant no. A pull meant come. A push meant go. She knew people by the way they walked and by the feel of their hands. But she could not ask a question, and she could not learn from an answer. Anger grew with her. Meals often ended in a storm. She threw herself about a room when she could not make herself understood. Her parents watched a bright child turn into a wild one, with no way to reach her.",
+        "They refused to stop trying. Her mother had read Charles Dickens's account of Laura Bridgman, a girl in Boston who was also deaf and blind and had been taught to read. If Laura could learn, perhaps Helen could too. In the summer of 1886 they travelled to Washington to see Alexander Graham Bell, the man who had invented the telephone and was teaching deaf children. Bell could not give Helen back her sight or hearing. He told them about a school in Boston for children who could not see: the Perkins Institution for the Blind. In the months that followed, Helen's father wrote to the school's director, Michael Anagnos, and asked for a teacher. Anagnos chose one of his best students, a twenty-year-old woman named Anne Sullivan. The letter went across the country. A life was about to change on both sides of it."
       ]
     },
     {
-      "heading": "The miracle worker at the pump",
+      "heading": "A teacher who knew the dark",
       "paragraphs": [
-        "Anne Sullivan came to Tuscumbia on 3 March 1887, her twentieth birthday, a young woman barely out of the Perkins Institution herself — half-blind, orphaned, and raised in a Massachusetts poorhouse — who understood deprivation from the inside. Her first task was daunting even to her: Helen, now nearly seven, was a wild, unbroken child who had never been taught that a thing could have a name. Sullivan's first letters were interrupts.fragments, she began to form whole sentences; she did it at the old water-pump at Ivy Green, where Sullivan pumped the water over one of her hands while spelling into the other. 'W-a-t-e-r,' she spelled again and again, and Helen later wrote that suddenly 'the mystery of language was revealed to me... that w-a-t-e-r meant the wonderful cool something that was flowing over my hand.' In that single afternoon the world broke open. By nightfall she had learned thirty words; within months she was writing letters; by the spring of 1888 she was reading kindergarten books in raised print, telling her teacher on the first day of school, 'now I can read myself.' Sullivan was seventeen years older in wisdom than in age, and Helen would call the day she arrived 'my soul's birthday.'"
+        "Anne Mansfield Sullivan arrived at Ivy Green on 3 March 1887. She was only fourteen years older than Helen, and almost blind herself. She was the daughter of poor Irish immigrants. At ten she had been sent to the Tewksbury almshouse, a home for people with no money, and she lived there for four years. At fourteen she went to the Perkins school to train as a teacher. A disease had scarred her eyes; several operations had given her back enough sight to read a little. She knew what it meant to be poor, and what it meant to have a body that did not work as other people's bodies did.",
+        "The first weeks were hard. Helen hit her, pinched her, and kicked her. Anne did not pity the child, and she did not give in to her. Within a week she asked the Kellers if she and Helen could move into a small cottage on the grounds, away from the rest of the household. There she taught Helen to comb her hair, wash her hands, and button her boots before she tried to teach her words. In a letter to a friend she gave the reason: 'obedience is the gateway through which knowledge, yes, and love, too, enter the mind of the child.' It was a hard choice. It made room for everything that followed.",
+        "Helen later called the day Anne arrived the birthday of her soul. Nothing about the house had changed that morning. A stranger had stepped off the train, and she had stayed."
+      ],
+      "media": {
+        "src": "assets/images/stories/helen-keller/helen-and-sullivan-1897.jpg",
+        "alt": "Helen Keller sitting beside her teacher Anne Sullivan, photographed in 1897",
+        "caption": "Helen Keller and Anne Sullivan, photographed in 1897, ten years after they first met.",
+        "credit": "Library of Congress · Public domain"
+      }
+    },
+    {
+      "heading": "Five letters at the pump",
+      "paragraphs": [
+        "On 5 April 1887, less than a month after Anne arrived, the two were at the pump outside the cottage. Helen was confused. She used the same sign for a mug and for milk, and another sign for the act of drinking. She pointed and patted Anne's hand, her way of asking for a word. Anne put Helen's hand under the spout. As cold water ran over it, she spelled w-a-t-e-r into the other hand, first slowly, then quickly. Again and again she spelled it.",
+        "Helen later wrote what happened next. 'Suddenly I felt a misty consciousness as of something forgotten — a thrill of returning thought; and somehow the mystery of language was revealed to me. I knew then that w-a-t-e-r meant the wonderful cool something that was flowing over my hand.' She turned and touched the earth, demanding its name. By nightfall she had learned thirty words. Six days before her seventh birthday she wrote a page of them by hand: cold, catch, latch, doll, good-by. The letters were crooked, but the words were hers.",
+        "Anne had not forced knowledge into Helen. She had waited at the pump until Helen saw what the letters were for. Everything after that grew out of one afternoon."
       ]
     },
     {
-      "heading": "Perkins, Radcliffe, and a degree no one had ever seen",
+      "heading": "The story that was not her own",
       "paragraphs": [
-        "In May 1888, Helen went north with Sullivan to the Perkins Institution in Boston, entering the very school whose name had first been whispered in Alabama. She learned to read and write braille, to do mathematics, and her strange, luminous progress made her a small celebrity in the city's newspapers. But Sullivan was determined she would have an ordinary education, and so the two went on to the Wright-Humason School in New York and later to the Cambridge School for Young Ladies, preparing for college entrance. In the autumn of 1900 Helen entered Radcliffe College, and in 1904 she graduated cum laude — the first deaf-blind person ever to earn a bachelor of arts degree. Every lecture was spelled into her hand, line by line, hour by hour, by Sullivan, whom Helen called her 'other self'; every book was read in braille or spelled aloud; every exam was written by hand at twice the wearier length. It was, Helen said, 'the hardest task I ever had to do in my life.' But she finished it, and Radcliffe's Latin, Greek, philosophy, and economy — and in days when the two of them often worked sixteen hours — she wrote the memoir that would open the world."
+        "In May 1888 Helen went north with Anne to the Perkins Institution in Boston, the school whose name her father had written to a year before. On the way they stopped in Washington. They visited Alexander Graham Bell again, and Helen met President Grover Cleveland at the White House. In the autumn of 1889 they returned to Perkins, where Helen was treated as a guest rather than a pupil. She learned braille, a system of raised dots read with the fingertips. In the winters she studied at Perkins. In 1894 she went to the Wright-Humason School in New York to work on her speech. Sarah Fuller, a teacher in Boston, had begun that work with her. Helen learned to read a speaker's lips by laying her fingers on the lips and throat. The work was slow, and she kept at it for years.",
+        "Then came the wound. In the autumn of 1891, eleven-year-old Helen wrote a story called The Frost King as a birthday present for Michael Anagnos, the director of Perkins. He liked it so much that he printed it in the school's magazine. A reader soon wrote to say that the tale was almost the same as The Frost Fairies, by Margaret T. Canby, in a book called Birdie and His Friends. Someone had read that book to Helen years before. She had remembered it without knowing she had. Her story was called plagiarism, which means using another writer's words as your own.",
+        "A committee questioned Helen for two hours while Anne was sent out of the room. The vote was tied, and Anagnos had to decide. Helen's own account of that winter is plain: 'Books lost their charm for me.' Long after, when she wrote a letter even to her mother, she would spell the sentences again and again to make sure she had not read them in a book. Anne kept urging her to write. In time Helen came back to Perkins as a friend."
       ]
     },
     {
-      "heading": "An author, a socialist, and a radical for the disabled",
+      "heading": "A degree spelled into her hand",
       "paragraphs": [
-        "In 1903, a year before her degree, Radcliffe had published 'The Story of My Life,' her autobiography, which became a worldwide bestseller and was translated into dozens of languages; it was serialized in Ladies' Home Journal and made her famous before she was twenty-five. Sullivan 'edited her journal' — the two worked hand in hand on every page. From 1915 Helen lectured across the United States, barnstorming the country, and by 1916 she had become a crusader for public causes far beyond her own story. She joined the Industrial Workers of the World; she became a socialist, publicly and unapologetically, writing, 'I have always believed that the most terrible and terrible evils are poverty.' Forced by her reading of the Marxist classics she answered, 'I am a socialist because I believe... the great masses of the people are kept in poverty.' In 1920 she co-founded the American Civil Liberties Unionarena; through 1927 she joined the eight-year campaign to raise money (and public alarm) for an agency to rehabilitate blinded soldiers of both the great wars, and for the first time in history she publicly urged the public to think of disability not as shame but as a challenge to the imagination."
+        "Helen had said as a girl that she would go to college. Her father died in 1896, and she went on preparing at the Cambridge School for Young Ladies in Massachusetts. In 1899 she received her certificate for Radcliffe College, the women's college later joined to Harvard. She entered in September 1900. Every lecture was spelled into her hand by Anne, hour after hour. Books had to be read in braille or spelled out as well. Anne's eyes suffered for it. The work was slow and tiring, and it was shared. The American Foundation for the Blind later put it simply: the achievement was as much Anne's as Helen's.",
+        "While still a student, Helen wrote The Story of My Life. It appeared first in Ladies' Home Journal in 1902 and as a book in 1903, with John Albert Macy helping to edit it. Readers bought it, and it was later translated into fifty languages. On 28 June 1904 she graduated cum laude, meaning with honours, the first deaf-blind person to earn a university degree. She was twenty-four. In 1908 she published The World I Live In, a book about the life she felt through touch, smell and memory.",
+        "The page she had filled at seven with crooked words had become a book that the world read."
+      ],
+      "media": {
+        "src": "assets/images/stories/helen-keller/reading-braille-1907.jpg",
+        "alt": "Helen Keller reading a braille book, photographed around 1907",
+        "caption": "Helen Keller reading braille, photographed around 1907. She read with her fingertips.",
+        "credit": "Library of Congress · Public domain"
+      }
+    },
+    {
+      "heading": "A mind of her own",
+      "paragraphs": [
+        "Anne married John Macy in 1905, and Helen lived with them in Wrentham, Massachusetts. Macy was a writer and a socialist, a believer that wealth should be shared more evenly. Helen read widely, including books on economics, in braille. In 1909 she joined the Socialist Party of Massachusetts and spoke for women's right to vote. She did not keep her ideas private. In 1913 she began a career of public lectures that lasted for decades, with Anne or another interpreter repeating her words to the audience.",
+        "In 1916 she made a choice her family would not allow. Peter Fagan, who worked with John Macy, asked her to marry him. They took out a licence in Boston. Helen's mother forced her to give up the engagement in public. Helen was sent away to Montgomery, Alabama, while Anne and Polly Thomson, a young Scotswoman who had joined the household in 1914, went away to rest. The licence was real, and so was the loss.",
+        "She turned again to work. Helen wrote and spoke for the Industrial Workers of the World, a labour union, and defended workers who were arrested. In a newspaper article she explained her socialism: 'I am a socialist because I believe that socialism will solve the misery of the world — give work to the man who is hungry and idle and at least give to little children the right to be born free.' Money was short. In 1920 Helen and Anne joined a vaudeville circuit, the travelling stage shows that were popular at the time. Their act lasted twenty minutes. Anne told the crowd how a word spelled into a hand had reached Helen. Then Helen spoke a few lines herself. Every word was a battle, but she would not stop. In that short stage speech she said: 'We live by each other and for each other. Alone we can do so little; together we can do so much.'",
+        "Her mother, Kate, died in 1921. Helen kept speaking. In 1925 she stood before a convention of Lions Clubs and asked the members to become 'Knights of the Blind,' people who would help those who could not see. In 1930 she made her first trip abroad, to Scotland, Ireland and England. In 1931 she took part in the first World Council for the Blind. When Nazi students burned books in Germany in 1933, they burned hers too. She answered with a protest published in the New York Times. From 1943 she visited American soldiers blinded in the Second World War, going from hospital to hospital. She called those visits 'the crowning experience of my life.' The child once shut away in a quiet room now sat at the bedsides of other people who had lost their sight."
       ]
     },
     {
-      "heading": "Hands that traveled the world",
+      "heading": "Two dogs from Japan",
       "paragraphs": [
-        "By the 1930s Helen Keller had become one of the most famous women on earth, and she used that fame with both hands. She toured thirty-nine countries, meeting monarchs, presidents, premiers, and heads of state from Japan to the Middle East to Africa, everywhere teaching officials that a body without sight and hearing still held a full mind and a full life. In 1937 she sailed to Japan, a country she adored and whose language she partly learned, and while there the Japanese people presented her with their most honored gift — a beloved dog of the Akita breed, whose story would later be entwined with hers. She also campaigned relentlessly against the causes of blindness itself: she lobbied for better sewage, health, and sanitation in the world's poor, arguing that most blindness was preventable, and she raised the money and the will for schools, homes, and workshops for the blind in country after country. Her fame, she insisted throughout her life, belonged not to her but to the idea that 'a person can be blind and deaf and still be a complete human being.'"
-      ]
+        "When the First World War blinded soldiers, Helen helped start a fund for them in 1915. That group grew into Helen Keller International. In 1920 she helped found the American Civil Liberties Union with Roger Nash Baldwin and others, a group that defends people's rights. From 1924 she worked for the American Foundation for the Blind. She travelled to nearly forty countries on five continents. She talked to world leaders, but her message was ordinary: much blindness could have been prevented, and blind people could live full lives if they had schools and work.",
+        "In 1937 she sailed to Japan. There she heard the story of Hachiko, an Akita dog who had waited at Shibuya station for a master who never came back. Hachiko had died in 1935. Helen said she would like an Akita of her own. Before she left, Japanese hosts gave her a puppy named Kamikaze-go. She called the breed 'angels in fur — gentle, companionable and trusty.' The puppy died of distemper, a deadly dog illness, at seven and a half months. Later the Japanese government sent Kamikaze's brother, Kenzan-go. Helen called him Go-Go. He slept at the foot of her bed on his first night in her house.",
+        "Photographs of Helen with the big cream-and-brown dog appeared in newspapers across America. Other people wanted Akitas too. Two dogs, given to a woman who could not see them, brought the breed to the United States."
+      ],
+      "media": {
+        "src": "assets/images/stories/helen-keller/akita-kenzan-go.jpg",
+        "alt": "Helen Keller with her Akita dog Kenzan-Go",
+        "caption": "Helen Keller with Kenzan-Go, the Akita sent to her from Japan after Kamikaze died.",
+        "credit": "Public domain via Wikimedia Commons"
+      }
     },
     {
-      "heading": "The Akita dog who became her own story",
+      "heading": "What the hands left behind",
       "paragraphs": [
-        "In 1937, when Helen Keller visited Japan, she asked to meet Hachiko, the famous akita who had waited, dead at the door of Shibuya station in 1935, for his master for nine years. Japanese schoolchildren, moved by her warmth and by her work, gave her a gift: an Akita puppy named Kenzan-Go. Keller named him after her host city Kenzan? — and took him home, telling reporters, 'ochinated in the Akita.' She was the first American to own an Akita, and the breed's journey westward begins, in every history, with her. On returning to the United States with Kenzan-Go, she wrote, 'He is my dog and longs to be with me.' The photograph taken with her dog — Helen Keller in a long dark coat, her hand on the great cream-and-brown dog's head — became one of the most-reproduced images of her final years, and the Akita breed's clubs now number Keller among their founding patrons. Her story and the loyal dog's crossed, each ke kanji her own epilogue."
-      ]
-    },
-    {
-      "heading": "A life that outran the walls",
-      "paragraphs": [
-        "Helen Keller's later decades were a long, disciplined ministry to a single idea: that 'a person is not what she cannot do but what she can.' She wrote fourteen books, including 'Out of the Dark,' 'Midstream: My Later Life,' and 'Teacher,' her memoir of Anne Sullivan. She lectured with Sullivan and, after Sullivan's death in 1936, with Polly Thomson, who had been her interpreter for a decade; when Thomson died in 1960, Winnie Corbally carried on. She met every American president of her lifetime, from Grover Cleveland to John F. Kennedy; she sang in sacred concerts; she wrote to, visited, and was decorated by governments the world overges. In 1964 President Johnson awarded her the Presidential Medal of Freedom, and on 14 September of that year she spoke to an audience that had once been told she could never speak at all. She died peacefully in her sleep at Easton, Connecticut, on 1 June 1968, at the age of eighty-seven, having seen the rise of the airplane, the bomb, and the civil-rights movement, and having outlived the silence that had once swallowed her."
-      ]
-    },
-    {
-      "heading": "What her hands left behind",
-      "paragraphs": [
-        "What Helen Keller proved, in the end, was not that she was extraordinary but that the human mind was roomier than anyone had believed. Her tombstone at the National Cathedral in Washington carries the simple words she chose for herself, and her birthplace Ivy Green in Alabama operates today as a museum and an education center. The American Civil Liberties Union she co-founded remains a pillar of civil liberties law. Her papers, her letters, and her medals rest in the Library of Congress and at Perkins, where a blind and deaf girl once learned that 'w-a-t-e-r' meant something real. She gave the deaf and blind of her era their first argument that they were citizens, that they could own a profession, a language, and a life. 'Alone we can do so little,' she wrote; 'together we can do so much.' She opened a world that had no room for her by insisting, through eighty-seven years, that its walls were made of other people's fear — and that fear she spent her whole life teaching the world to dismantle."
+        "Anne Sullivan died on 20 October 1936, with Helen holding her hand. Polly Thomson, who had joined the household in 1914, took over the work of interpreting. She stayed with Helen for forty-six years. In 1939 the household moved to Arcan Ridge in Connecticut. In October 1946 Helen and Polly began a world tour to speak about blindness. A month later a fire destroyed Arcan Ridge, and almost everything in it was lost. A copy was built on the same spot in 1947. In 1948, on a trip to Australia and New Zealand, Polly had a stroke in Japan, and the rest of the tour was cancelled. Helen kept working. A film about her life, The Unconquered, was released in 1953 and later won an Academy Award. In June 1955 Harvard gave her an honorary degree, the first given to a woman there. The same year she published Teacher, a book about Anne. In 1956 she returned to Perkins for the dedication of the Keller-Macy Cottage. It was an end to the quarrel that had begun with the Frost King story. William Gibson's play The Miracle Worker, about her childhood with Anne, reached television and then Broadway in 1956 and 1957.",
+        "Polly died on 20 March 1960. Winnie Corbally, a nurse first hired to care for Polly, stayed on as Helen's companion. In April 1961 she called on President John F. Kennedy at the White House. She had met every American president since Grover Cleveland. Later that year she had a stroke and stopped travelling. In September 1964 President Lyndon Johnson gave her the Presidential Medal of Freedom, the highest honour the United States gives to a civilian. She was too ill to go to the ceremony.",
+        "Helen Keller died in her sleep on 1 June 1968, a few weeks before her eighty-eighth birthday. More than a thousand people came to her funeral at the National Cathedral in Washington. The choir of the Perkins School sang. Her ashes were placed beside Anne's and Polly's in the cathedral chapel. Three women who had spent their lives side by side were together still."
       ]
     }
   ],
   "sources": [
     {
-      "title": "Library of Congress – Helen Keller Papers / PPOC",
-      "publisher": "Wikimedia Commons",
-      "url": "https://www.loc.gov/collections/helen-keller-digital-collection/",
-      "publishedDate": "",
-      "note": "Hero portrait source; restored LoC reproduction."
+      "title": "Biography and Chronology of Helen Keller",
+      "publisher": "American Foundation for the Blind",
+      "url": "https://www.afb.org/about-afb/history/helen-keller/biography-and-chronology/biography",
+      "publishedDate": "2025"
     },
     {
-      "title": "Library of Congress PPOC – Helen Keller circa 1920",
-      "publisher": "Wikimedia Commons",
-      "url": "https://www.loc.gov/resource/cph.3a02752/",
-      "publishedDate": "",
-      "note": "Original of the 1920 Los Angeles Times portrait used as hero image."
+      "title": "Chronology of Helen Keller's Life",
+      "publisher": "American Foundation for the Blind",
+      "url": "https://afb.org/about-afb/history/helen-keller/biography-and-chronology/chronology",
+      "publishedDate": "2025"
     },
     {
-      "title": "Commons – Helen Keller with her Akita Kenzan-Go",
-      "publisher": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Helen_Keller_with_her_Akita_Kenzan-Go.jpg",
-      "publishedDate": "",
-      "note": "Public-domain photograph credited via Commons; dog chapter illustration."
+      "title": "Helen Keller Quotes on Progress — includes the vaudeville stage speech",
+      "publisher": "American Foundation for the Blind",
+      "url": "https://afb.org/about-afb/history/helen-keller/quotes/helen-keller-quotes-progress",
+      "publishedDate": "2025"
     },
     {
-      "title": "Perkins School for the Blind – Helen Keller Archive",
-      "publisher": "Wikimedia Commons",
-      "url": "https://www.perkins.org/helen-keller-archive/",
-      "publishedDate": "",
-      "note": "Biographical facts, Sullivan letters, education history."
+      "title": "Teaching Helen — Anne Sullivan's own account of the water pump",
+      "publisher": "American Foundation for the Blind",
+      "url": "https://afb.org/about-afb/history/online-museums/anne-sullivan-miracle-worker/anne-teacher/teaching-helen",
+      "publishedDate": "2025"
     },
     {
-      "title": "American Foundation for the Blind – Helen Keller Biography",
-      "publisher": "Wikimedia Commons",
-      "url": "https://www.afb.org/about-afb/history/helen-keller/biography-and-chronology",
-      "publishedDate": "",
-      "note": "Life chronology, advocacy, causes."
+      "title": "The Frost King incident",
+      "publisher": "Perkins School for the Blind",
+      "url": "https://www.perkins.org/the-frost-king-incident",
+      "publishedDate": "2019"
     },
     {
-      "title": "American Civil Liberties Union – History",
-      "publisher": "Wikimedia Commons",
-      "url": "https://www.aclu.org/about/history",
-      "publishedDate": "",
-      "note": "Keller as a founding member of the ACLU in 1920."
+      "title": "Helen Keller — biography and the full water quote",
+      "publisher": "Perkins School for the Blind",
+      "url": "https://www.perkins.org/helen-keller",
+      "publishedDate": "2014"
+    },
+    {
+      "title": "Polly Thomson, The Third Musketeer",
+      "publisher": "Perkins School for the Blind",
+      "url": "https://www.perkins.org/the-third-musketeer",
+      "publishedDate": "2019"
+    },
+    {
+      "title": "Helen Keller, advocate and traveler — presidents she met",
+      "publisher": "Perkins School for the Blind",
+      "url": "https://www.perkins.org/helen-keller-advocate-and-traveler",
+      "publishedDate": "2015"
+    },
+    {
+      "title": "Helen Keller timeline — Oscar, JFK visit and funeral choir",
+      "publisher": "Perkins School for the Blind",
+      "url": "https://www.perkins.org/resource/helen-keller-timeline",
+      "publishedDate": "2020"
+    },
+    {
+      "title": "The Story of My Life by Helen Keller",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/2397/2397-h/2397-h.htm",
+      "publishedDate": "1903"
+    },
+    {
+      "title": "Helen Keller — Biography, Education and Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Helen-Keller",
+      "publishedDate": "2026"
+    },
+    {
+      "title": "Helen Keller — biography and chronology",
+      "publisher": "National Women's History Museum",
+      "url": "https://www.womenshistory.org/education-resources/biographies/helen-keller",
+      "publishedDate": "2015"
+    },
+    {
+      "title": "Helen Keller — socialist writing and the 1933 book burning",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/helen-keller",
+      "publishedDate": "2025"
+    },
+    {
+      "title": "Helen Keller: Her Socialist Years — Writings and Speeches",
+      "publisher": "Internet Archive / International Publishers",
+      "url": "https://archive.org/stream/helenkellerherso00hele/helenkellerherso00hele_djvu.txt",
+      "publishedDate": "1967"
+    },
+    {
+      "title": "Helen Keller, Accomplished and Inspirational Icon, Was a Lifelong Dog Lover",
+      "publisher": "American Kennel Club",
+      "url": "https://www.akc.org/expert-advice/dog-breeds/helen-keller-was-a-true-dog-lover/",
+      "publishedDate": "2024"
+    },
+    {
+      "title": "Helen Keller — Akita Club of America",
+      "publisher": "Akita Club of America",
+      "url": "https://www.akitaclub.org/helen-keller/",
+      "publishedDate": "2017"
+    },
+    {
+      "title": "Helen Keller — National Park Service biography",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/people/helen-keller.htm",
+      "publishedDate": "2020"
+    },
+    {
+      "title": "Helen Keller's Life and Legacy",
+      "publisher": "Helen Keller International",
+      "url": "https://helenkellerintl.org/who-we-are/helen-keller",
+      "publishedDate": "2023"
+    },
+    {
+      "title": "Helen Keller, 1880–1968, LCCN2002706660 — hero portrait",
+      "publisher": "Library of Congress via Wikimedia Commons · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Helen_Keller,_1880-1968_LCCN2002706660.jpg"
+    },
+    {
+      "title": "Helen Keller and Anne Sullivan, 1897, LCCN2004672077",
+      "publisher": "Library of Congress via Wikimedia Commons · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Helen_Keller_and_Anne_Sullivan_LCCN2004672077.jpg"
+    },
+    {
+      "title": "Helen Keller reading braille, circa 1907",
+      "publisher": "Library of Congress via Wikimedia Commons · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Helen_Keller15.jpg"
+    },
+    {
+      "title": "Helen Keller with her Akita Kenzan-Go",
+      "publisher": "Wikimedia Commons · Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Helen_Keller_with_her_Akita_Kenzan-Go.jpg"
     }
   ],
   "tags": [
     "helen-keller",
     "disability",
-    "blind",
-    "deaf",
+    "deafblind",
     "anne-sullivan",
+    "braille",
     "akita",
     "tuscumbia",
     "american-civil-liberties-union"
   ],
   "verified": true,
-  "verifiedAt": "2026-09-14",
+  "verifiedAt": "2026-11-30",
   "media": [
     {
       "src": "assets/images/stories/helen-keller/hero.jpg",
@@ -139,9 +259,21 @@
       "credit": "LoC · Public domain (hist. env. restored)"
     },
     {
+      "src": "assets/images/stories/helen-keller/helen-and-sullivan-1897.jpg",
+      "alt": "Helen Keller sitting beside her teacher Anne Sullivan, photographed in 1897",
+      "caption": "Helen Keller and Anne Sullivan, photographed in 1897, ten years after they first met.",
+      "credit": "Library of Congress · Public domain"
+    },
+    {
+      "src": "assets/images/stories/helen-keller/reading-braille-1907.jpg",
+      "alt": "Helen Keller reading a braille book, photographed around 1907",
+      "caption": "Helen Keller reading braille, photographed around 1907. She read with her fingertips.",
+      "credit": "Library of Congress · Public domain"
+    },
+    {
       "src": "assets/images/stories/helen-keller/akita-kenzan-go.jpg",
       "alt": "Helen Keller with her Akita dog Kenzan-Go",
-      "caption": "Helen Keller with her Akita Kenzan-Go, the dog gifted to her by Japanese schoolchildren in 1937.",
+      "caption": "Helen Keller with Kenzan-Go, the Akita sent to her from Japan after Kamikaze died.",
       "credit": "Public domain via Wikimedia Commons"
     }
   ]
