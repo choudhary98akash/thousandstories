@@ -129,6 +129,24 @@ before a story is handed over — not only when the user asks again.
 - **Check before handover.** Run this pass on every new story, and on any story
   that is rewritten. A factually correct but hard-to-read draft is not done.
 
+### Post-write read and double fact-check — non-negotiable user rule (2026-11-30)
+
+The user found repeated passages and a wrong parent in the J. K. Rowling story
+after it had already been committed. This pass is mandatory for every story,
+before handover and before commit, not only when the user asks again.
+
+- Read the whole story from the introduction to the last paragraph in one pass.
+  Compare chapters against each other, not just inside each chapter.
+- Remove near-duplicate beats: the same event told twice (two versions of a
+  publisher handing a manuscript to a child, two versions of an American book
+  deal), the same detail repeated across paragraphs (a suitcase of chapters,
+  a sleeping baby), and closing paragraphs that restate the previous one.
+- Check every family or working relationship against at least two independent
+  sources when names are similar or roles overlap. State the relationship once,
+  with the correct name, so the reader never sees two competing versions.
+- Add the source that settles the confusion to `sources[]`.
+- If a story is revised later, repeat the whole pass before committing again.
+
 ## Daily input format
 ```
 HOOK (~100 words): <the opening hook to be refined, or a seed for it>
@@ -203,6 +221,10 @@ memory file so it is never resurrected.
    3.5. Familiarity check (reader-first): scan for names/places/terms introduced
    without context; confirm coordinates (time/place/who/why) are set in the
    opening and each chapter re-anchors the reader.
+   3.6. Repetition + double fact-check pass (mandatory): read the full draft in
+   one go, remove repeated beats and sentences, verify any easily confused name
+   or relationship against two sources, and add the settling source to
+   `sources[]`. Do not commit until this passes.
 4. Add free-license images (≥3):
    - source from Wikimedia Commons / government archives / open-footage sites
    - download to `src/assets/images/stories/<slug>/` (one folder per story)

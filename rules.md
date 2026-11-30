@@ -12,6 +12,8 @@
 - Every story must have sources. Reason: project identity is truth-first.
 - Write with **human touch flow**: scene-led, relatable and enjoyable, with facts arriving through a person's choices, losses and small acts of dignity. Reason: the user has repeatedly required stories that are lived through, not dumped as fact sheets.
 - Write every story in **plain, novice-level English**: short sentences, everyday words, one idea per sentence. Explain any special or old term the first time it appears. Reason: the user asked for language that reads easily for a first-time reader; sophisticated wording is a failure even when the facts are right. Simplifying words never means changing a fact, scene or source.
+- **Read the finished story from beginning to end before handover or commit.** Compare chapters against each other and remove repeated facts, scenes, sentences and near-duplicate passages. Reason: the user found repeated episodes in the J. K. Rowling story only after it was committed; a factually correct draft is not done until this read passes.
+- **Double fact-check easily confused names and relationships** — especially who is whose father, mother, partner or colleague — against at least two independent sources, and state each relationship only once with the correct name. Reason: Alice Newton was wrongly called Barry Cunningham's daughter; she was Nigel Newton's daughter, and the draft gave two competing versions.
 - Use semantic HTML and proper ARIA attributes. Reason: accessibility is a core requirement.
 - Include alt text on all images. Reason: accessibility.
 - Support mobile-first responsive design. Reason: story-reading optimized for mobile.
