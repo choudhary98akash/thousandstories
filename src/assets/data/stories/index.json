@@ -521,7 +521,7 @@
     "slug": "michael-faraday",
     "personName": "Michael Faraday",
     "title": "The Bookbinder Who Cut a Field",
-    "shortDescription": "The son of a blacksmith in a Surrey village who was taught science out of an encyclopedia he was paid to rebind, and who in 1831 found that a magnet can be made to push a current through a wire — the discovery under every generator, transformer and electric motor since. He ended up the most famous scientist in Britain, and audited his own accounts to show he died poor.",
+    "shortDescription": "The son of a blacksmith in a Surrey village who read science books while rebinding them, and who in 1831 showed that a magnet can push an electric current through a wire — the idea behind every generator, transformer and motor since. A friend checked his accounts after his death and found he had chosen science over a fortune.",
     "country": "United Kingdom",
     "state": "Surrey",
     "city": "London",
@@ -550,7 +550,7 @@
       "electrolysis",
       "nobel-less-genius"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": 19,
