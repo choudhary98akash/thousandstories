@@ -794,5 +794,32 @@
       "Poughkeepsie"
     ],
     "verified": true
+  },
+  {
+    "id": 26,
+    "slug": "jk-rowling",
+    "personName": "J. K. Rowling",
+    "title": "The Girl Who Wrote Magic in a Cafe",
+    "shortDescription": "She was a single mother living on government help in Edinburgh, writing in cafes while her baby slept beside her. After many rejections, her story about a young wizard became one of the most loved book series in the world.",
+    "country": "United Kingdom",
+    "state": "Scotland",
+    "city": "Edinburgh",
+    "category": [
+      "Literature",
+      "Resilience",
+      "Courage"
+    ],
+    "birthYear": 1965,
+    "storyDate": "1990–2007",
+    "heroImage": "assets/images/stories/jk-rowling/white-house-2010.jpg",
+    "tags": [
+      "harry-potter",
+      "author",
+      "books",
+      "edinburgh",
+      "resilience",
+      "writing"
+    ],
+    "verified": true
   }
 ]
