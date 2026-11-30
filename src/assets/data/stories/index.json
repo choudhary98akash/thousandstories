@@ -318,7 +318,7 @@
     "slug": "muhammad-ali",
     "personName": "Muhammad Ali",
     "title": "The Greatest: How a Kid from Louisville Shook Up the World",
-    "shortDescription": "Born Cassius Marcellus Clay Jr in Louisville, Kentucky on 17 January 1942, a talkative twelve-year-old who lost nothing but a stolen bicycle and found the sport that would remake his life, he flew to the 1960 Rome Olympics at eighteen and came home a gold medallist — then 'shook up the world' by beating the fearsome Sonny Liston in 1964, changed his name and his religion the moment it mattered most, and gave up the heavyweight crown at the height of his fame rather than fight in a war he believed was wrong. He fought his way back to become a three-time world heavyweight champion, lit the Olympic flame in Atlanta in 1996, and lived long enough to be called, almost without anyone disputing it, the most famous person who ever lived.",
+    "shortDescription": "Born Cassius Clay in Louisville in 1942, he learned boxing after a thief stole his bicycle, won Olympic gold in 1960, then beat Sonny Liston in 1964 and became Muhammad Ali. He gave up his title rather than join the army during the Vietnam War, won it twice more, and lit the Olympic flame in 1996.",
     "country": "United States",
     "state": "Kentucky",
     "city": "Louisville",
@@ -342,7 +342,7 @@
       "louisville",
       "the-greatest"
     ],
-    "verified": false
+    "verified": true
   },
   {
     "id": 13,

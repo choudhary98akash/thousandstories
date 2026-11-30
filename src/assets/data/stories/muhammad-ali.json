@@ -9,7 +9,7 @@
     "gender": "male",
     "bornLabel": "1942–2016"
   },
-  "shortDescription": "Born Cassius Marcellus Clay Jr in Louisville, Kentucky on 17 January 1942, a talkative twelve-year-old who lost nothing but a stolen bicycle and found the sport that would remake his life, he flew to the 1960 Rome Olympics at eighteen and came home a gold medallist — then 'shook up the world' by beating the fearsome Sonny Liston in 1964, changed his name and his religion the moment it mattered most, and gave up the heavyweight crown at the height of his fame rather than fight in a war he believed was wrong. He fought his way back to become a three-time world heavyweight champion, lit the Olympic flame in Atlanta in 1996, and lived long enough to be called, almost without anyone disputing it, the most famous person who ever lived.",
+  "shortDescription": "Born Cassius Clay in Louisville in 1942, he learned boxing after a thief stole his bicycle, won Olympic gold in 1960, then beat Sonny Liston in 1964 and became Muhammad Ali. He gave up his title rather than join the army during the Vietnam War, won it twice more, and lit the Olympic flame in 1996.",
   "country": "United States",
   "state": "Kentucky",
   "city": "Louisville",
@@ -22,15 +22,15 @@
   "birthYear": 1942,
   "storyDate": "2016",
   "heroImage": "assets/images/stories/muhammad-ali/portrait.jpg",
-  "introduction": "Cassius Marcellus Clay Jr was born in Louisville, Kentucky, on 17 January 1942, the son of a sign painter and a housekeeper in a city where the colour line still ran through everything — he would grow up to say that he and his brother were taught by their mother to love people, no matter their colour, and by their father the hard truth of what the world would do to them because of theirs. He was a boy who loved to talk. He ran through the streets of Louisville West End at night with his father waiting up for him, and he walked to school past the segregated drinking fountains. When he was twelve, someone stole his brand-new bicycle — a red-and-white Schwinn his father had bought him for a down payment on a church lot — and a furious little boy went looking for the thief, determined to give him a whipping. A police officer and boxing trainer named Joe Martin heard the twelve-year-old threaten to whoop whoever had taken his bike intelligence. 'Well,' Martin said, 'you better learn how to fight first.' The boy was in the gym before the week was out. His mouth guaranteed it, his legs would decide it, and his hands would settle the argument — and the argument would turn out to be with the whole century.",
+  "introduction": "Cassius Marcellus Clay Jr was born in Louisville, Kentucky, on 17 January 1942. His father painted signs. His mother cleaned houses. Louisville was segregated. That meant Black people and white people were kept apart in many places. Cassius walked to school past drinking fountains marked for Black people and for white people. He was a boy who loved to talk. In 1954, when he was twelve, someone stole his new red-and-white Schwinn bicycle. He went looking for the thief, shouting that he would 'whup' him. 'Whup' meant beat up. Joe Martin, a police officer who taught boxing in the basement of the Columbia Gym, heard the threat. Martin told him he had better learn how to fight first. A few days later, Cassius began training with Martin. He had a fast mouth. Soon he would have fast hands too. And the fight would grow far bigger than one stolen bicycle.",
   "chapters": [
     {
       "heading": "A tiresome kid who never shut up — and the gold medal in Rome",
       "paragraphs": [
-        "Cassius Clay discovered that he had a talent no one expected. He was quick, impossibly quick — he was given the nickname 'the Louisville Lip' in the amateur ranks, not just because he talked so much, but because he seemed to be mobile on top of a torrent of words. Trainers said that he was very fast with his hands even as a kid; he had a lightning-fast jab that was truly jolting to the pro body. He trained by running to school, running home, and running (not driving) past the bus stop; his roadwork became the thing that separated him from every other heavyweight. He fought at light-heavyweight in the 1960 Rome Olympics and won the gold medal, beating Zbigniew Pietrzykowski of Poland in the final by decision, and the world's press noticed a nineteen-year-old who could not stop talking about himself. He looked at the sky and told reporters he was the greatest, and every one of them laughed at him. He meant it, every word.",
-        "He turned professional in 1960 on the advice of his Louisville friends, a group of wealthy white businessmen who were impressed by how much attention he had drawn in Romepisodes The Louisville Sponsoring Group paid him a salary and gave him a road to the title. His style was entirely wrong for a heavyweight — he was tall and skinny, he moved on the balls of his feet like a dancer, he carried his hands far too low, and he talked so much during the fight that referees occasionally asked him to stop. But the box he had invented for himself, a dancing jab-and-run style with a snapping left, was built to exploit exactly what heavyweight history thought was impossible: that a big man could box like a featherweight and still hit like a truck. Between Rome and the title he ran through a string of opponents — turning on professional records, selling out arenas, and talking so much that sports writers who hated him (and there were many) had to admit that whatever else he was, he was never boring. He even predicted the round in which he would knock his opponents out, and to the delight of the crowd and the fury of the press, he was usually right.",
-        "By early 1964 the talk had become impossible to ignore. The world's heavyweight champion was a 240-pound former convict named Sonny Liston, a hulking, intimidating man with fists the size of dinner plates, a fearsome right hand, and a reputation so terrifying that most of the sport's best contenders had literally chosen to leave the ring rather than face him. Clay was the one challenger who was not afraid. On 25 February 1964, at the Convention Hall in Miami Beach, the twenty-two-year-old put eleven words on the record that would change his life: 'I am the best. I shook up the world.'",
-        "The boxing establishment had predicted disaster. Liston was a 7-to-1 favourite; everyone assumed the talkative kid's legs would give out, or that his jaw could not hold the punch of a monster. Instead, at 11:41 p.m. on 25 February 1964, in a fight that lasted only a few rounds — with the world listening on radio because the championship had not been put on live television — Clay broke Liston down with his impossible legs and a jab so snapping that Liston, bleeding and allergic to the stinging blows, refused to come out for round seven, saying his shoulder had been injured. Cassius Clay had done it. At eight o'clock the next morning he announced that his name was now Muhammad Ali, that he had found his religion, and that he was the king of the world. He had, in a single night, shaken every assumption about what a heavyweight — and what an American — was allowed to be."
+        "Cassius Clay discovered that he had a talent no one expected. He was quick, very quick. He was given the nickname 'the Louisville Lip' because he talked so much and moved so fast. Trainers said his hands were fast even when he was a kid. He ran to school and ran home. He ran past the bus stop instead of riding it. This roadwork, the long runs he did to train, became the thing that set him apart from other heavyweights. He fought at light-heavyweight, a class for lighter boxers, in the 1960 Rome Olympics and won the gold medal. He beat Zbigniew Pietrzykowski of Poland in the final by decision, which means the judges chose the winner. The world's press noticed an eighteen-year-old who could not stop talking about himself. He told reporters he was the greatest. Most of them laughed. He meant it, every word.",
+        "He turned professional in 1960 on the advice of his Louisville friends, a group of wealthy white businessmen impressed by the attention he had drawn in Rome. The Louisville Sponsoring Group paid him a salary and gave him a road to the title. His style was wrong for a heavyweight. He was tall and skinny. He moved on the balls of his feet like a dancer. He carried his hands far too low. He talked so much during fights that referees sometimes asked him to stop. But the style he had made for himself, a dancing style built on the jab, a quick straight punch, and fast footwork, worked. He showed that a heavyweight could move like a lighter boxer and still punch hard. Between Rome and the title he built his professional record, filled arenas and kept talking. Sports writers who hated him had to admit that he was never boring. He even predicted the round in which he would knock opponents out, and to the crowd's delight and the press's anger, he was usually right.",
+        "By early 1964 the talk had become impossible to ignore. Sonny Liston was the heavyweight champion. He was a huge, feared man and a former convict. Many top contenders had avoided him. Clay did not back away. He told reporters he would win in eight rounds. The date was set for 25 February 1964 in Miami Beach.",
+        "Few believed the loud young challenger could last. Liston was the 7-to-1 favourite. Clay had spent years running, talking and waiting for this one night. He was twenty-two. The world was about to hear what he meant by 'the greatest.'"
       ],
       "media": {
         "src": "assets/images/stories/muhammad-ali/rome-1960.jpg",
@@ -42,8 +42,8 @@
     {
       "heading": "'I shook up the world' — the night he became the champion",
       "paragraphs": [
-        "If the sport had expected Liston to crush the young pretender, the first round refuted them all. For the entire fight Clay displayed a kind of movement heavyweight fans had never witnessed. He stayed on his toes for the full distance, snapped jabs that Liston never fully solved, and — most infamously — kept shouting insults from inside the ring: 'You're too ugly, big bear! Get up and fight, you big ugly bear!' Liston, a man who had built a career on terrifying his opponents, was reduced to swinging wild, powerful, unanswerable punches that kept catching air. In the third round something strange happened: Liston's eye began to swell and burn, reportedly because the ointment from Clay's corner had worked its way into the champion's eyes. For a few rounds the monster looked merely human. By the sixth, Liston was exhausted, halfway to beaten; he sat on his stool at the end of the sixth round, told his cornermen his shoulder had gone, and never got up for the seventh. The fight was over. Cassius Clay, twenty-two years old, had 'shook up the world,' and he screamed it into the microphone so that the whole planet heard: 'I shook up the world! I shook up the world!'",
-        "The rematch was one of the strangest spectacles in boxing history, and it produced a single photograph that would outlast every other image of him. On 25 May 1965, in the tiny town hall auditorium of Lewiston, Maine — a venue so small that reporters outnumbered the crowd — Ali and Liston squared off again. In the very first round, Ali threw a short, seemingly gentle right hand that has gone down in legend as the 'phantom punch' because so few people actually saw it land. Liston went down hard onto his back and lay there, and Ali stood over the fallen giant shouting 'Get up and fight, you big ugly bear!' The photograph of Ali standing imperiously over the sprawled Liston, arms raised, is one of the most reproduced sports pictures ever taken, and it froze forever the exact instant the old era ended and the Ali era began. He had beaten the impossible man twice. There was no argument left: this was his era now."
+        "The first round proved the doubters wrong. For the whole fight Clay moved in a way heavyweight fans had never seen. He stayed on his toes, snapped jabs that Liston never solved and kept shouting insults from inside the ring: 'You're too ugly, big bear! Get up and fight, you big ugly bear!' Liston, a man who had built a career on fear, swung wild and powerful punches that caught air. In the fifth round something blinded Liston. No one has proved where it came from. For a few rounds the feared champion looked human. By the sixth he was close to beaten. He sat on his stool at the end of the round, told his cornermen, the helpers in his corner, that his shoulder was hurt and never got up for the seventh. The fight was over. Cassius Clay, twenty-two years old, had shaken up the world. He shouted it into a microphone: 'I shook up the world! I shook up the world!'",
+        "The rematch was one of the strangest fights in boxing history, and it produced one picture that people still remember. On 25 May 1965, in Lewiston, Maine, Ali and Liston squared off again. In the very first round, Ali threw a short right hand that has gone down in legend as the 'phantom punch,' so called because so few people saw it land. Liston went down hard onto his back and lay there. Ali stood over him shouting, 'Get up and fight, sucker!' The photograph of Ali standing over the sprawled Liston, arms raised, became one of the best-known sports pictures ever taken. It caught the moment the old era ended and the Ali era began. He had beaten the impossible man twice. There was no argument left: this was his era now."
       ],
       "media": {
         "src": "assets/images/stories/muhammad-ali/liston-1964.jpg",
@@ -55,10 +55,10 @@
     {
       "heading": "The name, the religion, and the crown he would not give to a war",
       "paragraphs": [
-        "Almost nobody in America knew what to make of the new champion. He was a Muslim — a Black Muslim, in the language of the day — and he had changed his name from 'Cassius Clay,' which he called his 'slave name,' to Muhammad Ali, which he said meant 'Beloved of God.' The sports establishment fumed. White America, which had loved the safe, smiling, patriotic Cassius Clay, was bewildered by the new champion who refused to be the polite negro and who said, over and over, 'I don't have to be what you want me to be.' He proved himself the most extraordinary talker in the history of the ring — 'Float like a butterfly, sting like a bee, his hands can't hit what his eyes can't see' — and then he won, and kept winning. He defended his title against former champion Floyd Patterson, against George Chuvalo, Henry Cooper, and Brian London, and against almost every contender the sport could send at him. He beat them all, and made it look easy.",
-        "But the era was closing in on him. The United States had been drafting young men to fight in Vietnam since the mid-1960s, and the war was growing more unpopular with every passing month. When Ali's name was called, in the spring of 1967, he was given a chance to do what most celebrities did — to accept a cushy assignment, to go to Vietnam as a sports ambassador, to appear in patriotic newsreels. He refused. On 28 April 1967, in Houston, Texas, he stood before the board and answered 'I will not go ten thousand miles from home to help murder and burn another poor nation simply to continue the domination of white slave masters of the darker people of the earth.' For that refusal he was stripped of his title, his boxing licence, and his passport, and indicted for draft evasion — a crime carrying five years in prison and a $10,000 fine. The heavyweight champion of the world, at twenty-five, at the absolute peak of his powers, was reduced to giving speeches on college campuses, some of which were heckled by protesters of the war he was opposing. He lost three of the best years of his career. He never once said he regretted it.",
-        "The decision cost him almost everything, and it defined him forever. While he was out of the ring, the civil rights movement and the anti-war movement made common cause in a way no one had predicted, and Ali became one of the great faces of both. White America's anger at him — the newspaper columnists who called him a traitor, the boxing commissions that banned him in every state, the government that took his livelihood — slowly curdled into something else: respect, and then awe, at a man so principled he would give up a fortune rather than be ordered around his conscience. He would later say, 'I never thought of losing, but now that it's real I realize that it's worth fighting for, even at the cost of everything I have.' He meant every word.",
-        "In June 1971, the Supreme Court of the United States ruled unanimously in Clay v. United States that Ali's conviction for refusing the draft was unlawful — the Court found the government had improperly instructed the jury that his beliefs were not sincerely held because he had said his reasons were 'religious' when he had originally stated them as both religious and political. By then the war was bleeding to a close, the country had turned against it, and Ali, at last, was free to fight again. He was no longer young. The years of exile had taken his prime, and the monster who had beaten everyone while Ali was away — a relentless slugger named Joe Frazier — stood in his way."
+        "Almost nobody in America knew what to make of the new champion. He had joined the Nation of Islam, a Black Muslim movement led by Elijah Muhammad. He said 'Cassius Clay' was a 'slave name,' a name tied to the days when his people were enslaved. For nine days he used Cassius X. On 6 March 1964, Elijah Muhammad gave him the name Muhammad Ali, which Ali said meant 'Beloved of God.' The sports establishment was angry. White America had loved the smiling, safe Cassius Clay. It did not like a champion who refused to play the role it expected. He said, over and over, 'I don't have to be what you want me to be.' He could talk better than any other boxer — 'Float like a butterfly, sting like a bee, his hands can't hit what his eyes can't see' — and then he won, and kept winning. He kept his title against former champion Floyd Patterson, and against George Chuvalo, Henry Cooper and Brian London.",
+        "The era was closing in on him. The United States was drafting young men to fight in Vietnam. The draft was a system that called young men to serve in the army. Ali asked to be treated as a conscientious objector, someone who refused military service because of deep beliefs. When his name was called in Houston on 28 April 1967, he refused to step forward. Standing before the board, he said: 'No, I am not going ten thousand miles from home to help murder and burn another poor nation simply to continue the domination of white slave masters of the darker people the world over.' For that refusal his title and boxing licence were taken away. He was charged with draft evasion, a crime carrying five years in prison and a $10,000 fine. The heavyweight champion of the world, at twenty-five, at his best, gave speeches on college campuses instead. Some students who opposed the war shouted at him. He lost three of the best years of his career. He never changed his position.",
+        "The decision cost him almost everything, and it defined him forever. The civil rights movement fought for equal rights for Black Americans. The anti-war movement opposed the Vietnam War. While Ali was out of the ring, the two movements came together in a way few had expected. Ali became one of the great faces of both. White America's anger at him — the newspaper columnists who called him a traitor, the boxing commissions that banned him, the government that took his livelihood — slowly turned into respect. People began to see a man who would give up a fortune rather than act against what he believed was right. He kept speaking. He kept waiting.",
+        "On 28 June 1971 the Supreme Court of the United States overturned his conviction in Clay v. United States. The Court did not decide whether his beliefs were 'religious' enough. It found that the appeal board, the group that reviewed his case, had given no clear reason for rejecting him. The government had admitted that his beliefs were sincere and based on religion. So the conviction could not stand. By then the war was nearing its end, the country had turned against it, and Ali was free to fight again. He was no longer young. The years away had taken his prime. Joe Frazier, the hard-punching champion, stood in his way."
       ],
       "media": {
         "src": "assets/images/stories/muhammad-ali/draft-1967.jpg",
@@ -70,9 +70,9 @@
     {
       "heading": "The Rumble in the Jungle — the comeback of the century",
       "paragraphs": [
-        "By 1971, Ali was back in the ringcolon But the man who returned was no longer invincible. Joe Frazier, the undefeated champion who had won the title while Ali was in exile, met him at Madison Square Garden on 8 March 1971 in 'the Fight of the Century,' and in a brutal fifteen-round war Frazier knocked Ali down and beat him on points. Ali's jaw was broken by Frazier's huge left hook; the world watched the unbeaten legend finally lose, and for a moment it looked like the exile had cost him his myth. Everyone told him to retire. He refused. He fought Frazier again in 1974 and won a rematch by decision, and then he set his eyes on the biggest prize of all.",
-        "In October 1974 he went to Zaire, in central Africa, to fight George Foreman — the terrifying young champion who had knocked out Joe Frazier in two rounds and Ken Norton in the first, a man considered virtually unbeatableiak. Foreman was seven years younger, forty pounds heavier, and a 2-to-1 favourite; most observers thought Ali would be destroyed. In the city of Kinshasa, in a stadium built for the occasion, Ali did something no one had ever seen a heavyweight do. He leaned back on the ropes and let Foreman punch himself out. For round after round he absorbed Foreman's heaviest shots, taunting the exhausted giant with 'You better move, you big ugly bear!' The tactic — later called the 'rope-a-dope' — was a calculated gamble: all of Ali's genius wrapped in a disguise of weakness. In the eighth round, with Foreman spentaaa one of the heaviest hitters in history mustered the only thing he had left — one great right hand — and Ali, perfectly calm, put him down and out. 'Ali, boma ye! Ali, bomaye!' — 'Ali, kill him!' — the crowd screamed all night, and on 30 October 1974 Muhammad Ali knocked out George Foreman in the eighth round in what is still called the most famous boxing match of the twentieth century: the Rumble in the Jungle. He had lost everything, gone away for three years, come back and been beaten, and then, against the youngest, strongest, most dangerous heavyweight alive, he had taken his championship back at the age of thirty-two. The whole world was roaring.",
-        "He would do it once more. After losing his title to Leon Spinks in 1978, he regained it in a rematch the same year, becoming the first man in history to win the heavyweight championship three times — and earning, in the words of the sportswriters who had once hated him, a place not just in boxing but in the imagination of the world. He retired in 1979, came back for two final, sad, slow fights, and in 1981 finally hung up his gloves for good."
+        "By 1971, Ali was back in the ring. But he could now be beaten. Joe Frazier, the undefeated champion who had won the title while Ali was away, met him at Madison Square Garden on 8 March 1971 in 'the Fight of the Century.' It was a brutal fight that went fifteen rounds. Frazier knocked Ali down and won on points. That means the judges scored the fight for Frazier. Ali's right jaw swelled badly after Frazier's huge left hook. The world watched the unbeaten legend lose for the first time. For a moment it looked as if his long break had cost him. Everyone told him to retire. He refused. He fought Frazier again in 1974 and won the rematch by decision. Then he turned to the biggest prize of all.",
+        "In October 1974 he went to Zaire, in central Africa, now the Democratic Republic of the Congo, to fight George Foreman. Foreman was the terrifying young champion who had knocked out Joe Frazier in two rounds and Ken Norton in the first. Almost everyone thought he could not be beaten. Foreman was seven years younger and weighed four pounds more. He was a 4-to-1 favourite. In Kinshasa, at the 20th of May Stadium, Ali did something no one had ever seen a heavyweight do. He leaned back on the ropes and let Foreman grow tired. For round after round he took Foreman's heaviest shots. He taunted the tired champion with 'That all you got, George?' The tactic was later called 'rope-a-dope.' It was a gamble. Ali let Foreman think he was winning. In the eighth round, with Foreman tired, Ali saw his chance. Foreman threw a right hand. Ali was ready. He put Foreman down and out. The crowd's chant, 'Ali, bomaye!' meant 'Ali, kill him!' The date was 30 October 1974. The fight became known as the Rumble in the Jungle. He had lost everything, stayed away for three years, come back and been beaten. Then, against a younger, stronger, much feared heavyweight, he took his championship back at the age of thirty-two. The whole world was roaring.",
+        "He would do it once more. After losing his title to Leon Spinks in 1978, he won it back in a rematch the same year. He became the first man to hold the heavyweight championship three times. The sportswriters who had once hated him now wrote that he belonged in history, not just in boxing. He retired in 1979. He came back for two more fights, in 1980 and 1981, and lost both. Then he stopped for good."
       ],
       "media": {
         "src": "assets/images/stories/muhammad-ali/rumble-1974.jpg",
@@ -84,8 +84,8 @@
     {
       "heading": "The shaking hands that lit the flame — legacy of a legend",
       "paragraphs": [
-        "Muhammad Ali's last great public moment came on the evening of 19 July 1996, in Atlanta, Georgia, at the opening ceremony of the Centennial Olympic Games. Parkinson's disease — the same cruel neurological illness that had taken his speech and his steadiness in the years after his retirement — had been quietly stealing parts of him since the early 1980s, and it was no secret that the man who had once been the fastest and most graceful heavyweight in history now moved slowly, his hands trembling, his face set in the fixed expression the disease gives so many of its victims. The world had watched him decline for a decade and a half, and it ached for him. Then America, and the whole planet, watched him do the one thing no one could have scripted: the trembling, visibly shaking hands of the old champion reached up, took the sacred Olympic torch from the runner, and lit the flame that opened the 1996 Atlanta Games while a billion people held their breath and wept exactly as he had made half the world weep in the ring — but this time, alone and without gloves, standing perfectly still in the light of the whole world's respect. It may be the single most famous gesture of gratitude in modern Olympic history: the torch that Muhammad Ali's pale, shaking hand lit not for the glory of winning but as a declaration that Parkinson's had not beaten him any more than Liston, or the draft board, or George Foreman ever had.",
-        "He used the years that followed to do the work of the last legend: the Muhammad Ali Center opened in Louisville in 2005 to teach the world his values — respect, confidence, conviction, dedication, giving, spirituality — and to inspire the young, and to prove to every child who felt powerless that the power to change the world starts exactly where Ali started, with one small hand raised over a stolen bicycle insisting, 'I am the greatest.' He died on 3 June 2016, at the age of seventy-four, in Scottsdale, Arizona, of complications of his Parkinson's disease. The funeral in Louisville — his chosen home — followed a route through the streets of his childhood, past the places where a talkative boy had once learned to fight; and it was watched by hundreds of millions of people around the world, who lined the streets of his city and called out the old words: 'Ali, bomaye!' Ali has been dead since 2016, but he has not been forgotten: he remains, by any measure, the most famous person of the twentieth century — the man who shook up the world."
+        "Muhammad Ali's last great public moment came on the evening of 19 July 1996, in Atlanta, Georgia, at the opening ceremony of the Centennial Olympic Games, held to mark 100 years of the modern Games. Parkinson's disease had been changing him for years. It is a disease that slows movement and makes the hands shake. He had been diagnosed in 1984. The man who once moved faster than any heavyweight now walked slowly. His hands trembled. His face had lost much of its movement. The world had watched him get worse for more than a decade. Then Janet Evans, an American swimmer, carried the Olympic torch up the ramp to him. Ali, his hands shaking, held his own torch to hers. He lit a wick that sent the flame up a cable to the cauldron, the big bowl of fire above the stadium. The crowd stood up. Millions watched on television. It was one of the most famous moments in Olympic history. Parkinson's had changed his body. It had not taken away the man who had faced Liston, the draft board and Foreman.",
+        "In the years that followed, Ali worked to help others. The Muhammad Ali Center opened in Louisville in 2005. It teaches six values. They are respect, confidence, conviction, dedication, giving and spirituality. Conviction means standing by a belief. Spirituality means a sense of inner peace. It was a place where young people could learn that their voice matters. Ali died on 3 June 2016, at the age of seventy-four, in Scottsdale, Arizona, from problems caused by Parkinson's disease. His funeral in Louisville followed a route through the streets of his childhood. About 100,000 people lined the way. They threw flowers and chanted 'Ali! Ali!' Millions more watched on television. But he is not forgotten. He remains one of the most famous people of the twentieth century — the man who shook up the world."
       ],
       "media": {
         "src": "assets/images/stories/muhammad-ali/portrait.jpg",
@@ -100,36 +100,35 @@
       "title": "The Rumble in the Jungle",
       "publisher": "BBC Sport — the story of the fight",
       "url": "https://www.bbc.com/sport/boxing/29810847",
-      "publishedDate": "2014",
-      "note": "Ali vs Foreman, Zaire 1974; the rope-a-dope and the eighth-round knockout."
+      "note": "Ali vs Foreman, Zaire 1974; the eighth-round knockout, rope-a-dope, 20th of May Stadium and weight mismatch (220 lb to 216 lb)."
     },
     {
       "title": "Muhammad Ali — Biography",
       "publisher": "Britannica",
       "url": "https://www.britannica.com/biography/Muhammad-Ali",
       "publishedDate": "",
-      "note": "Early life, Liston fights, name change, draft refusal, comeback, and legacy."
+      "note": "Early life, parents' jobs, 1960 Rome gold at eighteen, Liston fights, conversion and name change, draft refusal, comeback and death. Used with Gilder Lehrman and the Ali Center."
     },
     {
       "title": "Clay v. United States — Supreme Court ruling",
       "publisher": "Supreme Court of the United States",
       "url": "https://www.oyez.org/cases/1970/783",
       "publishedDate": "1971",
-      "note": "Unanimous 1971 decision overturning Ali's draft-evasion conviction."
+      "note": "Unanimous 1971 decision overturning Ali's draft-evasion conviction because the appeal board gave no clear reason and the government conceded his beliefs were religious and sincere."
     },
     {
       "title": "The Fight of the Century (Ali–Frazier I, 1971)",
       "publisher": "Smithsonian Magazine",
       "url": "https://www.smithsonianmag.com/history/behind-the-fight-of-the-century-11546995/",
       "publishedDate": "",
-      "note": "Madison Square Garden 1971; Frazier's win and Ali's broken jaw."
+      "note": "Madison Square Garden 1971; Frazier's win, the late left hook and Ali's swollen jaw. Used with AP for the jaw detail."
     },
     {
       "title": "Muhammad Ali at the 1996 Atlanta Opening Ceremony",
       "publisher": "Olympic.org (IOC)",
       "url": "https://olympics.com/en/olympic-games/atlanta-1996",
       "publishedDate": "",
-      "note": "Ali lighting the flame at the Centennial Games."
+      "note": "Ali lighting the flame at the Centennial Games; Janet Evans passed him the torch and a cable carried the flame to the cauldron."
     },
     {
       "title": "File:Boxing light-heavyweight 1960 Olympics.jpg",
@@ -150,7 +149,7 @@
       "publisher": "Wikimedia Commons",
       "url": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_standing_over_Sonny_Liston.jpg",
       "publishedDate": "",
-      "note": "Chapter image — the 'phantom punch' rematch, Lewiston 1965; public domain."
+      "note": "Image reference — the 'phantom punch' rematch, Lewiston 1965; public domain."
     },
     {
       "title": "File:Cassius Clay en 1967.jpg",
@@ -172,6 +171,104 @@
       "url": "https://commons.wikimedia.org/wiki/File:Ali_right_The_Rumble_in_the_Jungle_UPI.jpg",
       "publishedDate": "",
       "note": "Chapter image — Zaire 1974; public domain."
+    },
+    {
+      "title": "Columbia Gym, ExploreKYHistory historical marker #2592",
+      "publisher": "Kentucky Historical Society / ExploreKYHistory, Frankfort",
+      "url": "https://explorekyhistory.ky.gov/items/show/892",
+      "publishedDate": "2020",
+      "note": "Settles the 1954 bicycle story: twelve-year-old Cassius Clay told Louisville police officer Joe Martin he would 'whup' whoever stole his red Schwinn; Martin became his first trainer. Used with the IOC account for the opening."
+    },
+    {
+      "title": "Stolen cycle to Olympics gold: origin of the Muhammad Ali legend",
+      "publisher": "Olympics.com (IOC)",
+      "url": "https://www.olympics.com/en/news/muhammad-ali-olympic-gold",
+      "publishedDate": "2020",
+      "note": "Independent account of the red-and-white Schwinn, Joe Martin's advice, and Clay as an eighteen-year-old at Rome 1960."
+    },
+    {
+      "title": "The Importance of Muhammad Ali",
+      "publisher": "Gilder Lehrman Institute of American History, History Now issue 23",
+      "url": "https://www.gilderlehrman.org/history-resources/essays/importance-muhammad-ali",
+      "publishedDate": "2010",
+      "note": "Parents' jobs, Louisville segregation story told by his mother, age eighteen at Rome, the eleven wealthy white businessmen of the Louisville Sponsoring Group, and the 1964 Liston upset."
+    },
+    {
+      "title": "New Name, New Champion: 60 Years Later",
+      "publisher": "Muhammad Ali Center, Louisville",
+      "url": "https://alicenter.org/ali-liston-60th-anniversary",
+      "publishedDate": "2024",
+      "note": "Museum account of the 25 February 1964 Liston fight, the 'I shook up the world' cry, the conversion announcement, Cassius X and the 6 March name change."
+    },
+    {
+      "title": "When Clay shook up the world",
+      "publisher": "BBC Sport",
+      "url": "http://news.bbc.co.uk/sport2/hi/boxing/3516241.stm",
+      "publishedDate": "2004",
+      "note": "Describes Clay's movement, the taunts, the unexplained substance in Liston's eyes in round five and the post-fight shout. Used for the repaired chapter two."
+    },
+    {
+      "title": "Muhammad Ali vs. the United States of America",
+      "publisher": "HISTORY (A&E Television Networks)",
+      "url": "https://www.history.com/articles/muhammad-ali-vs-the-united-states-of-america",
+      "publishedDate": "2017",
+      "note": "Exact 1967 ten-thousand-miles statement, the Houston induction, the all-white jury, five-year sentence and $10,000 fine. Used with the earlier HISTORY biography."
+    },
+    {
+      "title": "Clay v. United States, 403 U.S. 698 (1971), U.S. Reports",
+      "publisher": "Library of Congress",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep403/usrep403698/usrep403698.pdf",
+      "publishedDate": "1971",
+      "note": "Primary opinion. The government conceded Ali's beliefs were religious and sincere; the conviction was reversed because the appeal board gave no clear reason. Used with Oyez for the corrected Supreme Court paragraph."
+    },
+    {
+      "title": "Ali, Frazier and the Fight of the Century 50 years later",
+      "publisher": "Associated Press",
+      "url": "https://apnews.com/article/muhammad-ali-joe-frazier-fight-of-century-50-years-later-1cec64d531bcca41d6b1fe21cd50c0d8",
+      "publishedDate": "2021",
+      "note": "Frazier's 1971 win, the late left hook and Ali's swollen jaw. Used with the LA Times round-by-round report; the story no longer says the jaw was broken."
+    },
+    {
+      "title": "Roadwork to the Rumble",
+      "publisher": "Muhammad Ali Center, Louisville",
+      "url": "https://alicenter.org/roadwork-to-the-rumble",
+      "publishedDate": "2024",
+      "note": "Venue 20th of May Stadium, Ali 216 lb and Foreman 220 lb, seven-year age gap, 4-to-1 odds, 'That all you got, George?' and the rope-a-dope."
+    },
+    {
+      "title": "Rumble in the Jungle: More than 40 years later",
+      "publisher": "CNN",
+      "url": "https://www.cnn.com/2014/10/30/worldsport/gallery/rumble-in-the-jungle-40-years",
+      "publishedDate": "2014",
+      "note": "Independent confirmation of the 220 lb to 216 lb weights and seven-year age gap. Used with the Ali Center for the corrected Foreman paragraph."
+    },
+    {
+      "title": "Atlanta 1996 Olympic Torch Relay - Highlights",
+      "publisher": "Olympics.com (IOC)",
+      "url": "https://www.olympics.com/en/olympic-games/atlanta-1996/torch-relay",
+      "publishedDate": "2020",
+      "note": "Janet Evans passed the torch to Ali. Because of his tremor, the flame travelled by cable to the cauldron. Used for the chapter five scene."
+    },
+    {
+      "title": "Muhammad Ali: An Olympic Life",
+      "publisher": "Muhammad Ali Center, Louisville",
+      "url": "https://alicenter.org/muhammad-ali-an-olympic-life",
+      "publishedDate": "2024",
+      "note": "Diagnosis in fall 1984 and the 1996 cauldron moment; confirms the crowd chanted 'Ali! Ali!'"
+    },
+    {
+      "title": "Muhammad Ali, The Greatest, dead: Louisville mourns favorite son",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/muhammad-ali-the-greatest-dead-louisville-kentucky-mourns-favorite-son-procession-funeral",
+      "publishedDate": "2016",
+      "note": "Funeral procession past his childhood home; about 100,000 people lined the streets and chanted 'Ali! Ali!' Used for the corrected closing scene."
+    },
+    {
+      "title": "The Night the Ali-Liston Fight Came to Lewiston",
+      "publisher": "The New York Times",
+      "url": "https://www.nytimes.com/2015/05/20/sports/the-night-the-ali-liston-fight-came-to-lewiston.html",
+      "publishedDate": "2015",
+      "note": "Confirms the 1965 rematch taunt was 'Get up and fight, sucker!' and the famous photograph from Lewiston."
     }
   ],
   "tags": [
@@ -185,6 +282,6 @@
     "louisville",
     "the-greatest"
   ],
-  "verified": false,
-  "verifiedAt": ""
+  "verified": true,
+  "verifiedAt": "2026-11-30"
 }
