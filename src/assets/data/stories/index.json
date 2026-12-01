@@ -821,5 +821,39 @@
       "writing"
     ],
     "verified": true
+  },
+  {
+    "id": 27,
+    "slug": "violeta-parra",
+    "personName": "Violeta Parra",
+    "title": "The Woman Who Saved the Songs",
+    "shortDescription": "She grew up poor in southern Chile and left school at fifteen. She taught herself the guitar, then walked into villages with a notebook and saved songs that were about to be lost. She wrote 'Gracias a la Vida', sewed pictures out of old sacks, and died in a tent she built for ordinary people.",
+    "country": "Chile",
+    "state": "Ñuble",
+    "city": "San Carlos",
+    "category": [
+      "Music",
+      "Art",
+      "Social Change",
+      "Courage",
+      "History"
+    ],
+    "birthYear": 1917,
+    "deathYear": 1967,
+    "storyDate": "1917–1967",
+    "heroImage": "assets/images/stories/violeta-parra/portrait.jpg",
+    "tags": [
+      "Violeta Parra",
+      "Gracias a la Vida",
+      "Nueva Canción Chilena",
+      "Chilean folk music",
+      "arpillera",
+      "folk song collecting",
+      "Chile",
+      "South America",
+      "women in music",
+      "20th century music"
+    ],
+    "verified": true
   }
 ]
