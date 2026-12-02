@@ -1,0 +1,259 @@
+{
+  "id": 27,
+  "slug": "elijah-mccoy",
+  "slugKey": "stories/elijah-mccoy",
+  "title": "The Fireman Who Kept the Train Moving",
+  "personName": "Elijah McCoy",
+  "person": {
+    "name": "Elijah McCoy",
+    "gender": "male",
+    "bornLabel": "1844–1929"
+  },
+  "shortDescription": "Racial prejudice shut a trained engineer out of the office and put him on the footplate of a steam train. There, Elijah McCoy built a small cup that fed oil to the engine while it ran.",
+  "country": "Canada",
+  "state": "Ontario",
+  "city": "Colchester",
+  "category": [
+    "Technology",
+    "Innovation",
+    "Engineering",
+    "Black History",
+    "Resilience",
+    "Unsung Heroes"
+  ],
+  "birthYear": 1844,
+  "deathYear": 1929,
+  "storyDate": "1844–1929",
+  "heroImage": "assets/images/stories/elijah-mccoy/portrait.jpg",
+  "heroImageCaption": "Photograph of Elijah McCoy, preserved by the Ypsilanti Historical Society · CC BY-SA 4.0",
+  "introduction": "Every few miles, the train had to stop. A man climbed down with an oil can and worked his way along the hot machinery, oiling axles and bearings while the engine waited. One of the men doing that job in Michigan in the 1870s had trained as a mechanical engineer in Scotland. His name was Elijah McCoy, and racial prejudice had kept him out of an engineer's office and put him on the footplate instead. What he built there was small and simple: a cup that fed oil to a moving engine. It would be copied, argued over and remembered. This is his story.",
+  "chapters": [
+    {
+      "heading": "The road out of Kentucky",
+      "paragraphs": [
+        "George McCoy and Mildred Goins were enslaved in Kentucky. In the 1830s they escaped. They travelled north through a secret network of safe houses, guides and helpers that people called the Underground Railroad. The name is misleading: it was not a railway and it was not underground, but a chain of people willing to hide a family for a night and point them to the next house. By 1837 they had reached Upper Canada, the part of British North America that is now Ontario. Slavery had been abolished across the British Empire in 1834. For a Black family running from American slavery, the land beyond Lake Erie was the nearest free place. They were not the only ones. Thousands of people crossed the same border in those years.",
+        "George McCoy served in the Canadian militia after the rebellion of 1837, when settlers in Upper Canada rose against the colonial government. For his service the government gave him 160 acres of land in Colchester Township, on the north shore of Lake Erie. A grant that size was a real start: enough ground to grow food, keep animals and sell a surplus. The family cleared land, built, planted and joined the farming community. The McCoys were one of the Black families who had come north and put down roots there.",
+        "Their son Elijah was born in 1844. Records disagree about the exact day, but not about the year. He grew up in a large family, with farm work before school and more work after it. But what held his attention was machinery. He took apart whatever he could get his hands on and put it back together. A mill, a pump, a clock: he wanted to see the parts and understand how they moved. On a farm, that curiosity had a use. A boy who could fix a pump saved the family a long walk and a bill.",
+        "When Elijah was about fifteen, his family sent him to Edinburgh, Scotland, to study mechanical engineering. It was an extraordinary step for the son of escaped slaves. The distance was enormous. The chance was rare. He took it."
+      ]
+    },
+    {
+      "heading": "Fifteen, and three thousand miles from home",
+      "paragraphs": [
+        "Edinburgh was a long way from Lake Erie. It was a city of stone streets, workshops and foundries, and Scotland was one of the places where steam power was being built, taught and argued about. McCoy spent about five years there learning the trade. He studied mechanical engineering and worked as an apprentice, the old system in which a young man learned by working under a master. He learned how machines were drawn, how metal was cut and fitted, and how power moved through a shaft, a rod and a wheel.",
+        "An apprentice did not sit in a classroom all day. He stood at a bench. He made parts that had to fit, and he learned what happened when they did not. A shaft that was a fraction too thick would not turn. A bearing that was too tight would heat and seize. Those lessons were not abstract. They were the difference between a machine that worked and a machine that stopped.",
+        "In 1866 he came back to North America and settled in Ypsilanti, Michigan, a town on the Michigan Central Railroad between Detroit and Ann Arbor. The country was full of railways, and railways needed men who understood engines. McCoy was one of them. But he was a Black man in the United States, and the engineering offices would not hire him. The training that should have opened a door closed on him instead.",
+        "So he took the job the railroad would give him. He became a fireman and oilman on the Michigan Central. A fireman shovelled coal into the firebox, the furnace that boiled the water and made the steam. An oilman crawled around the engine with an oil can, feeding grease to the axles and bearings so that they ran cool. The work was hard, hot and necessary. It was also far below his training. He did not leave. He watched the machine."
+      ],
+      "media": {
+        "src": "assets/images/stories/elijah-mccoy/station.jpg",
+        "alt": "The Michigan Central Railroad station at Ypsilanti, Michigan, in a hand-coloured photograph from around 1900",
+        "caption": "The Michigan Central station at Ypsilanti, photographed around 1900, three decades after McCoy worked for the railroad in the town.",
+        "credit": "Detroit Publishing Co. · Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The stop that cost the schedule",
+      "paragraphs": [
+        "A steam locomotive is a simple idea wrapped in iron. Coal heats water in a boiler. The steam pushes a piston back and forth. The piston turns a wheel, and the wheel pulls the train. Between the piston and the wheel are rods, pins and bearings: metal parts that slide and turn under enormous force. Without oil, they heat up, grind and fail.",
+        "The most vulnerable parts were the axle boxes, the housings where the wheels turn on the axles. Each box held oil-soaked packing. If the oil ran dry, the metal grew hot, then hotter, until the bearing seized. Railway men called it a hot box. A hot box could stop a train in the middle of nowhere, and at speed it could derail the whole thing.",
+        "Oil had to reach those parts often. On a locomotive, that meant stopping. Then the train started again, and the whole heavy thing gathered speed from nothing. Every stop cost time. It cost coal, because starting again takes more power than running. It cost wear on the engine. A railway schedule is a promise, and every oil stop broke it a little.",
+        "Trains stopped for water and coal as a matter of course. Oil added another reason. For a passenger, a stop is a small delay and a chance to stretch. For a railroad, it is a cost that repeats on every mile of every day, across every engine and every crew. The company counted those minutes because its customers counted them too.",
+        "McCoy went home after his shifts and worked in a small machine shop at his house. He was not trying to redesign the locomotive. He was trying to answer one narrow question: could oil reach the moving parts while the engine was still running? If the answer was yes, the stops would shrink. The promise on the timetable would hold."
+      ],
+      "media": {
+        "src": "assets/images/stories/elijah-mccoy/lubricator.jpg",
+        "alt": "A Wakefield lubricator, a brass and glass oil-feeding device used on steam locomotives",
+        "caption": "A Wakefield lubricator of the kind used on steam locomotives. Oil cups were a crowded field before McCoy; his 1872 patent was an improvement, not the first.",
+        "credit": "Old Moonraker · CC BY 2.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The cup that fed itself",
+      "paragraphs": [
+        "On 23 July 1872, the United States Patent Office granted Elijah McCoy of Ypsilanti, Michigan, patent number 129,843. He called it an 'Improvement in Lubricators for Steam-Engines.' A patent is a legal bargain: the inventor publishes how the device works, and in return the state gives him the exclusive right to make and sell it for a set number of years. A lubricator is a device that feeds oil to moving parts. McCoy's patent was assigned to himself and to S. C. Hamlin, a man from the same town.",
+        "The drawing shows a small oil cup with a cover, a tube, a valve, a piston and a spring. Steam pressure pushed the piston. The piston opened the valve and let oil drip into the cylinder. A spring pushed the valve shut again when the pressure fell. A thumbscrew let the driver set how fast the oil dripped. A little tap at the bottom drained the water that collected inside.",
+        "The point was not to oil a stopped engine. It was to oil a working one, at a steady rate, without a man climbing down. Steam did the work that a hand had done before. When the engine worked harder, the pressure rose and the feed changed with it. The device was, in a small way, self-adjusting.",
+        "McCoy had not invented lubrication, and he had not invented the lubricator. Other men had patented oil cups, and a device called a displacement lubricator was already in use. His contribution was a better automatic feed, worked by the engine's own steam, and it was granted when he was twenty-eight. The patent is a plain document of numbered lines and a line drawing. It would outlast almost everyone who signed it.",
+        "A patent could be sold, licensed or used to stop a competitor. McCoy's name on the drawing was the start of a business as well as a device. The cup was not glamorous. It was maintenance equipment, the kind of thing a railway buys by the hundred and fits to every engine it owns. Its value was in the repetition: every engine, every run, every mile. The exclusive right would last seventeen years."
+      ],
+      "media": {
+        "src": "assets/images/stories/elijah-mccoy/patent.jpg",
+        "alt": "Drawing page from United States Patent 129,843 for Elijah McCoy's improvement in lubricators for steam engines",
+        "caption": "The drawing from U.S. Patent 129,843, granted to Elijah McCoy on 23 July 1872.",
+        "credit": "U.S. Patent Office · Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The name buyers asked for",
+      "paragraphs": [
+        "The patent was copied. Other firms made oil cups on the same principle, and some of them were poor copies. A buyer who wanted the genuine article needed a way to ask for it. A story grew up that those buyers asked for 'the real McCoy.' The phrase is now tied to him so tightly that many people assume he coined it.",
+        "The words are older than the device. 'The real MacKay' appears in a Scottish poem in 1856, sixteen years before the patent, and Robert Louis Stevenson used the same phrase in a letter in 1883. The device on the locomotive was his; the phrase around it belonged to the language.",
+        "In a market full of copies, a name that meant the original was worth something. McCoy did not spend his time chasing the phrase. He went on patenting, and the patents were the part he could control.",
+        "The phrase outlived the cup. Long after the last steam locomotive was cut up for scrap, people were still saying it about a person, a whisky or a machine that was exactly what it claimed to be. Most of them had no idea where it came from, and the ones who did could not agree.",
+        "As the phrase spread, his own life moved on. In 1868 he had married Ann Elizabeth Stewart. She died in 1872, the year the patent was granted. In 1872 or early 1873 he married Mary E. Delaney, and by 1882 they were living in Detroit.",
+        "Detroit was a city of workshops, foundries and railway yards. Manufacturers called him when a machine would not stay oiled. His name travelled through the trade, from one shop to the next."
+      ]
+    },
+    {
+      "heading": "The teacher in the room",
+      "paragraphs": [
+        "The Michigan Central Railroad made McCoy an instructor. He taught engineers how to fit and use his lubricator. He also consulted for manufacturers, including the Detroit Lubricator Company. These were not small appointments for a Black man in the United States in the 1880s. They were proof that the work could not be argued with, even when the colour of the man doing it could.",
+        "The work took him across industries. Steam engines pulled trains, drove ships and turned machinery in factories, and every one of them had parts that needed oil. A lubricator that failed at sea was worse than one that failed in a yard. McCoy kept improving the feed: a cup that worked under higher pressure, a valve that opened more smoothly, a body that was easier to clean and refill. He was in his fifties when this consulting work became his living, and he kept at it into his seventies. The patents came in a slow line, one improvement at a time.",
+        "Around 1915, in his early seventies, he patented a lubricator for superheated steam engines. Superheated steam is steam that has been heated again after it leaves the boiler. It is hotter and drier, and it made locomotives more powerful. It also broke down ordinary oil. McCoy mixed graphite, a soft and slippery form of carbon, with the oil so that it stayed on the metal. Graphite is the same material that makes a pencil write. In a hot engine, it did the work that oil alone could not. He considered it his greatest invention.",
+        "By the end of his life he held more than fifty patents. Many accounts say fifty-seven. They were not all engines. He also patented a portable ironing board, a lawn sprinkler and an improved rubber heel. The same mind that oiled a locomotive also thought about a shirt. That range is easy to miss when a life is reduced to one clever device."
+      ]
+    },
+    {
+      "heading": "The company, the crash and the quiet room",
+      "paragraphs": [
+        "In 1920, at seventy-six, McCoy helped start the Elijah McCoy Manufacturing Company in Detroit. He was its vice-president. After a lifetime of improving other people's machines, he had a company with his name on it. It was late in the day, but it was his.",
+        "Two years later, he and Mary were in a car accident. Mary died of her injuries; some records give 1922, others 1923. McCoy was badly hurt and never fully recovered. He was seventy-eight, and the body that had worked the coal and the oil no longer did what he asked. Mary had been his wife for nearly fifty years.",
+        "Over the years he had sold the rights to many of his patents. Inventors often did: a lump sum from a manufacturer was safer than years of royalties from a device that could be copied. The money did not last, and his health did not come back. In 1928 he was admitted to the Eloise infirmary, a county institution in Wayne County, Michigan, for people who could not pay for private care. He was eighty-four when he entered. His wife was gone, and the patents were in other hands.",
+        "He died there on 10 October 1929, aged eighty-five, and was buried at Detroit Memorial Park East. The company he had helped start eight years earlier still carried his name."
+      ]
+    },
+    {
+      "heading": "The marker and the name",
+      "paragraphs": [
+        "Michigan did not forget him. In 1974 the state placed a historical marker in Ypsilanti, and in 1975 Detroit named a street after him. In 2001 he was inducted into the National Inventors Hall of Fame. In 2012 the United States Patent and Trademark Office opened its first satellite office in Detroit and named it the Elijah J. McCoy United States Patent and Trademark Office.",
+        "The marker stands in the town where a trained engineer shovelled coal because the engineering offices would not hire a Black man. The patent drawing survives in the public record: a cup, a spring, a valve, a thumbscrew. Nothing about it looks heroic. There is no portrait of him at the bench, no letter in which he explains what the years on the footplate cost him. There is the device, and the dates, and the line of patents. The Hall of Fame induction came seventy-two years after his death.",
+        "That is the point. The useful thing was small. It sat on an engine and dripped oil at the right speed while the wheels turned. It saved time, coal and metal. It did the work of a man who otherwise had to climb down in the heat. A hundred small improvements like it built the railway age, and most of them have no marker at all.",
+        "Other men had oiled engines before him. He found a way to do it while the train was moving. Some of those stops ended. The trains kept going."
+      ],
+      "media": {
+        "src": "assets/images/stories/elijah-mccoy/marker.jpg",
+        "alt": "The Elijah McCoy historical marker in Ypsilanti, Michigan, a green metal sign on a post",
+        "caption": "The Elijah McCoy historical marker in Ypsilanti, Michigan, photographed at the Ypsilanti District Library.",
+        "credit": "Dwight Burdette · CC BY 3.0, via Wikimedia Commons"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Improvement in Lubricators for Steam-Engines, U.S. Patent No. 129,843",
+      "publisher": "United States Patent Office (via Google Patents)",
+      "url": "https://patents.google.com/patent/US129843A/en",
+      "publishedDate": "1872-07-23",
+      "note": "Primary patent record. Supports the grant date, the title, McCoy's name and address in Ypsilanti, the assignment to himself and S. C. Hamlin, and the mechanism described in the story: oil cup, steam-driven piston, valve, spring, thumbscrew and drain tap."
+    },
+    {
+      "title": "Elijah McCoy",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/people/elijah-mccoy.htm",
+      "note": "Supports the parents' escape from slavery in Kentucky and the Underground Railroad route to Canada; the Edinburgh training; the statement that racial prejudice kept him from skilled engineering work; the Michigan Central Railroad job; the 1872 patent; the graphite lubricator; the 1920 company; the 1922 accident and Mary's death; and the 1929 death. Its '57 patents' figure is treated in the story as the common count, not an audited total."
+    },
+    {
+      "title": "McCoy, Elijah",
+      "publisher": "Detroit Historical Society, Encyclopedia of Detroit",
+      "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/mccoy-elijah",
+      "note": "Supports the 2 May 1844 birth in Colchester; the 1866 return and settlement in Ypsilanti; the home-based machine shop; the 1882 Detroit consulting years; the ironing board, lawn sprinkler and rubber-heel patents; the 1920 company; the 1922 accident; the sale of patent rights and his reduced circumstances; the Eloise infirmary; the 10 October 1929 death; the 1974 marker and 1975 Detroit street; and the uncertainty over the 'real McCoy' phrase."
+    },
+    {
+      "title": "Elijah McCoy",
+      "publisher": "The Canadian Encyclopedia (Historica Canada)",
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/elijah-mccoy",
+      "publishedDate": "2022-05-02",
+      "note": "Supports the 160-acre land grant in Colchester Township; the five-year Edinburgh apprenticeship from about age fifteen; the fireman's work on the Michigan Central Railroad; the 1872 patent; the marriage to Mary E. Delaney; the consulting work with the Detroit Lubricator Company; the graphite lubricator for superheated steam, which he considered his greatest invention; the 1928 admission to Eloise; and the Scottish 'real MacKay' origin of the phrase. It gives the graphite lubricator as 1915, which is why the story says 'around 1915' rather than a firm year, and it gives the birth year as 1843 or 1844, which is why the story gives the year only."
+    },
+    {
+      "title": "Elijah McCoy",
+      "publisher": "National Inventors Hall of Fame",
+      "url": "https://www.invent.org/inductees/elijah-mccoy",
+      "note": "Supports the Colchester birth, the Underground Railroad family history, the Edinburgh study, the racial discrimination that blocked engineering work, the Michigan Central Railroad job, the oil-drip cup, the promotion to instructor, and the 'more than 50 patents' figure."
+    },
+    {
+      "title": "Elijah McCoy",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Elijah-McCoy",
+      "note": "Supports the large family, the 1868 marriage to Ann Elizabeth Stewart and her death after four years, the 1873 marriage to Mary Eleanora Delaney, the 1920 McCoy Manufacturing Company with McCoy as vice-president, the 1922 accident and Mary's death from its complications, and the 'more than 50 patents' figure. Britannica's birth year is marked uncertain and is not used as a precise claim."
+    },
+    {
+      "title": "Elijah McCoy",
+      "publisher": "Lemelson-MIT",
+      "url": "https://lemelson.mit.edu/resources/elijah-mccoy",
+      "note": "Supports the Colchester birth, the Scottish training as a master mechanic and engineer, the fireman/oilman job on the Michigan Central Railroad, the automatic oil cup, and the practice of stopping trains to oil the machinery."
+    },
+    {
+      "title": "The real McCoy",
+      "publisher": "World Wide Words (Michael Quinion)",
+      "url": "https://www.worldwidewords.org/qa-mcc1.html",
+      "publishedDate": "2011-02-12",
+      "note": "Supports the phrase history used in chapter five: 'A drappie o' the real MacKay' in an 1856 Scottish poem, the Mackay whisky slogan, and Robert Louis Stevenson's 1883 letter. Also supports the warning that the American phrase's origin is not settled and should not be attributed to Elijah McCoy as fact."
+    },
+    {
+      "title": "The meaning and origin of the expression: the real McCoy",
+      "publisher": "The Phrase Finder",
+      "url": "https://www.phrases.org.uk/meanings/real-mccoy.html",
+      "note": "Second independent check on the pre-McCoy Scottish 'real MacKay' usage and on the disputed origin of the American phrase. Used only for the phrase paragraph; no biographical facts are taken from it."
+    },
+    {
+      "title": "Elijah McCoy",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/history/elijah-mccoy",
+      "note": "Used as a cross-check for the parents' names, the 1837 arrival in Upper Canada, the Edinburgh training, the Ypsilanti years, the first and second marriages, the graphite lubricator, the 1920 company, the 1922 accident, the Eloise infirmary and the 1929 death. Its death-certificate note gives a birth date different from 2 May 1844, which is why the story gives the year only."
+    },
+    {
+      "title": "Elijah McCoy: inventor of the real McCoy",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/000/elijah-mccoy-inventor-of-the-real-mccoy.htm",
+      "publishedDate": "2023-02-10",
+      "note": "Second National Park Service page used to cross-check the railroad job, the 1872 patent, the later graphite lubricator, the company and the 1922 accident. Its '57 patents' figure is noted as the common count, not repeated as certain."
+    },
+    {
+      "title": "Elijah McCoy",
+      "publisher": "Biography.com",
+      "url": "https://www.biography.com/inventors/elijah-mccoy",
+      "publishedDate": "2021-04-01",
+      "note": "Cross-check only for the two marriages and the 10 October 1929 death. No unique or contestable claim rests on this source."
+    },
+    {
+      "title": "File:Elijah McCoy.jpg",
+      "publisher": "Wikimedia Commons / Ypsilanti Historical Society",
+      "url": "https://commons.wikimedia.org/wiki/File:Elijah_McCoy.jpg",
+      "note": "Hero image. Photograph of Elijah McCoy held by the Ypsilanti Historical Society; the Commons record says the original date is unknown and the scanned slide was made in 1973. Licence CC BY-SA 4.0; resized for the web, so the credit carries the licence and the society's holding."
+    },
+    {
+      "title": "File:US patent 129,843.png",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:US_patent_129%2C843.png",
+      "note": "Chapter image. Drawing page from U.S. Patent 129,843; public domain as a U.S. government patent document; converted to JPEG and resized."
+    },
+    {
+      "title": "File:Detroit Publishing - Michigan Central station, Ypsilanti, Mich..jpg",
+      "publisher": "Wikimedia Commons / Detroit Publishing Co.",
+      "url": "https://commons.wikimedia.org/wiki/File:Detroit_Publishing_-_Michigan_Central_station,_Ypsilanti,_Mich..jpg",
+      "note": "Chapter image. Hand-coloured Detroit Publishing Company photograph of the Michigan Central station at Ypsilanti, made around 1900; public domain; resized. It shows the station of a later decade than McCoy's 1870s employment, and the caption says so."
+    },
+    {
+      "title": "File:Wakefield Lubricator.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Wakefield_Lubricator.jpg",
+      "note": "Chapter image. Photograph of a Wakefield lubricator, used to show the kind of oil-feeding device that already existed before McCoy's patent. Licence CC BY 2.0; not resized."
+    },
+    {
+      "title": "File:Elijah McCoy Commemorative Historical Marker Ypsilanti Michigan.jpg",
+      "publisher": "Wikimedia Commons / Dwight Burdette",
+      "url": "https://commons.wikimedia.org/wiki/File:Elijah_McCoy_Commemorative_Historical_Marker_Ypsilanti_Michigan.jpg",
+      "note": "Chapter image. Photograph of the Elijah McCoy historical marker at the Ypsilanti District Library, taken 21 December 2011 by Dwight Burdette; licence CC BY 3.0; resized."
+    }
+  ],
+  "tags": [
+    "Elijah McCoy",
+    "inventor",
+    "lubricator",
+    "steam engines",
+    "railroads",
+    "Michigan Central Railroad",
+    "Ypsilanti",
+    "Detroit",
+    "Canada",
+    "Underground Railroad",
+    "patents",
+    "Black inventors",
+    "19th century",
+    "Industrial Age"
+  ],
+  "verified": true,
+  "verifiedAt": "2026-12-02"
+}

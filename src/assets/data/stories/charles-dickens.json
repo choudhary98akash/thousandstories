@@ -1,0 +1,305 @@
+{
+  "id": 28,
+  "slug": "charles-dickens",
+  "slugKey": "stories/charles-dickens",
+  "title": "The Boy at the River Window",
+  "personName": "Charles Dickens",
+  "person": {
+    "name": "Charles Dickens",
+    "gender": "male",
+    "bornLabel": "1812–1870"
+  },
+  "shortDescription": "His father was in a debtors' prison and he was pasting labels in a warehouse at twelve. Charles Dickens spent the rest of his life turning what he saw there into stories that made a whole country look at its poor.",
+  "country": "United Kingdom",
+  "state": "England",
+  "city": "Portsmouth",
+  "category": [
+    "Literature",
+    "Social Justice",
+    "Biography",
+    "History",
+    "Resilience"
+  ],
+  "birthYear": 1812,
+  "deathYear": 1870,
+  "storyDate": "1812–1870",
+  "heroImage": "assets/images/stories/charles-dickens/portrait.jpg",
+  "heroImageCaption": "Charles Dickens, photographed around 1860 by J. & C. Watkins · Public domain",
+  "introduction": "A twelve-year-old boy sits at a window above the River Thames, wrapping pots of blacking in blue paper and tying them with string. His father is in a prison for debt a few miles away. The wage is six shillings a week. Charles Dickens kept that window secret for most of his life, then wrote about it once, and spent thirty years turning the streets and workhouses and small hopes he had seen into stories that millions read. He made readers laugh, then made them look at what they would rather not see.",
+  "chapters": [
+    {
+      "heading": "The boy at the river window",
+      "paragraphs": [
+        "Charles Dickens was born on 7 February 1812 in Landport, a part of Portsmouth on the south coast of England. His father, John Dickens, was a clerk in the Navy Pay Office, a respectable job with a steady wage. Charles was the second child and the first son. When he was small the family moved to Chatham, in Kent, where he went to school, read everything he could find, and liked to act out stories for visitors.",
+        "Then the money ran out. John Dickens spent more than he earned and borrowed to cover the difference. In 1822 the family moved to a smaller house in Camden Town, in London, and began selling things. The books went first. Charles watched his small library disappear, volume by volume, and later said the loss of those books hurt him more than he could explain.",
+        "On 20 February 1824 his father was arrested for debt and taken to the Marshalsea, a prison in Southwark for people who could not pay what they owed. A debtor could be locked up until the debt was settled, which made it almost impossible to earn the money to settle it. John Dickens's wife and younger children moved into the prison with him, as the rules allowed. Charles did not.",
+        "He was sent to work. A relative found him a place at Warren's blacking factory near Hungerford Stairs, on the Thames. Blacking was the thick polish used on boots and shoes. His job was to wrap the finished pots: first in oil-paper, then in blue paper, then tie them with string, trim the paper neat, and paste on a printed label. He was twelve years old and earned six shillings a week.",
+        "The warehouse was old, damp and overrun with rats. From his recess by the window he could see the river and the coal barges. He lodged in a small room with a family in Camden Town, while his parents and the younger children were behind the prison wall. On Sundays his sister Fanny came from the Royal Academy of Music, where she was studying, and the two of them walked to the Marshalsea and spent the day with their family. Then the day ended and he walked back.",
+        "He never forgot it. Years later he wrote an account of those months and gave it to his friend John Forster, with instructions that it not be published while he lived. In it he described a child being thrown away in a warehouse, and the shame that followed him afterwards. The passage became one of the most famous pieces of English autobiography.",
+        "His mother had argued for sending him back to the warehouse, and he never fully forgave her for it. That small betrayal, from the person who should have protected him, stayed with him for fifty years."
+      ],
+      "media": {
+        "src": "assets/images/stories/charles-dickens/marshalsea.jpg",
+        "alt": "Engraving of the Marshalsea debtors' prison in Southwark, London, showing a high wall and buildings",
+        "caption": "The Marshalsea debtors' prison in Southwark, as drawn in the eighteenth century. John Dickens was held here for just over three months in 1824.",
+        "credit": "W. P., from Old and New London (1878) · Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The streets as a school",
+      "paragraphs": [
+        "The factory story has one detail that is still argued over. Dickens's own account places the work after his father's arrest. Modern researchers who went through the surviving business records, especially Michael Allen, think he may have started a few months earlier, in late 1823, and that memory put the beginning in a slightly different order. What is not in doubt is the work, the wage, the rats, or what it cost him.",
+        "After the factory, Dickens spent about two years at Wellington House Academy in Hampstead Road. He was a good pupil and a show-off, and he left around 1827, when the family's money problems returned. He was fifteen, and there would be no university.",
+        "In May 1827 he started work as a clerk in a solicitor's office in London. For a year and a half he copied documents, ran errands and watched lawyers at work. He learned how a case is built, how a court smells, and how quickly a poor man can be lost in a system built for people with money. Those lessons appear in his books again and again: in the Court of Chancery in Bleak House, in the lawyers of Pickwick, in the whole grinding machine of English law.",
+        "He taught himself shorthand, the fast writing system that reporters used to take down speech. It was hard and he was proud of it. By his early twenties he was reporting in the courts and then in Parliament for London newspapers. The work taught him to listen closely and write quickly. It also gave him a reason to walk all over London, through squares and alleys and riverside lanes, and to remember what he saw.",
+        "In December 1833 a short sketch of his appeared in the Monthly Magazine. It was called 'A Dinner at Poplar Walk,' and he was not paid for it. He later said he had walked the streets at night after seeing it in print, too excited to go home. He was twenty-one. The piece was small, comic and anonymous, and it pointed at everything that came next."
+      ]
+    },
+    {
+      "heading": "Boz and the Pickwick men",
+      "paragraphs": [
+        "The sketches kept coming. In February 1836 they were collected as Sketches by Boz, under the pen name he had borrowed from a family joke. The book did well enough to bring him a publisher and an offer: write comic text to go with a series of sporting prints, about a club of harmless fools travelling around England.",
+        "That series became The Pickwick Papers. The first monthly part appeared on 31 March 1836, and it did not sell well at first. Then, in the fourth part, a Cockney servant called Sam Weller walked in and started talking. Readers loved him. Sales climbed and climbed, to around forty thousand copies a month. Dickens was paid fourteen pounds for each part, then twenty-one.",
+        "He was twenty-four, and suddenly famous. People recognised him in the street. Strangers wrote to him. The name on the cover was 'Boz', and for a while that was the name people used.",
+        "On 2 April 1836, two days after the first Pickwick part went on sale, he married Catherine Thomson Hogarth at St Luke's Church in Chelsea. She was the daughter of George Hogarth, an editor and writer who had encouraged Dickens's early work. Over the next sixteen years they had ten children.",
+        "The monthly part shaped his whole working life. Each issue was about thirty pages of text with illustrations, and each one had a fixed date. He wrote to the deadline for the next twenty years. Readers waited a month, argued about what would happen, and queued for the next number. It was a slow, public way of telling a story, and it suited him exactly."
+      ],
+      "media": {
+        "src": "assets/images/stories/charles-dickens/pickwick.jpg",
+        "alt": "Title page of the first edition of The Pickwick Papers, signed by Charles Dickens",
+        "caption": "The title page of the first edition of The Pickwick Papers, from a copy Dickens signed. The monthly parts began in March 1836.",
+        "credit": "Charles Dickens / Brigham Young University copy · Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "A crowded house",
+      "paragraphs": [
+        "In May 1837 the household was hit by a death that Dickens never got over. Catherine's seventeen-year-old sister Mary Hogarth, who lived with them, was taken ill after a night at the theatre and died the next day. Dickens was devoted to her, and he carried the loss for years. When he came to write The Old Curiosity Shop, he made his heroine a young girl who dies, and he wrote those pages in tears.",
+        "The children came steadily: Charley in 1837, Mamie in 1838, Katey in 1839, Walter in 1841, Frank in 1844, Alfred in 1845, Sydney in 1847, Henry in 1849, Dora in 1850, and Plorn in 1852. Dora died at eight months old. The house was always full of children, guests, work and noise, and Dickens wrote through all of it.",
+        "The novels came in a rush. Oliver Twist followed Pickwick, then Nicholas Nickleby, The Old Curiosity Shop, Barnaby Rudge and Martin Chuzzlewit. He was also editing a magazine, cutting other people's manuscripts, giving speeches and sitting on committees. He did not seem able to stop.",
+        "In 1842 he sailed to the United States. He was thirty, and America treated him like a visiting king: crowds at the docks, banquets, speeches, reporters everywhere. Then he raised the subject of copyright. American publishers were printing British books without paying the authors, and his own novels were among the most reprinted. He said so in public. The press turned on him, and the tour soured. He put the experience into American Notes and into Martin Chuzzlewit, and some Americans never forgave him.",
+        "In 1843 he wrote A Christmas Carol in a few weeks, published it himself, and priced it low so that people would buy it. It sold fast. But the production costs were high and his profit was smaller than he had hoped. The book did not rescue his finances. What it did was fix a picture of the holiday in the minds of millions: the cold house, the warm fire, the goose, the change of heart."
+      ]
+    },
+    {
+      "heading": "The man who made readers wait",
+      "paragraphs": [
+        "The 1840s and 1850s were his great run. Dombey and Son, David Copperfield, Bleak House, Hard Times, Little Dorrit, A Tale of Two Cities, Great Expectations. Each one arrived in monthly or weekly parts, and each one made the country wait. A new Dickens novel was a public event: families read the parts aloud, argued about the characters, and wrote to him about them.",
+        "David Copperfield, published in 1850, was the closest to his own life. A boy sent to work in a warehouse, a father in debt, a childhood cut short: he moved the facts, changed the names, and let the story carry what the autobiography could not. He called it his favourite of his own books.",
+        "He was an editor as well as a writer. He ran Bentley's Miscellany, then Master Humphrey's Clock, then briefly the Daily News, then Household Words from 1850, and finally All the Year Round from 1859. He commissioned work, cut manuscripts, argued with writers, and gave unknown authors their first break. He also used the magazines for journalism about poverty, housing, sanitation and schools. The novels were not separate from the causes; the causes were the material.",
+        "In the 1850s he began giving public readings of his own work. He did not simply read. He performed: different voices for different characters, long pauses, sudden laughs, tears on cue. Audiences loved it. The readings made money and they drained him, and both facts mattered later.",
+        "In 1856 he bought Gad's Hill Place near Rochester, the house he had admired as a boy walking through Kent. It was the first home he owned rather than rented, and he wrote some of his last books in the study there."
+      ],
+      "media": {
+        "src": "assets/images/stories/charles-dickens/gads-hill.jpg",
+        "alt": "Gad's Hill Place, a white Georgian house with dark windows, near Higham in Kent",
+        "caption": "Gad's Hill Place near Rochester, Kent, which Dickens bought in 1856 and where he died in 1870.",
+        "credit": "Glen · CC BY 2.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "Two Americas",
+      "paragraphs": [
+        "The 1842 American tour had been meant as a triumph and turned into a fight. Dickens went back to Britain angry about copyright and wrote American Notes, a travel book that praised some things and cut into others. In Martin Chuzzlewit he put a whole American section in, and said what he thought of the country's boastfulness and its newspapers. It was funny and it was unfair, and it damaged his American sales for years.",
+        "Twenty-five years later he went back, this time to read. He was fifty-five and not well, and the tour was arranged with an eye on the money. It began on 2 December 1867 at the Tremont Temple in Boston, with A Christmas Carol and the comic trial from Pickwick. The hall was packed. The audience laughed at the names they knew and stood at the end.",
+        "The tour ran through the winter and ended in April 1868. He travelled by train through snow and ice, read almost every night, and caught cold after cold. The profit was enormous by the standards of the day, around twenty thousand pounds. The cost was his health. He wrote to friends about sleeplessness and exhaustion. His doctors told him to slow down, and he did not.",
+        "He had always been able to work himself past a limit. This time the limit was lower. He came home ill at fifty-six, and he did not get properly well again."
+      ]
+    },
+    {
+      "heading": "The carriage hanging over the river",
+      "paragraphs": [
+        "In 1858 his marriage broke apart in public. He and Catherine had been unhappy for years. In June he published a statement in his magazine Household Words and in The Times describing 'some domestic trouble of mine, of long-standing', and denying rumours about another woman. Catherine left the house. Their eldest son Charley went with her. Catherine's younger sister Georgina, who had lived with them since 1842 and ran the household, stayed with Dickens.",
+        "For years afterwards people linked his name with Ellen Ternan, a young actress he had met in 1857. Modern biographers have argued that there was a relationship. Dickens denied any scandal in public, and the surviving documents do not settle the question. What the documents do show is that on 9 June 1865 Ellen Ternan and her mother were travelling with him in a first-class carriage in Kent.",
+        "The boat train from Folkestone to London was running at about three in the afternoon. A section of track near Staplehurst was being replaced, and the foreman on duty had misread the timetable. The train came on at full speed and hit the gap. The engine crossed it. The carriages behind did not. Ten passengers were killed and forty were injured.",
+        "Dickens's carriage was the only one that did not fall into the stream below. It hung, tilted, caught on the broken bridge. He got the two women out and then went to work. He had a brandy flask and a top hat; he filled the hat with water and carried it to the injured, and he stayed with people who were dying. Then he climbed back into the swaying carriage to fetch the manuscript of the novel he was writing, Our Mutual Friend.",
+        "Four days later he wrote to his sister Letitia: 'I am a little shaken; not by the beating and dragging of the carriage... but by the work afterwards in taking out the dying and dead, which was most horrible.' He was not the same afterwards. He became nervous on trains. His son Henry said he never fully recovered. He did not speak about the crash in public except in a short postscript to the novel, and even there he kept the worst of it to himself."
+      ],
+      "media": {
+        "src": "assets/images/stories/charles-dickens/staplehurst.jpg",
+        "alt": "Engraving of the Staplehurst railway disaster of 1865, with wrecked carriages fallen from a bridge",
+        "caption": "The Staplehurst crash of 9 June 1865, as published in the Illustrated London News. Dickens helped rescue the injured and then went back for his manuscript.",
+        "credit": "Illustrated London News · Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The last page at Gad's Hill",
+      "paragraphs": [
+        "On 15 March 1870 Dickens gave his last public reading, at St James's Hall in London. He had been told by his doctors to stop. He closed with a short farewell to the audience, and the hall stood up. He was fifty-eight and looked older.",
+        "On 8 June he was at Gad's Hill, working on The Mystery of Edwin Drood, the novel he had not finished. He had dinner with Georgina. Afterwards he suffered a stroke. He never regained consciousness. He died the next day, 9 June 1870, five years to the day after the Staplehurst crash.",
+        "The family later reported that when Georgina asked him to lie down, he said, 'On the ground.' It is the kind of line people want from a writer, and it may even be true. The other famous line, 'Be natural, my children', which appeared in some obituaries, is treated by scholars as unreliable.",
+        "His will asked for a plain, quiet, inexpensive funeral, with no public announcement of the time or place, and no more than three plain coaches. He asked that his name be cut in plain English letters on his tomb, and that his claim to be remembered rest on his published works. He left about eighty thousand pounds.",
+        "The quiet funeral did not happen. Public feeling, The Times and his friend John Forster pushed for Westminster Abbey, and the family and executors agreed. He was buried in Poets' Corner on 14 June at half past nine in the morning, with twelve mourners. Then the grave was left open. For three days thousands of people filed past and threw flowers in. It was closed on 16 June. The stone reads: CHARLES DICKENS, BORN 7th FEBRUARY 1812, DIED 9th JUNE 1870.",
+        "He did not invent Christmas, and he did not fix the workhouses by himself. But fifteen novels, hundreds of sketches, thousands of letters and the magazines he built made readers see the children in the workhouse, the boy in the blacking warehouse, the clerk with too many children, the debtor in the cell. He gave them names and faces, and the country argued about them as if they were real. In a way they were."
+      ],
+      "media": {
+        "src": "assets/images/stories/charles-dickens/grave.jpg",
+        "alt": "The grave of Charles Dickens in Poets' Corner, Westminster Abbey, with flowers on the stone",
+        "caption": "Dickens's grave in Poets' Corner, Westminster Abbey. He had asked for a quiet private burial; the nation gave him a public one.",
+        "credit": "Zmbro · CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Biographical Sketch of Charles Dickens",
+      "publisher": "The Charles Dickens Letters Project (Michael Slater)",
+      "url": "https://dickensletters.com/content/biographical-sketch-michael-slater",
+      "publishedDate": "2015-07-15",
+      "note": "Core biographical spine: birth on 7 February 1812 at Landport, Portsmouth; parents John and Elizabeth; the move to Chatham and to Camden Town in 1822; John Dickens committed to the Marshalsea on 20 February 1824 and released on 28 May; the blacking factory at six shillings a week and the lodgings with Mrs Roylance; Wellington House Academy; the solicitor's clerkship from May 1827; shorthand and reporting; 'A Dinner at Poplar Walk' in December 1833; Pickwick from 31 March 1836; marriage on 2 April 1836; the children; Mary Hogarth's death; the editorships; the 1842 American tour; and the 1858 separation."
+    },
+    {
+      "title": "Charles Dickens: Commemorations",
+      "publisher": "Westminster Abbey",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-dickens",
+      "note": "Supports the death at Gad's Hill on 9 June 1870; the will's direction for a plain, private, inexpensive funeral and the request that his name be inscribed in plain English letters; the decision to bury him in Poets' Corner; the private funeral of 14 June 1870 with twelve mourners; the grave left open to the public from 14 to 16 June; and the wording of the grave inscription."
+    },
+    {
+      "title": "The Marshalsea Prison Grille",
+      "publisher": "Charles Dickens Museum",
+      "url": "https://dickensmuseum.com/blogs/charles-dickens-museum/64552835-the-marshalsea-prison-grille",
+      "note": "Supports the Marshalsea imprisonment of John Dickens in 1824, the family's move into the prison, the blacking-factory period and its emotional impact, and the museum's account of the debt crisis. The commonly cited debt figure of £40 10s is not used in the story."
+    },
+    {
+      "title": "The History of Charles Dickens' Birthplace",
+      "publisher": "Charles Dickens' Birthplace Museum",
+      "url": "https://charlesdickensbirthplace.co.uk/collections-stories/stories/the-history-of-charles-dickens-birthplace/",
+      "note": "Supports the Portsmouth birth and the family's early addresses, and is the reason the story gives the town and date without the disputed house-number detail."
+    },
+    {
+      "title": "How Charles Dickens Came to Be Born in Portsmouth",
+      "publisher": "Charles Dickens' Birthplace Museum",
+      "url": "https://charlesdickensbirthplace.co.uk/how-charles-dickens-came-to-be-born-portsmouth/",
+      "note": "Supports John Dickens's work as a Navy Pay Office clerk and the family's modest but respectable circumstances, used to avoid the 'born a pauper' myth."
+    },
+    {
+      "title": "The Life of the Author: Young Dickens",
+      "publisher": "New York Public Library",
+      "url": "http://web-static.nypl.org/exhibitions/lifeofauthor/1youngdickens.html",
+      "note": "Supports the blacking-factory setting at Hungerford Stairs, the rats, the view of the river, the wrapping and labelling work, and the autobiographical fragment Dickens gave to Forster. The fragment is a recollection, which is why the story says the chronology is disputed."
+    },
+    {
+      "title": "The Life of the Author: On Stage",
+      "publisher": "New York Public Library",
+      "url": "http://web-static.nypl.org/exhibitions/lifeofauthor/5onstage.html",
+      "note": "Supports the public readings, the 1867-68 American tour, the Boston opening, the physical cost of the tour, the farewell readings, and the reported profit of about £20,000."
+    },
+    {
+      "title": "The Life of the Author: Magician",
+      "publisher": "New York Public Library",
+      "url": "http://web-static.nypl.org/exhibitions/lifeofauthor/6magician.html",
+      "note": "Supports the death at Gad's Hill after a stroke, the will and the estate of about £80,000, and the burial arrangements. Used with Westminster Abbey as the second source for the death and burial."
+    },
+    {
+      "title": "Letter from Charles Dickens to Letitia Austin, 13 June 1865",
+      "publisher": "The Morgan Library & Museum",
+      "url": "https://www.themorgan.org/collection/A-Letter-from-Charles-Dickens/84",
+      "note": "Primary source for the exact quotation used in the story: 'I am a little shaken; not by the beating and dragging of the carriage... but by the work afterwards in taking out the dying and dead, which was most horrible.' Also supports the position of Dickens's carriage at Staplehurst."
+    },
+    {
+      "title": "Dickens and Our Mutual Friend: The Staplehurst Disaster",
+      "publisher": "The Dickens Project, University of California, Santa Cruz",
+      "url": "https://dickens.ucsc.edu/omf-scholarly-pages/dickens-and-our-mutual-friend/staplehurst-disaster/",
+      "note": "Supports the account of the crash: the Ternans travelling with Dickens, the carriage hanging on the broken bridge, the rescue work, and the return into the carriage for the Our Mutual Friend manuscript."
+    },
+    {
+      "title": "Staplehurst accident report, RAIL 1053/57",
+      "publisher": "The National Archives (UK)",
+      "url": "https://images.nationalarchives.gov.uk/asset/78392/",
+      "note": "Official accident record used to cross-check the date, the repair work on the track, the misread timetable, and the casualty figures of ten killed and forty injured."
+    },
+    {
+      "title": "Our Mutual Friend, Dickens, Staplehurst and the Thames",
+      "publisher": "British Library, English and Drama blog",
+      "url": "https://blogs.bl.uk/english-and-drama/2012/05/our-mutual-friend-dickens-staplehurst-and-the-thames.html",
+      "publishedDate": "2012-05-08",
+      "note": "Supports the retrieval of the manuscript and Dickens's postscript to Our Mutual Friend acknowledging the crash."
+    },
+    {
+      "title": "Charles Dickens: Newly discovered documents reveal truth about his death and burial",
+      "publisher": "The Conversation (Leon Litvack)",
+      "url": "https://theconversation.com/charles-dickens-newly-discovered-documents-reveal-truth-about-his-death-and-burial-130079",
+      "publishedDate": "2020-02-03",
+      "note": "Supports the account of how the Westminster Abbey burial was arranged, including the roles of John Forster and Dean Arthur Penrhyn Stanley, and the distinction between Dickens's stated wish for a local private burial and the family's consent to the Abbey."
+    },
+    {
+      "title": "Charles Dickens and the Blacking Factory",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/uk-england-london-66593580",
+      "publishedDate": "2023-08-26",
+      "note": "Reports Michael Allen's archival research on the blacking factory, including the possible late-1823 start and the move from Hungerford Stairs to Chandos Street. This is the source for the story's plain statement that the chronology is disputed."
+    },
+    {
+      "title": "Charles Dickens Begins Second American Tour",
+      "publisher": "Mass Moments, Massachusetts Foundation for the Humanities",
+      "url": "https://www.massmoments.org/moment-details/charles-dickens-begins-second-american-tour.html",
+      "note": "Supports the 2 December 1867 opening at the Tremont Temple in Boston, the programme of A Christmas Carol and the trial from Pickwick, and the exhausting itinerary of the 1867-68 tour."
+    },
+    {
+      "title": "Personal statement, Household Words, June 1858",
+      "publisher": "Dickens Journals Online",
+      "url": "https://www.djo.org.uk/indexes/articles/personal.html",
+      "note": "Primary text of the 1858 statement, including the phrase 'some domestic trouble of mine, of long-standing'. Used for the separation chapter without repeating the statement's claims about the rumours as fact."
+    },
+    {
+      "title": "The 1858 Separation and the 'Violated Letter'",
+      "publisher": "Victorian Web (Patrick Leary)",
+      "url": "https://victorianweb.org/authors/dickens/leary.html",
+      "note": "Second source for the 1858 separation, the public statement, the press reaction, and the household arrangements afterwards, including Georgina Hogarth remaining with Dickens."
+    },
+    {
+      "title": "File:Charles Dickens circa 1860.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_circa_1860.jpg",
+      "note": "Hero image. Photograph of Charles Dickens by J. & C. Watkins, circa 1860; public domain; resized for the web."
+    },
+    {
+      "title": "File:Marshalsea prison, London, 18th century (3).jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Marshalsea_prison,_London,_18th_century_(3).jpg",
+      "note": "Chapter image. Engraving of the Marshalsea from Edward Walford, Old and New London (1878); public domain; resized. It shows the prison site, not Dickens."
+    },
+    {
+      "title": "File:Charles Dickens - Pickwick Papers, autographed first edition title page.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_-_Pickwick_Papers,_autographed_first_edition_title_page.jpg",
+      "note": "Chapter image. Title page of the first edition of The Pickwick Papers, autographed by Dickens; public domain; resized."
+    },
+    {
+      "title": "File:Staplehurst rail crash.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Staplehurst_rail_crash.jpg",
+      "note": "Chapter image. Engraving of the Staplehurst crash published in the Illustrated London News in 1865; public domain; resized."
+    },
+    {
+      "title": "File:Gads HIll Place, Higham, Kent.jpg",
+      "publisher": "Wikimedia Commons / Glen (Flickr)",
+      "url": "https://commons.wikimedia.org/wiki/File:Gads_HIll_Place,_Higham,_Kent.jpg",
+      "note": "Chapter image. Photograph of Gad's Hill Place taken in 2012; licence CC BY 2.0; resized. The credit names the photographer and the licence."
+    },
+    {
+      "title": "File:Charles Dickens grave.jpg",
+      "publisher": "Wikimedia Commons / Zmbro",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_grave.jpg",
+      "note": "Chapter image. Photograph of Dickens's grave in Poets' Corner taken in 2022; licence CC BY-SA 4.0; resized. The credit names the photographer and the licence."
+    }
+  ],
+  "tags": [
+    "charles-dickens",
+    "victorian-era",
+    "english-literature",
+    "novelist",
+    "social-reform",
+    "child-labour",
+    "debtors-prison",
+    "london",
+    "serial-fiction",
+    "public-readings",
+    "staplehurst-crash",
+    "family-life",
+    "poverty-and-class",
+    "storytelling"
+  ],
+  "verified": true,
+  "verifiedAt": "2026-12-02"
+}
