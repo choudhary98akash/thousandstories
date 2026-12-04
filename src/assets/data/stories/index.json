@@ -898,5 +898,46 @@
       "storytelling"
     ],
     "verified": true
+  },
+  {
+    "id": 29,
+    "slug": "bessie-coleman",
+    "personName": "Bessie Coleman",
+    "title": "The Girl Who Crossed the Sea to Fly",
+    "shortDescription": "A cotton-field girl from Texas was turned away by the flying schools at home. She learned French, crossed the Atlantic alone, and came back with a pilot's licence. For five years she flew at fairs and air shows. She would not take money that asked her to make her own people look small.",
+    "country": "United States",
+    "state": "Texas",
+    "city": "Waxahachie",
+    "category": [
+      "Technology",
+      "History",
+      "Courage",
+      "Women Who Changed History",
+      "Social Change",
+      "Resilience"
+    ],
+    "birthYear": 1892,
+    "deathYear": 1926,
+    "storyDate": "1892–1926",
+    "heroImage": "assets/images/stories/bessie-coleman/portrait.jpg",
+    "tags": [
+      "Bessie Coleman",
+      "aviation",
+      "first African American woman pilot",
+      "FAI licence",
+      "Le Crotoy",
+      "Caudron",
+      "Chicago",
+      "Waxahachie",
+      "barnstorming",
+      "Jim Crow",
+      "segregation",
+      "Queen Bess",
+      "Curtiss Jenny",
+      "Jacksonville",
+      "Black history",
+      "women in aviation"
+    ],
+    "verified": true
   }
 ]
