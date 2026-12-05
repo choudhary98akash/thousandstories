@@ -939,5 +939,47 @@
       "women in aviation"
     ],
     "verified": true
+  },
+  {
+    "id": 30,
+    "slug": "susan-la-flesche-picotte",
+    "personName": "Susan La Flesche Picotte",
+    "title": "The Doctor Who Came",
+    "shortDescription": "A girl on the Omaha Reservation watched a white doctor refuse to come to a dying woman. She decided to become the doctor herself. She crossed the country for medical school, came home with a degree, and spent her life riding across the prairie to reach patients no one else would treat.",
+    "country": "United States",
+    "state": "Nebraska",
+    "city": "Walthill",
+    "category": [
+      "Medicine",
+      "History",
+      "Courage",
+      "Social Change",
+      "Women Who Changed History",
+      "Resilience"
+    ],
+    "birthYear": 1865,
+    "deathYear": 1915,
+    "storyDate": "1865–1915",
+    "heroImage": "assets/images/stories/susan-la-flesche-picotte/portrait.jpg",
+    "tags": [
+      "Susan La Flesche Picotte",
+      "Omaha tribe",
+      "Native American history",
+      "medicine",
+      "first Native American woman doctor",
+      "Woman's Medical College of Pennsylvania",
+      "Hampton Institute",
+      "Nebraska",
+      "Omaha Reservation",
+      "Walthill",
+      "Bancroft",
+      "tuberculosis",
+      "public health",
+      "Walthill Hospital",
+      "Alice Fletcher",
+      "Henry Picotte",
+      "women in medicine"
+    ],
+    "verified": true
   }
 ]

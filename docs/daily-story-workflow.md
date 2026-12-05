@@ -156,6 +156,12 @@ EXTRA (optional): <anything specifically worth covering>
 
 ## Step 0 — choosing the person (when the user asks for a name round)
 
+**Before pitching, read `memory/rejected-story-names.md`.** It lists every name
+the user has rejected, every story already written, and every name recently
+pitched but not chosen. Never show a listed name again unless the user
+explicitly asks for it. When the user rejects a new name, add it to that file in
+the same session.
+
 Pitch 6–8 names at once, never one at a time. Every pitch must clear four gates
 *before* it is offered.
 
