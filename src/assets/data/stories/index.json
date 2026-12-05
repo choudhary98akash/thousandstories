@@ -1023,5 +1023,52 @@
       "scientific error"
     ],
     "verified": true
+  },
+  {
+    "id": 32,
+    "slug": "douglas-nicholls",
+    "personName": "Douglas Nicholls",
+    "title": "Equal Duties",
+    "shortDescription": "A boy from a Murray River mission slept under hessian sacks in Melbourne, then became a League footballer, a pastor and a leader. In 1972 he was the first Aboriginal Australian knighted. In 1976 he became Governor of South Australia — and he never stopped calling himself an Aboriginal.",
+    "country": "Australia",
+    "state": "New South Wales",
+    "city": "Cummeragunja",
+    "category": [
+      "Sports",
+      "Civil Rights",
+      "Social Change",
+      "History",
+      "Leadership",
+      "Religion"
+    ],
+    "birthYear": 1906,
+    "deathYear": 1988,
+    "storyDate": "1906–1988",
+    "heroImage": "assets/images/stories/douglas-nicholls/portrait-1931.jpg",
+    "tags": [
+      "Douglas Nicholls",
+      "Sir Doug Nicholls",
+      "Yorta Yorta",
+      "Cummeragunja",
+      "Australia",
+      "Aboriginal rights",
+      "civil rights",
+      "Australian Rules football",
+      "Fitzroy",
+      "Northcote",
+      "Haydn Bunton",
+      "William Cooper",
+      "Day of Mourning",
+      "1938",
+      "1967 referendum",
+      "Churches of Christ",
+      "Gore Street",
+      "Governor of South Australia",
+      "Don Dunstan",
+      "knighthood",
+      "NAIDOC",
+      "reconciliation"
+    ],
+    "verified": true
   }
 ]
