@@ -981,5 +981,47 @@
       "women in medicine"
     ],
     "verified": true
+  },
+  {
+    "id": 31,
+    "slug": "hideyo-noguchi",
+    "personName": "Hideyo Noguchi",
+    "title": "Too Small to See",
+    "shortDescription": "A farmer's son with a burned hand became one of the world's most celebrated germ hunters. He helped prove that syphilis could destroy the brain, and he crossed the ocean to chase yellow fever. Some of his answers were wrong. He died of the disease he was trying to solve.",
+    "country": "Japan",
+    "state": "Fukushima",
+    "city": "Inawashiro",
+    "category": [
+      "Medicine",
+      "Science",
+      "History",
+      "Courage",
+      "Resilience",
+      "Disability & Achievement"
+    ],
+    "birthYear": 1876,
+    "deathYear": 1928,
+    "storyDate": "1876–1928",
+    "heroImage": "assets/images/stories/hideyo-noguchi/portrait.jpg",
+    "tags": [
+      "Hideyo Noguchi",
+      "bacteriology",
+      "syphilis",
+      "neurosyphilis",
+      "yellow fever",
+      "Rockefeller Institute",
+      "Japan",
+      "Fukushima",
+      "Inawashiro",
+      "medicine",
+      "medical research",
+      "Ghana",
+      "Accra",
+      "Nobel Prize",
+      "thousand-yen note",
+      "disability",
+      "scientific error"
+    ],
+    "verified": true
   }
 ]
