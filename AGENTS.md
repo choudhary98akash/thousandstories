@@ -1,41 +1,25 @@
 # A Thousand Stories — Agent Instructions
 
-A factual storytelling platform: 1,000 real-world stories of real people, hosted on GitHub Pages.
-Stack: Angular (latest stable), TypeScript, SCSS, Angular Router, RxJS. No backend in Phase 1 — all data is static JSON.
-The ONE architectural fact: this is a fully static Angular SPA deployed to GitHub Pages; story data lives in `src/assets/data/*.json` and images in `src/assets/images/stories/`.
+A factual storytelling platform: 1,000 real stories of real people. Static Angular SPA on GitHub Pages, no backend in Phase 1. Story data: `src/assets/data/*.json`. Images: `src/assets/images/stories/`.
 
-## Read order (progressive disclosure)
-- Always loaded: rules.md (this file's router content stays lean)
-- Product context when asked or relevant: PRD.md
-- Navigation/architecture: STRUCTURE.md
-- UI/design work: Read COLOR.md first
-- Decisions before changing architecture: DECISIONS.md
-- Current phase & blockers: PROJECT_STATUS.md
-- Session memory: consult MEMORY.md index, load matching topic files on demand
-- Daily story pipeline (input format, length, images, per-story flow): docs/daily-story-workflow.md — MANDATORY before writing any story
+## Read on demand (never all at once)
+- Product: `PRD.md` · Architecture: `STRUCTURE.md` · Decisions: `DECISIONS.md`
+- UI/design work: `COLOR.md` first
+- Status: **top 60 lines** of `PROJECT_STATUS.md` only (full history: `docs/log/`)
+- Memory: `MEMORY.md` index, then load one matching topic file
+- Story work: `docs/daily-story-workflow.md` (mandatory) · JSON shape: `docs/story-template.md` · name rounds: `docs/step-0-name-round.md`
 
 ## Commands
-- Install: npm install (or ng new — confirm package manager)
-- Dev:     ng serve
-- Test:    ng test
-- Lint:    ng lint
-- Build:   ng build --configuration production
-- NEVER run: deploy commands — CI/CD via GitHub Actions only
+`ng serve` · `ng test` · `ng lint` · `ng build --configuration production` · `npm install`
+Never run deploy commands — CI/CD via GitHub Actions only.
 
 ## Code style
-- Use Angular standalone components (default since Angular 19+). Reason: modern Angular pattern, no NgModule boilerplate.
-- Use SCSS (not CSS). Reason: PRD specifies SCSS.
-- Use Angular signals where applicable. Reason: modern reactivity model.
-- Never use `any` type. Reason: TypeScript strictness.
-- Lazy-load all routes. Reason: performance on static hosting.
+Standalone components (Angular 19+), SCSS only, Angular signals where applicable, no `any`, lazy-load all routes.
 
 ## Boundaries
-- Allowed: src/, docs/, .github/
-- Ask first: angular.json, package.json deps, .github/workflows/
-- Never touch: node_modules/, dist/, .angular/, *.generated.*, .env
+Allowed: `src/`, `docs/`, `.github/`. Ask first: `angular.json`, `package.json` deps, `.github/workflows/`. Never: `node_modules/`, `dist/`, `.angular/`, `*.generated.*`, `.env`.
 
 ## Definition of Done
-- [ ] ng build passes
-- [ ] ng test passes (relevant subset)
-- [ ] ng lint clean
-- [ ] new convention discovered? added to rules/context file
+`ng build --configuration production`, `ng test` (relevant subset) and `ng lint` pass; new convention recorded in a rules file.
+
+Mandatory rules (permissions, story content, fact-checking, accessibility) are in `rules.md`, loaded automatically.

@@ -56,6 +56,9 @@ thousandstories/
 │       └── deploy.yml                       # CI: sitemap → build → prerender → GitHub Pages
 ├── docs/
 │   ├── daily-story-workflow.md              # Story-writing pipeline (mandatory)
+│   ├── story-template.md                    # JSON skeleton for a new story file
+│   ├── step-0-name-round.md                 # Name-round gates (read only on name rounds)
+│   ├── log/                                 # Archived PROJECT_STATUS history
 │   └── (PRD, decisions, status, color…)
 ├── memory/                                  # LOCAL session memory (gitignored) — see MEMORY.md
 ├── angular.json

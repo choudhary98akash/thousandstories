@@ -29,3 +29,6 @@ MEMORY.md
 # Logs
 *.log
 NOTES.MD
+
+# Token-diet backups (see revtokens.md)
+.revtokens-backup/
