@@ -1070,5 +1070,39 @@
       "reconciliation"
     ],
     "verified": true
+  },
+  {
+    "id": 33,
+    "slug": "anders-zorn",
+    "personName": "Anders Zorn",
+    "title": "Light on Water",
+    "shortDescription": "Born on a small farm to a mother who washed bottles and a father he never met, Anders Zorn learned to paint light on water — then painted presidents, kings and the people of his own village.",
+    "country": "Sweden",
+    "state": "Dalarna",
+    "city": "Mora",
+    "category": [
+      "Art",
+      "Painting",
+      "Biography",
+      "Entrepreneurship",
+      "History"
+    ],
+    "birthYear": 1860,
+    "deathYear": 1920,
+    "storyDate": "1860–1920",
+    "heroImage": "assets/images/stories/anders-zorn/portrait-1908.jpg",
+    "tags": [
+      "Anders Zorn",
+      "Zorngården",
+      "Mora",
+      "Dalarna",
+      "Sweden",
+      "portrait painting",
+      "watercolour",
+      "etching",
+      "Gilded Age",
+      "rags to riches"
+    ],
+    "verified": true
   }
 ]
