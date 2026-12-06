@@ -1104,5 +1104,38 @@
       "rags to riches"
     ],
     "verified": true
+  },
+  {
+    "id": 34,
+    "slug": "kipchoge-keino",
+    "personName": "Kipchoge Keino",
+    "title": "The Boy by the Grain Store",
+    "shortDescription": "Orphaned in Kenya's Nandi Hills, he ran barefoot to school, beat the world at Mexico City, and then built a home for children left with nothing.",
+    "country": "Kenya",
+    "state": "Nandi County",
+    "city": "Kipsamo",
+    "category": [
+      "Sport",
+      "Athletics",
+      "Philanthropy",
+      "Africa",
+      "Resilience"
+    ],
+    "birthYear": 1940,
+    "storyDate": "1940–",
+    "heroImage": "assets/images/stories/kipchoge-keino/keino-1967.jpg",
+    "tags": [
+      "Kip Keino",
+      "Kenya",
+      "Nandi Hills",
+      "Olympics",
+      "Mexico City 1968",
+      "Munich 1972",
+      "middle distance",
+      "steeplechase",
+      "orphanage",
+      "Eldoret"
+    ],
+    "verified": true
   }
 ]
