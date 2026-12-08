@@ -1137,5 +1137,131 @@
       "Eldoret"
     ],
     "verified": true
+  },
+  {
+    "id": 35,
+    "slug": "tom-longboat-ran-his-own-race",
+    "personName": "Tom Longboat",
+    "title": "The Runner Who Kept Going",
+    "shortDescription": "An Onondaga boy who escaped a residential school and ran from poverty to the world's biggest races, then kept going when fame did not protect him.",
+    "country": "Canada",
+    "state": "Ontario",
+    "city": "Ohsweken, Six Nations of the Grand River",
+    "category": [
+      "Sport",
+      "Indigenous history",
+      "Perseverance"
+    ],
+    "birthYear": 1886,
+    "deathYear": 1949,
+    "storyDate": "1886–1949",
+    "heroImage": "assets/images/stories/tom-longboat-ran-his-own-race/longboat-running-1907.jpg",
+    "tags": [
+      "tom longboat",
+      "onondaga",
+      "six nations",
+      "canada",
+      "boston marathon",
+      "indigenous athlete",
+      "residential school",
+      "world war one",
+      "distance running"
+    ],
+    "verified": true
+  },
+  {
+    "id": 36,
+    "slug": "ayyankali-the-bells-on-the-forbidden-road",
+    "personName": "Ayyankali",
+    "title": "The Bells on the Forbidden Road",
+    "shortDescription": "A Pulaya farm worker in Travancore who could not read drove a cart down a forbidden road, then spent his life opening roads, schools, and dignity for his people.",
+    "country": "India",
+    "state": "Kerala (Travancore)",
+    "city": "Venganoor, Thiruvananthapuram",
+    "category": [
+      "Social Change",
+      "Education",
+      "Civil Rights",
+      "History"
+    ],
+    "birthYear": 1863,
+    "deathYear": 1941,
+    "storyDate": "1863–1941",
+    "heroImage": "assets/images/stories/ayyankali/ayyankali-family-iyer.jpg",
+    "tags": [
+      "ayyankali",
+      "kerala",
+      "travancore",
+      "dalit rights",
+      "social reform",
+      "education",
+      "caste discrimination",
+      "civil rights",
+      "india"
+    ],
+    "verified": true
+  },
+  {
+    "id": 37,
+    "slug": "apolinario-mabini-the-mind-the-revolution-carried",
+    "personName": "Apolinario Mabini",
+    "title": "The Mind the Revolution Carried",
+    "shortDescription": "A poor boy from Batangas who lost the use of his legs to polio, then became the chief thinker of the first Philippine republic and refused to bow to a new empire.",
+    "country": "Philippines",
+    "state": "Batangas",
+    "city": "Tanauan",
+    "category": [
+      "Politics",
+      "Independence",
+      "History",
+      "Disability"
+    ],
+    "birthYear": 1864,
+    "deathYear": 1903,
+    "storyDate": "1864–1903",
+    "heroImage": "assets/images/stories/apolinario-mabini-the-mind-the-revolution-carried/mabini-nhcp-portrait.jpg",
+    "tags": [
+      "apolinario mabini",
+      "philippines",
+      "philippine revolution",
+      "first philippine republic",
+      "independence",
+      "disability",
+      "polio",
+      "history"
+    ],
+    "verified": true
+  },
+  {
+    "id": 38,
+    "slug": "hawa-abdi-to-hawa",
+    "personName": "Hawa Abdi",
+    "title": "To Hawa",
+    "shortDescription": "A Somali doctor who turned her family farm into a clinic and refuge, opened the gate to every clan, and stood her ground when gunmen came.",
+    "country": "Somalia",
+    "state": "Lower Shabelle",
+    "city": "Afgooye",
+    "category": [
+      "Medicine",
+      "Human Rights",
+      "Social Change",
+      "Courage",
+      "Women Who Changed History"
+    ],
+    "birthYear": 1947,
+    "deathYear": 2020,
+    "storyDate": "1947–2020",
+    "heroImage": "assets/images/stories/hawa-abdi-to-hawa/hawa-abdi-portrait.jpg",
+    "tags": [
+      "hawa abdi",
+      "somalia",
+      "doctor",
+      "humanitarian",
+      "women in medicine",
+      "civil war",
+      "refugees",
+      "courage"
+    ],
+    "verified": true
   }
 ]
