@@ -1263,5 +1263,37 @@
       "courage"
     ],
     "verified": true
+  },
+  {
+    "id": 39,
+    "slug": "taha-hussein",
+    "personName": "Taha Hussein",
+    "title": "The Light He Made",
+    "shortDescription": "A blind boy from a poor Egyptian village learned his way to the Sorbonne and then opened the school door for millions.",
+    "country": "Egypt",
+    "state": "Minya Governorate",
+    "city": "Izbet el Kilo, near Maghagha",
+    "category": [
+      "Education",
+      "Literature",
+      "Disability"
+    ],
+    "birthYear": 1889,
+    "deathYear": 1973,
+    "storyDate": "1889–1973",
+    "heroImage": "assets/images/stories/taha-hussein/taha-hussein-portrait.jpg",
+    "tags": [
+      "Egypt",
+      "blindness",
+      "education",
+      "Arabic literature",
+      "Al-Azhar",
+      "Sorbonne",
+      "Minister of Education",
+      "disability",
+      "Minya",
+      "Cairo"
+    ],
+    "verified": true
   }
 ]
