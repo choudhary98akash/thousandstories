@@ -1295,5 +1295,35 @@
       "Cairo"
     ],
     "verified": true
+  },
+  {
+    "id": 40,
+    "slug": "ali-farka-toure",
+    "personName": "Ali Farka Toure",
+    "title": "The River Kept His Song",
+    "shortDescription": "A river-town boy from northern Mali followed a forbidden guitar sound, carried Mali's music to the world, and went home to serve his town.",
+    "country": "Mali",
+    "state": "Tombouctou Region",
+    "city": "Niafunke",
+    "category": [
+      "Music",
+      "Culture",
+      "Perseverance"
+    ],
+    "birthYear": 1939,
+    "deathYear": 2006,
+    "storyDate": "1939-2006",
+    "heroImage": "assets/images/stories/ali-farka-toure/ali-farka-toure-2005.jpg",
+    "tags": [
+      "Mali",
+      "music",
+      "Niafunke",
+      "Niger River",
+      "guitar",
+      "desert blues",
+      "Grammy",
+      "West Africa"
+    ],
+    "verified": true
   }
 ]
