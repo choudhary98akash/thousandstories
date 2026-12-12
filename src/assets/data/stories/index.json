@@ -1325,5 +1325,37 @@
       "West Africa"
     ],
     "verified": true
+  },
+  {
+    "id": 41,
+    "slug": "chung-ju-yung",
+    "personName": "Chung Ju-yung",
+    "title": "The Man Who Built from Nothing",
+    "shortDescription": "A poor farm boy in Korea left home with little schooling, lost businesses under war and colonial rule, and kept starting again until he built Hyundai.",
+    "country": "South Korea",
+    "state": "Born in Tongchon, Kangwon (now in North Korea)",
+    "city": "Seoul / Ulsan",
+    "category": [
+      "Entrepreneurship",
+      "Perseverance",
+      "Rags to Riches"
+    ],
+    "birthYear": 1915,
+    "deathYear": 2001,
+    "storyDate": "1915-2001",
+    "heroImage": "assets/images/stories/chung-ju-yung/chung-ju-yung-1998.jpg",
+    "tags": [
+      "South Korea",
+      "Hyundai",
+      "entrepreneurship",
+      "rags to riches",
+      "Tongchon",
+      "Ulsan",
+      "shipbuilding",
+      "cars",
+      "Korean War",
+      "perseverance"
+    ],
+    "verified": true
   }
 ]
