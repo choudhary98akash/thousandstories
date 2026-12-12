@@ -1357,5 +1357,36 @@
       "perseverance"
     ],
     "verified": true
+  },
+  {
+    "id": 42,
+    "slug": "dashrath-manjhi",
+    "personName": "Dashrath Manjhi",
+    "title": "The Man Who Moved a Mountain for Love",
+    "shortDescription": "A poor labourer in Bihar lost his wife after a mountain blocked the way to help. With a hammer and chisel, he spent 22 years carving a road through the rock.",
+    "country": "India",
+    "state": "Bihar",
+    "city": "Gehlaur, near Gaya",
+    "category": [
+      "Perseverance",
+      "Rags to Riches",
+      "Social Change"
+    ],
+    "birthYear": 1934,
+    "deathYear": 2007,
+    "storyDate": "1934-2007",
+    "heroImage": "assets/images/stories/dashrath-manjhi/dashrath-manjhi-stamp-2016.jpg",
+    "tags": [
+      "India",
+      "Bihar",
+      "Gehlaur",
+      "Dashrath Manjhi",
+      "Mountain Man",
+      "love",
+      "perseverance",
+      "social change",
+      "rags to riches"
+    ],
+    "verified": true
   }
 ]
