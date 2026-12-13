@@ -1388,5 +1388,33 @@
       "rags to riches"
     ],
     "verified": true
+  },
+  {
+    "id": 43,
+    "slug": "sakichi-toyoda",
+    "personName": "Sakichi Toyoda",
+    "title": "The Loom That Stopped Itself",
+    "shortDescription": "A poor carpenter's son from a Japanese village built a loom that stopped when a thread broke — and his family's name ended up on cars all over the world.",
+    "country": "Japan",
+    "state": "Shizuoka",
+    "city": "Kosai",
+    "category": [
+      "Technology",
+      "Entrepreneurship"
+    ],
+    "birthYear": 1867,
+    "deathYear": 1930,
+    "storyDate": "1867–1930",
+    "heroImage": "assets/images/stories/sakichi-toyoda/portrait-1867-1930.jpg",
+    "tags": [
+      "inventor",
+      "looms",
+      "Toyota",
+      "Japan",
+      "Meiji era",
+      "manufacturing",
+      "automatic loom"
+    ],
+    "verified": true
   }
 ]

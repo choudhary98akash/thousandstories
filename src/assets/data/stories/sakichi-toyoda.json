@@ -1,0 +1,197 @@
+{
+  "id": 43,
+  "slug": "sakichi-toyoda",
+  "slugKey": "stories/sakichi-toyoda",
+  "title": "The Loom That Stopped Itself",
+  "personName": "Sakichi Toyoda",
+  "person": {
+    "name": "Sakichi Toyoda",
+    "gender": "male",
+    "bornLabel": "1867–1930"
+  },
+  "shortDescription": "A poor carpenter's son from a Japanese village built a loom that stopped when a thread broke — and his family's name ended up on cars all over the world.",
+  "country": "Japan",
+  "state": "Shizuoka",
+  "city": "Kosai",
+  "category": ["Technology", "Entrepreneurship"],
+  "birthYear": 1867,
+  "deathYear": 1930,
+  "storyDate": "1867–1930",
+  "heroImage": "assets/images/stories/sakichi-toyoda/portrait-1867-1930.jpg",
+  "heroImageCaption": "Sakichi Toyoda, the Japanese inventor of the automatic loom and founder of the Toyoda companies. Photograph from the National Diet Library, taken before 1930. Public domain.",
+  "introduction": "One spring morning in 1890, a young man from a poor village in central Japan stood in a hall in Tokyo and watched machines his country could not yet build. Almost every good loom in the room had come from abroad. He came back the next day, and the day after, until he had spent a month there, taking the machines apart with his eyes. His name was Sakichi Toyoda. He had an elementary school education, a carpenter's hands and no money. Forty years later, Platt Brothers of England, the largest loom maker in the world, would buy his design — and that money would help his son begin a car company called Toyota.",
+  "chapters": [
+    {
+      "heading": "The Boy in the Barn",
+      "paragraphs": [
+        "Sakichi Toyoda was born on 19 March 1867, in Yamaguchi, a village in Totomi province on the Pacific coast of central Japan. The place is now part of Kosai, in Shizuoka prefecture. He was the eldest son of Ikichi Toyoda, a farmer who also worked as a carpenter, and his wife Ei. Ikichi was good with wood, and neighbours relied on him.",
+        "The year of his birth was a hinge in Japanese history. The old government of the shogun, the military ruler, was in its final months. A new government would soon rule in the name of the emperor and open the country to trade. Foreign machines were arriving. Most villages saw none of that wealth. Sakichi's village was poor; the company history says the whole village was “plagued with poverty”.",
+        "He finished elementary school and went to work as his father's assistant, carrying tools and learning how wood fits to wood. On days when there was no carpentry, he read newspapers and magazines. He gathered the village boys into an evening study group so they could teach themselves. In 1885, when he was eighteen, the government created a patent system: a law that gave an inventor the only right to make and sell his invention for a set number of years. He read about it and decided. He would live by invention.",
+        "Around him, farm women worked hand looms. A loom holds tight threads called the warp and passes another thread, the weft, back and forth between them; the weft rides in a small wooden boat called a shuttle. In a hand loom, one hand sends the shuttle through the threads and the other pulls the frame that tightens each new line of cloth. Two hands, one job at a time. He thought he could make it faster. He set up in a barn and began to build. He built a loom, tried it, broke it and built again. The neighbours thought he was strange — a young man with a trade, wasting his days in a shed with wood and string.",
+        "In 1890 he travelled to Tokyo for the Third National Industrial Exhibition in Ueno. The hall was full of machines. He noticed how few of them were Japanese. He returned day after day for almost a month, learning how each machine moved. Then he went home to the barn."
+      ],
+      "media": {
+        "src": "assets/images/stories/sakichi-toyoda/birthplace-kosai.jpg",
+        "alt": "The rebuilt birthplace of Sakichi Toyoda: a low wooden Japanese house with a tiled roof, standing behind a small garden.",
+        "caption": "The rebuilt birthplace of Sakichi Toyoda in Kosai, Shizuoka, now a memorial hall. He was born in a house like this one in 1867.",
+        "credit": "Photo: Yanajin33 · CC BY-SA 3.0 · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "Patent Number 1195",
+      "paragraphs": [
+        "That autumn he finished the Toyoda wooden hand loom. It needed one hand instead of two. The free hand could do the next job, and the cloth came out more even. It made forty to fifty per cent more cloth in the same time. In 1891 the patent office gave him patent number 1195. He was twenty-four. The loom sold well and was widely used, and it gave him a name in the trade.",
+        "A patent does not feed a family. He needed money and proof, so in 1892 he opened a small weaving factory in Taito ward, Tokyo, and ran his own looms inside it. Wholesalers in the city liked the cloth and asked for more. The business still lost money, and after a year he closed it and went home. He had a patent and no factory.",
+        "A pattern began there. When something failed, he did not change the aim; he changed the place. A relative lived in Toyohashi, a city in Aichi, and Sakichi moved into his uncle's house to work on a power loom — a loom driven by steam instead of arms. His uncle's house gave him a roof and a workshop. The question he carried there was bigger than a hand loom: could the whole motion be driven by something other than a person's arm?",
+        "Power looms cost money. So in 1894 he invented something smaller and sold it: a winding machine that prepared thread far faster than the old way. It was not the machine he wanted to build. It was the machine that paid for the next attempt. It would not be the last time he built one thing to fund another."
+      ],
+      "media": {
+        "src": "assets/images/stories/sakichi-toyoda/wooden-hand-loom-1890.jpg",
+        "alt": "A large wooden hand loom with a comb-like frame and rows of threads, displayed in a museum hall.",
+        "caption": "The Toyoda-style wooden hand loom of 1890. It needed one hand instead of two and made forty to fifty per cent more cloth.",
+        "credit": "Photo: Yanajin33 · CC BY-SA 3.0 · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "Steam, and a Trial That Failed",
+      "paragraphs": [
+        "In 1896 he finished the Toyoda power loom. It was built of wood and steel and driven by steam, and a device stopped it when the weft thread ran out. It was the first power loom made in Japan. Steam changed the size of the question. A hand loom made cloth at the speed of a person. A power loom made it at the speed of an engine, and an engine does not tire. A customer named Tohachi Ishikawa liked the machine enough to propose a partnership. In 1897 they opened a mill called Okkawa Menpu in Handa, and the cloth sold well.",
+        "Mitsui Bussan, one of Japan's great trading houses, noticed the loom. In 1899 it backed a company called Igeta Shokai to build the machines, with Sakichi as chief engineer. The money and the decisions belonged to other men. Then the economy turned. The company struggled, and he left to run his own workshop, Toyoda Shokai, where no one could stop him testing a machine.",
+        "The problem he chased was the shuttle. The shuttle carries the thread across the cloth. Every time it ran empty, the loom had to stop while a person reached in and refilled it. On a wide loom, that happened often. In 1903 he finished a loom that changed its own shuttle. The patent office later called it the first automatic weaving machine. Kanegafuchi Boseki, a large cotton firm, agreed to test it on its wide looms. The tests went badly. He had handed the drawings to people who had never run the machine. They built it their way and tested it their way, and it failed in front of the customer.",
+        "From then on he had a rule. Nothing left his hands until he had built it and run it himself until it worked. The rule sounds simple. It meant that every machine cost him more time than a clever man would spend. He kept that rule for the rest of his life. It cost him money more than once. It also made his name mean something."
+      ],
+      "media": {
+        "src": "assets/images/stories/sakichi-toyoda/winding-machine-1894.jpg",
+        "alt": "A dark wooden frame holding many bobbins of thread, with a hand crank, displayed against a plain wall.",
+        "caption": "A replica of the Toyoda winding machine of 1894. He sold this small machine to pay for his work on the power loom.",
+        "credit": "Photo: Morio · CC BY-SA 3.0 · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The Man Who Resigned",
+      "paragraphs": [
+        "In 1907, with Mitsui's backing, Toyoda's Loom Works was formed, with investors from Tokyo, Osaka and Nagoya. Sakichi became managing director and chief engineer. He had a salary, a staff and a factory. He also had a board that did not want long, expensive trials. The directors wanted orders. He wanted a machine that had been proved.",
+        "So in 1909 he built his own small trial plant, where his machines could be tested properly. The company's results got worse. In 1910, at forty-three, he resigned from the company he had helped to build and sailed for the United States. He had no fixed plan — only a question. How did other countries make machines?",
+        "He crossed America by train and visited weaving mills on the east coast. The scale amazed him. So did the test rooms, where machines ran for weeks before anyone offered them for sale. He was not impressed by every loom. In New York he called on Dr Jokichi Takamine, a Japanese chemist who had isolated adrenaline, a hormone the body makes. Takamine told him an inventor should never hand an invention to others until it was a working product with a use in the world. It was Sakichi's own rule, said back to him by a man who had lived it.",
+        "In England he walked the mills around Manchester, then the centre of the cotton trade, and watched the looms that Platt Brothers built. In Japan he had been shown English machines as the standard. Here they stood beside him, and he could see their weaknesses. He came home in 1911 with a strange and useful feeling. His looms were not behind. They might be ahead."
+      ]
+    },
+    {
+      "heading": "A Window on Shanghai",
+      "paragraphs": [
+        "Back in Nagoya, he raised money and opened his own mill in 1911, in Noritake-Shinmachi. It was less a factory than a workshop where machines could be tested in real work — a proving ground with a payroll. In 1912 the government gave him the Medal of Honour with the Blue Ribbon, a national award for service. In 1914 he added spinning, because good cloth needs good thread.",
+        "The First World War was good for Japanese mills, because Europe's mills were turned to other work. In 1918, with money from relatives and friends, the business became a company, Toyoda Boshoku. Sakichi was president, but he handed the running of it to Risaburo Toyoda, his daughter's husband, who was good at management. Sakichi kept his days for machines.",
+        "That same year he went to China alone and studied the weaving trade around Shanghai. In 1919 he went back to stay. He spent a year choosing a site and building a plant of about 33,000 square metres — a size that startled visitors. The ground was flat and empty when he chose it; a year later it held buildings, looms and workers. People around him were nervous about doing business so far from home. “Open the window,” he told them. “It's a big world out there.”",
+        "He ran the Shanghai plant himself, as his own business, then turned it into a company, Toyoda Boshoku Sho, in 1921. He was fifty-four. He had a mill in Japan, a mill in China and money coming in. Most men would have stopped. He went back to the shuttle."
+      ]
+    },
+    {
+      "heading": "The Loom That Stopped Itself",
+      "paragraphs": [
+        "The automatic loom was the thing he had wanted since the barn. The Type G, finished in 1924, changed its shuttle at full speed, without slowing. The shuttle had to be swapped without stopping the frame, and the new thread caught cleanly on the first pass. The machine also watched itself. If a weft thread broke, or a warp thread snapped, the loom stopped in an instant. Before that, one worker watched a few looms and caught breaks by eye. Now one worker could mind many machines, and a broken thread could not run on into metres of bad cloth.",
+        "To test it honestly he had built a plant in Kariya in 1923, where many of the new looms ran together under real conditions. Kariya was built for doubt: rows of looms running day after day, so that a fault would show itself before a customer found it. An engineer from Platt Brothers came to see it. He called it “the magic loom”. It was the phrase he had waited most of his life to hear, and it came from the country that had taught the world to weave.",
+        "He did not keep all the money it made. In 1925 he gave one million yen to the Imperial Institute of Invention and Innovation, as a prize for anyone who could invent a better storage battery — a device that could hold electric power. The gift was larger than most men's fortunes.",
+        "On 17 November 1926, the Toyoda Automatic Loom Works was founded. Risaburo was president; Kiichiro, Sakichi's son, was managing director. The founding papers said that, besides making looms, the company would pursue “related invention and research”. That sentence was Sakichi's, and it was unusual enough to be noticed. In 1927 the government gave him the Order of the Sacred Treasure, third class, and the emperor received him at his villa in Nagoya."
+      ],
+      "media": {
+        "src": "assets/images/stories/sakichi-toyoda/type-g-loom-1924.jpg",
+        "alt": "A long, dark industrial loom with many spindles and a row of shuttles, standing in a museum.",
+        "caption": "The Type G automatic loom of 1924. It changed shuttles at full speed and stopped the instant a thread broke.",
+        "credit": "Photo: Morio · CC BY-SA 3.0 · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The Deal with Platt Brothers",
+      "paragraphs": [
+        "Word of the Type G reached Oldham, near Manchester, where Platt Brothers was the largest textile machinery company in the world. Its engineer had called Sakichi's loom magic. Now the company asked to buy the rights. He had spent forty years making machines for other people's mills. A company in England would build his. In December 1929, Kiichiro, then thirty-five, travelled to England and signed. On the way he stopped in the United States and spent his time studying car factories and machine tools.",
+        "The contract gave Platt the right to build and sell the Type G everywhere except Japan, China and the United States. The price was £100,000, paid in four yearly parts of £25,000, or about one million yen. For Japan it was a moment of pride. A British company, the best in the trade, wanted a Japanese machine.",
+        "The money came slower and smaller than the paper said. The world economy collapsed in 1929, and Platt asked to pay less. In 1934 the unpaid part was cut, and the final total was £83,500. Then the tax office sent its bill. It taxed the whole £100,000 as if it had arrived at once and refused the argument that the money came in pieces. About half a million yen went in tax — a fortune taken out of a fortune.",
+        "By then his health was failing, and he was furious at Platt's behaviour. He is reported to have told Kiichiro that the money was jinxed, and that his son might as well use it to study automobiles, since it was the same as money found in the street. It was not a warm blessing. It was a tired man turning a loss into an instruction."
+      ]
+    },
+    {
+      "heading": "What He Left Running",
+      "paragraphs": [
+        "Sakichi Toyoda died on 30 October 1930, in Nagoya, at sixty-three. After his death he was given the Junior Fifth Rank, a court honour, and was buried at Nittai-ji, a temple in the city. He never saw a Toyota car. An automobile department opened inside the loom company in 1933, three years after his death. Toyota Motor became a company of its own in 1937. The family name was Toyoda; the car company is spelled Toyota.",
+        "What he left was not only money. He left a habit: a machine should stop when it is wrong. In time Toyota gave the idea a name, jidoka — automation with a human judgement built into it. On a Toyota line today a worker can pull a cord and stop the whole line rather than pass on a bad part. That cord is the loom's broken thread, still at work.",
+        "He left 84 patents and 35 utility models. In 1935, five years after his death, the companies wrote his working principles down as the Toyoda Precepts and gave them to every employee. In 1985 the Japan Patent Office named him one of the ten great Japanese inventors, beside the men who gave the world cultured pearls, vitamin B1 and the Yagi antenna. The list came a hundred years after the patent law he had read as a young man.",
+        "He was not the cleverest man in any room. He was the one who would not stop. When a factory failed, he went home and started again. When a company refused to test his machine, he resigned. When a buyer cut the price, he kept building. His son took the money and made cars, and the cars carried the name Toyota around the world. But the thing that made it all possible was smaller than a car. A thread broke, and a machine knew enough to stop."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Story of Sakichi Toyoda",
+      "publisher": "Toyota Industries Corporation",
+      "url": "https://www.toyota-industries.com/company/history/toyoda_sakichi/",
+      "publishedDate": "2024",
+      "note": "Primary company history. Source for the village poverty, elementary school, the 1890 exhibition month, the failed Tokyo factory, the 1894 winding machine, the 1903 failed Kanegafuchi trial and his rule, the 1910 US and UK trip, Takamine's advice, the 1911 Noritake-Shinmachi mill, the Shanghai plant, the Type G, the 'magic loom' remark, the 1935 Toyoda Precepts and the Junior Fifth Rank."
+    },
+    {
+      "title": "Sakichi Toyoda chronology",
+      "publisher": "Toyota Commemorative Museum of Industry and Technology",
+      "url": "https://www.tcmit.org/english/research/toyodasakichi/",
+      "publishedDate": "2024",
+      "note": "Second independent chronology, used for dates: 1890 hand loom, 1896 power loom, 1897 Okkawa Menpu, 1899 Igeta Shokai, 1911 mill, 1912 Blue Ribbon, 1918 Toyoda Boshoku, 1923 Kariya test plant, 1924 Type G, 1926 company, 1927 Order of the Sacred Treasure, 1930 death."
+    },
+    {
+      "title": "Ten Japanese Great Inventors",
+      "publisher": "Japan Patent Office",
+      "url": "https://www.jpo.go.jp/e/introduction/rekishi/10hatsumeika/",
+      "publishedDate": "1985-04-18",
+      "note": "Source for patent number 1195, the 1903 automatic weaving machine as 'the first invention of an automatic weaving machine', the totals of 84 patents and 35 utility models, and the 1985 selection date. English Wikipedia's 1973 date is wrong."
+    },
+    {
+      "title": "75 Years of Toyota — Patent Transfer Agreement with Platt",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter1/section4/item2.html",
+      "publishedDate": "2012",
+      "note": "Settles the money: £100,000 in four yearly parts of £25,000, about one million yen; unpaid £61,500 cut to £45,000 in July 1934, final total £83,500; rights excluded Japan, China and the United States; 21 December 1929 signing. Also records Kiichiro's US stop studying car factories and machine tools, and that the transferred patents covered the shuttle-change loom 'invented by Kiichiro' — the story therefore credits father and son together, not Sakichi alone."
+    },
+    {
+      "title": "The Fable of the Birth of the Japanese Automobile Industry: A Reconsideration of the Toyoda–Platt Agreement of 1929",
+      "publisher": "Kazuo Wada, CIRJE Discussion Paper 2004-CF-288, University of Tokyo",
+      "url": "https://www.cirje.e.u-tokyo.ac.jp/research/dp/2004/2004cf288.pdf",
+      "publishedDate": "2004",
+      "note": "Source for the tax assessment on the full £100,000 and the roughly ¥500,000 paid (about ¥160,000 income tax), and for the 'jinxed' remark to Kiichiro. Argues the popular claim that the sale simply funded the car business is a legend, so the story says 'help', not 'built'."
+    },
+    {
+      "title": "File:Sakichi Toyoda.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sakichi_Toyoda.jpg",
+      "publishedDate": "2026-12-13",
+      "note": "Hero portrait. Public domain, author unknown, source National Diet Library, photograph taken before 1930."
+    },
+    {
+      "title": "File:Toyota Sakichi Birthplace.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Sakichi_Birthplace.JPG",
+      "publishedDate": "2026-12-13",
+      "note": "Rebuilt birthplace and memorial hall, Kosai. Photo by Yanajin33, CC BY-SA 3.0."
+    },
+    {
+      "title": "File:Toyota Jinriki Shokki.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Jinriki_Shokki.JPG",
+      "publishedDate": "2026-12-13",
+      "note": "Toyoda-style wooden hand loom of 1890. Photo by Yanajin33, CC BY-SA 3.0."
+    },
+    {
+      "title": "File:1894 Toyoda-Type Winding Machine replica.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:1894_Toyoda-Type_Winding_Machine_replica.jpg",
+      "publishedDate": "2026-12-13",
+      "note": "Replica of the 1894 winding machine. Photo by Morio, CC BY-SA 3.0. Captioned as a replica."
+    },
+    {
+      "title": "File:1924 Non-Stop Shuttle Change Toyoda Automatic Loom, Type G 1.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:1924_Non-Stop_Shuttle_Change_Toyoda_Automatic_Loom,_Type_G_1.jpg",
+      "publishedDate": "2026-12-13",
+      "note": "Type G automatic loom of 1924. Photo by Morio, CC BY-SA 3.0."
+    }
+  ],
+  "tags": ["inventor", "looms", "Toyota", "Japan", "Meiji era", "manufacturing", "automatic loom"],
+  "verified": true,
+  "verifiedAt": "2026-12-13"
+}
