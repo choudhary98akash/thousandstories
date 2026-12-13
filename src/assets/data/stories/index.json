@@ -1416,5 +1416,32 @@
       "automatic loom"
     ],
     "verified": true
+  },
+  {
+    "id": 44,
+    "slug": "sohn-kee-chung",
+    "personName": "Sohn Kee-chung",
+    "title": "The Runner Who Bowed His Head",
+    "shortDescription": "He won the 1936 Olympic marathon in the name of a country that was not his own. Then he spent fifty years helping other Koreans win.",
+    "country": "South Korea",
+    "state": "North Pyongan (birthplace)",
+    "city": "Seoul",
+    "category": [
+      "Sports",
+      "History"
+    ],
+    "birthYear": 1912,
+    "deathYear": 2002,
+    "storyDate": "1912–2002",
+    "heroImage": "assets/images/stories/sohn-kee-chung/medal-ceremony-1936.jpg",
+    "tags": [
+      "marathon",
+      "1936 Olympics",
+      "colonial Korea",
+      "Berlin",
+      "coaching",
+      "Seoul 1988"
+    ],
+    "verified": true
   }
 ]
