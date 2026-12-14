@@ -1461,5 +1461,23 @@
     "deathYear": 1984,
     "storyDate": "c. 1925–1984",
     "heroImage": "assets/images/stories/ladi-kwali/portrait-1972.jpg"
+  },
+  {
+    "id": 46,
+    "slug": "nek-chand",
+    "personName": "Nek Chand",
+    "title": "The Secret Kingdom in the Gorge",
+    "shortDescription": "A road inspector in Chandigarh spent his evenings carrying broken bangles, stones and waste into a protected forest. When officials found his hidden garden, they wanted to bulldoze it.",
+    "country": "India",
+    "state": "Chandigarh",
+    "city": "Chandigarh",
+    "category": [
+      "Art",
+      "History"
+    ],
+    "birthYear": 1924,
+    "deathYear": 2015,
+    "storyDate": "1924–2015",
+    "heroImage": "assets/images/stories/nek-chand/portrait-1984.jpg"
   }
 ]
