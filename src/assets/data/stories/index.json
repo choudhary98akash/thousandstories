@@ -1443,5 +1443,23 @@
       "Seoul 1988"
     ],
     "verified": true
+  },
+  {
+    "id": 45,
+    "slug": "ladi-kwali",
+    "personName": "Ladi Kwali",
+    "title": "The Woman Who Shaped Clay",
+    "shortDescription": "In a Nigerian village, a woman with no schooling learned to turn clay into pots. Her hands carried that skill from a local market to galleries in London and Washington.",
+    "country": "Nigeria",
+    "state": "Federal Capital Territory",
+    "city": "Kwali",
+    "category": [
+      "Art",
+      "History"
+    ],
+    "birthYear": 1925,
+    "deathYear": 1984,
+    "storyDate": "c. 1925–1984",
+    "heroImage": "assets/images/stories/ladi-kwali/portrait-1972.jpg"
   }
 ]
