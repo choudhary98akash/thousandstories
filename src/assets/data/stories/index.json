@@ -1479,5 +1479,32 @@
     "deathYear": 2015,
     "storyDate": "1924–2015",
     "heroImage": "assets/images/stories/nek-chand/portrait-1984.jpg"
+  },
+  {
+    "id": 47,
+    "slug": "salif-keita",
+    "personName": "Salif Keita",
+    "title": "The Voice They Could Not Silence",
+    "shortDescription": "Born pale in a village that feared it, a farmer's son was told he could not sing. He became the Golden Voice of Africa.",
+    "country": "Mali",
+    "state": "",
+    "city": "Djoliba",
+    "category": [
+      "Music"
+    ],
+    "birthYear": 1949,
+    "deathYear": null,
+    "storyDate": "1949–",
+    "heroImage": "assets/images/stories/salif-keita/hero.jpg",
+    "tags": [
+      "music",
+      "albinism",
+      "Mali",
+      "Afropop",
+      "resilience",
+      "Mande",
+      "advocacy"
+    ],
+    "verified": true
   }
 ]
