@@ -1506,5 +1506,33 @@
       "advocacy"
     ],
     "verified": true
+  },
+  {
+    "id": 48,
+    "slug": "william-kamkwamba",
+    "personName": "William Kamkwamba",
+    "title": "The Windmill Made of Scraps",
+    "shortDescription": "When famine closed his school in Malawi, a teenage boy found a library book and built a windmill from scrap to bring light home.",
+    "country": "Malawi",
+    "state": "",
+    "city": "Wimbe",
+    "category": [
+      "Technology",
+      "Environment"
+    ],
+    "birthYear": 1987,
+    "deathYear": null,
+    "storyDate": "1987–",
+    "heroImage": "assets/images/stories/william-kamkwamba/ted-2007.jpg",
+    "tags": [
+      "technology",
+      "environment",
+      "Malawi",
+      "windmill",
+      "innovation",
+      "education",
+      "famine"
+    ],
+    "verified": true
   }
 ]

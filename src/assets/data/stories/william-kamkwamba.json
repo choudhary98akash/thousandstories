@@ -1,0 +1,170 @@
+{
+  "id": 48,
+  "slug": "william-kamkwamba",
+  "slugKey": "stories/william-kamkwamba",
+  "title": "The Windmill Made of Scraps",
+  "personName": "William Kamkwamba",
+  "person": {
+    "name": "William Kamkwamba",
+    "gender": "male",
+    "bornLabel": "1987–"
+  },
+  "shortDescription": "When famine closed his school in Malawi, a teenage boy found a library book and built a windmill from scrap to bring light home.",
+  "country": "Malawi",
+  "state": "",
+  "city": "Wimbe",
+  "category": [
+    "Technology",
+    "Environment"
+  ],
+  "birthYear": 1987,
+  "deathYear": null,
+  "storyDate": "1987–",
+  "heroImage": "assets/images/stories/william-kamkwamba/ted-2007.jpg",
+  "heroImageCaption": "William Kamkwamba speaking at TED in 2007 · Erik (HASH) Hersman, CC BY 2.0, via Wikimedia Commons",
+  "introduction": "In the early 2000s, in a farming village near Kasungu, Malawi, maize crops failed and food ran out. Fourteen-year-old William Kamkwamba had to leave school because his family could not pay the fee. At night, his home was dark, lit only by smoky lamps. He missed class and began visiting a small library. There he found a book with pictures of windmills. With scrap wood, bicycle parts and old tools, he tried to build one. People were not sure it would work. This is the story of how that rough machine brought light to his house.",
+  "chapters": [
+    {
+      "heading": "A dark house near Kasungu",
+      "paragraphs": [
+        "Start with the evening. In Wimbe, a village near Kasungu in central Malawi, night came fast and dark. Most homes had no electricity. When the sun went down, families cooked, talked and slept by the light of small kerosene lamps. The smoke stung the eyes. The fuel cost money. For William Kamkwamba, born on 5 August 1987 in Dowa, Malawi, this was normal life. He grew up in a poor farming family in Masitala village, near Wimbe and Kasungu. He was the only boy among seven children. His parents, Agnes and Trywell Kamkwamba, grew maize, the main food crop in the area. William liked to take things apart. As a child, he played with broken radios and bits of wire. He made toys from what other people threw away. When a radio stopped working, he would open it and try again. His hands were busy and his mind was calm.",
+        "School gave the days a shape. William walked to Kanchokolo secondary school and studied with the other children. He liked science. When he could not understand a word in English, he still tried to follow the lesson by looking closely at what was happening. At home, he fixed radios for people in the village. He did not earn much, but each repair taught him to ask a simple question: why did this stop, and what can make it work again? Then the weather turned against the farm. A drought hurt the maize. Heavy rains came at the wrong time. By 2001, Malawi was in a severe famine. Food became scarce. People in the village grew thin and tired. William later remembered going to bed hungry. For his family, every coin had to go to food first. School fees, about 80 US dollars a year, were no longer possible.",
+        "So William had to drop out of secondary school when he was about 14. The classroom door closed, but he did not stop wanting to learn. He watched his former classmates walk to school in the morning. He stayed behind. That quiet disappointment became the starting point of everything that followed. He needed a way back to learning, and the village had one small place that did not ask for a fee: the library. The famine did not feel like a news headline inside the house. It felt like smaller meals, then missing meals. It felt like watching adults count what was left. William's father had to make hard choices for the whole family. Keeping everyone alive came before school fees. William understood the reason, but it still hurt. He wanted the classroom and the chance to keep up. The hardest part was not knowing when school might be possible again."
+      ]
+    },
+    {
+      "heading": "The book he could not fully read",
+      "paragraphs": [
+        "The library near Wimbe was small, but to William it felt wide open. He began to visit often. He picked up books on science and tried to understand them. Many were in English, a language he did not read well at the time. That could have stopped him. Instead, he used the pictures and the diagrams. He studied the shapes of machines and guessed how the parts worked together. He did not go to the library only for fun. He went because it was the one place where his mind could keep moving. While other students sat in class, he sat with borrowed books and tried to teach himself. Some days were slow. A page full of strange words could take a long time. But a drawing of a circuit, a pump or a blade could still teach him something.",
+        "One day he found an American textbook called Using Energy. Inside were drawings of windmills. A windmill, in simple words, is a machine that uses wind to turn blades and make power. The book showed that moving air could make electricity. William looked at the pictures and thought about his own home. Wind passed through Wimbe all the time. It cost nothing. If he could catch it, maybe his family could have light at night. He also saw what electricity could change. With power, a pump could bring water. A lamp could let a child study after dark. A radio could play without expensive batteries. These were not big dreams from far away. They were daily problems in his own house. The book did not give him money, tools or a teacher. It gave him a picture and a question: could he build this here?",
+        "William made his choice. He would try. He did not have metal parts from a factory or a workshop full of tools. He had a scrapyard, old bicycles and trees. He would have to learn by doing, make mistakes, and keep going when people laughed. He would build a windmill from scraps. He also thought about sound. In many homes, people wanted radios for news and music, but batteries cost money. A radio that needed no battery would save coins for food. That was the kind of reason people in Wimbe understood. William was not trying to impress the world. He was trying to solve a problem that sat in front of him every day. The more he thought about it, the more the wind outside began to look less like empty air and more like a free resource."
+      ],
+      "media": {
+        "src": "assets/images/stories/william-kamkwamba/old-windmill.jpg",
+        "alt": "An early windmill built by William Kamkwamba in Malawi",
+        "caption": "One of William Kamkwamba's early windmills in Malawi, made from scrap materials.",
+        "credit": "Erik (HASH) Hersman (photo by Tom Rielly/TED) · CC BY 2.0 · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "Building from the scrapyard",
+      "paragraphs": [
+        "The work began with collecting. William walked through the scrapyard near his village and looked at rubbish with new eyes. A broken bicycle could give him gears and a chain. An old fan could become blades. Pieces of plastic pipe, rusted metal and scraps of wire might all have a use. He cut blue gum tree trunks to make the tower. He heated and hammered parts when he needed them to fit. Nothing came ready-made. Some people in Wimbe were curious. Others thought he had lost his mind. A teenage boy building a strange tower from trash did not look like a plan. William kept working anyway. He had no school uniform to put on each morning, so he put his energy into the machine. Each small piece he fixed was proof that he was still learning.",
+        "Building the tower took courage as much as skill. The blue gum poles were heavy. The parts did not match. He had to imagine the finished machine while holding pieces that looked useless on their own. A bicycle frame and a tractor fan were not a power station. But piece by piece, they could become something new. William did not need the perfect part. He needed the next part that would work. The hardest part was not one big moment. It was the long middle. A part would not fit. A connection would fail. He had to try another piece from the scrapyard. He tested a small model first, using a dynamo, a device that turns movement into electricity. When the small version worked, he went back to the larger one. The windmill rose beside his family's house, tall and rough, made from things people had thrown away.",
+        "Then came the test. William connected the windmill to his father's radio. When the blades turned in the wind, the radio played. After that, he wired the machine to light bulbs in the house. At night, the dark rooms glowed. Neighbours came to see it. Some came to charge their mobile phones. The boy who had been forced out of school had made power from wind and scrap. The laughter did not disappear at once, but it had to make room for surprise. The first light was small, but it changed the feeling of the house. After dark, the family could see each other without breathing smoke from a lamp. The radio could speak without fresh batteries. Neighbours who had doubted him now came with phones in their hands. William did not give a speech. He let the machine answer for him. In a place where hunger had taken so much, this was proof that a young person could still make something useful with his own hands."
+      ],
+      "media": {
+        "src": "assets/images/stories/william-kamkwamba/new-windmill.jpg",
+        "alt": "William Kamkwamba standing by a taller windmill in Malawi",
+        "caption": "A later windmill built by William Kamkwamba, taller and stronger than his first try.",
+        "credit": "Erik (HASH) Hersman (photo by Tom Rielly/TED) · CC BY 2.0 · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The story leaves the village",
+      "paragraphs": [
+        "For a while, the windmill was a local wonder. People around Wimbe knew about the boy who had built a machine from rubbish. Then a newspaper noticed. In November 2006, The Daily Times in Blantyre, Malawi's commercial capital, published a story about William's windmill. The report travelled beyond Malawi through blogs and websites. A local fix had become a story people far away wanted to read. One reader was Emeka Okafor, a TED organiser who helped start Maker Faire Africa. TED is a conference where people share ideas in short talks. Okafor invited William to speak at TEDGlobal 2007 in Arusha, Tanzania. For a teenager from a village with no electricity, this was a huge leap. He stood on an international stage and told the story in simple words: he wanted power, he found a book, he tried.",
+        "The TED stage was a different kind of test. In the village he had been the strange boy with scrap metal. In Arusha, he was a guest among people from many countries. He was nervous, and his English was still limited. But the heart of the story was easy to understand. He spoke about the famine, the library book and the windmill. He did not need fancy words. The machine and the need behind it were already clear. The audience was moved. People at the event offered support for his education. The moment mattered because it changed the shape of his life. The windmill had solved a problem at home. The talk opened doors that had been closed since the famine. William was not just the boy from the scrapyard any more. He was a young inventor with a chance to go back to school.",
+        "Back in Malawi, he returned to formal study. He attended African Bible College Christian Academy in Lilongwe, the capital city. He had missed years of class, so he had to catch up fast. The same habit that carried him through the library now carried him through school. He learned in gaps, asked questions, and kept moving. The wind outside Wimbe had started something he could no longer control, and this time that was good. When he went back to school in Lilongwe, the work was not glamorous. He had missed years of lessons. He had to sit in class and fill the gaps, one subject at a time. It would have been easy to believe the TED talk was the end of the journey. William treated it as a bridge. The attention gave him a chance, but he still had to do the daily work of learning. That choice showed the same habit as the windmill: start where you are, use what you have, and keep going."
+      ]
+    },
+    {
+      "heading": "More than one windmill",
+      "paragraphs": [
+        "William did not stop with the first machine. He built more windmills, including one much taller than the first. He also worked on a solar-powered water pump. A solar pump uses energy from the sun to move water. In a place where clean water is hard to get, this matters as much as light. It can save time, protect health and help crops grow. The water pump mattered because water touches everything. Carrying water takes time and strength. Dirty water makes people sick. A pump powered by the sun could ease that burden. William's projects were not clever tricks. They were answers to daily needs. When he worked on them, he was still thinking like the boy in Wimbe who wanted light for his family. The scale changed. The purpose did not.",
+        "His own education moved forward too. He studied at the African Leadership Academy in Johannesburg, South Africa, in a demanding two-year programme. Later he went to Dartmouth College in the United States. In 2014, he graduated with a degree in environmental studies, a subject about how people and nature affect each other. The path was long: village library, scrapyard, TED stage, classroom, university. It did not erase the famine years, but it gave them a different ending. In 2008, he co-founded the Moving Windmills Project. The project works with people in the Kasungu area on practical needs. It supports clean water, school improvements, solar power and better farming. This was a return, not a victory lap. William knew the problems because he had lived them. He knew what a dark house felt like, and what a dry field could do to a family.",
+        "The choice behind this work is easy to miss. He could have treated the windmill as his personal escape story and moved on. Instead, he kept coming back to the same kind of problem: how to make daily life easier with simple tools. That is the thread that runs from the first radio powered by wind to the pumps and school projects that came later. Study abroad also brought pressure. He had grown up in a farming village and now sat in classrooms with students from very different lives. He had to learn new subjects, new systems and a new pace. But he carried something many classrooms cannot teach: he knew what it meant to build from nothing. That experience gave him patience. It also gave him a clear question to bring to every lesson. How can this knowledge help people at home?"
+      ]
+    },
+    {
+      "heading": "The boy the world read about",
+      "paragraphs": [
+        "In 2009, William told his story in a book called The Boy Who Harnessed the Wind, written with journalist Bryan Mealer. The book described the famine, the library, the failed tries and the first electric light. It gave readers far from Malawi a clear view of one village and one determined teenager. The story later became a children's book too. In 2019, it became a film directed by Chiwetel Ejiofor, with Maxwell Simba playing William. The book mattered because it kept the hard parts in the story. It did not begin with fame. It began with hunger, dust, and a closed school door. Readers saw the long tries, the broken parts and the neighbours who doubted him. That honesty is part of why people trusted the story. It showed that the windmill was not luck. It was the result of many small choices made on ordinary days.",
+        "Fame can flatten a person into a symbol. William's real life stayed more practical than that. He kept speaking about the work, not just the miracle moment. A windmill is not magic. It is wood, metal, time and patience. The book and film helped people see him, but the useful part of his story was always the method: notice a problem, learn what you can, use what you have, and try again. The lesson is not that every child should build a windmill. Most children should not have to. The lesson is quieter. When school closed and hunger came, William refused to let his mind go dark with the house. He used a library, a picture book and a scrapyard. He asked for no special stage at the start. He asked only for a chance to learn.",
+        "That is why his story still matters. It begins with a real need: light in a dark room. It ends with something larger: a man who used his skill to bring water, power and hope back to the place that raised him. The wind was always there. William Kamkwamba was the one who decided to catch it. When the film came out in 2019, a new audience met the boy from Wimbe. Some viewers knew Malawi only as a name on a map. The film gave them faces, fields, fear and hope. For William, it was another way for the story to travel. But the real measure of the story was never the screen. It was the light in a room, the water from a pump, and the young people who saw his example and thought, maybe I can try too."
+      ],
+      "media": {
+        "src": "assets/images/stories/william-kamkwamba/kamkwamba-mealer.jpg",
+        "alt": "William Kamkwamba and Bryan Mealer at a book signing for The Boy Who Harnessed the Wind",
+        "caption": "William Kamkwamba and co-author Bryan Mealer at a book signing for The Boy Who Harnessed the Wind.",
+        "credit": "Joshdboz · Public domain · via Wikimedia Commons"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "William Kamkwamba — Biography, Windmills, Book, Movie, Family, & Facts",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/William-Kamkwamba",
+      "publishedDate": "2026",
+      "note": "Birth 5 Aug 1987 Dowa; Masitala/Wimbe context; famine began 2001; dropped out; Using Energy; windmill from scrap; TEDGlobal 2007; Dartmouth 2014 environmental studies; Moving Windmills Project 2008."
+    },
+    {
+      "title": "William Kamkwamba",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/William_Kamkwamba",
+      "publishedDate": "2026 revision",
+      "note": "Chronology cross-check: Wimbe near Kasungu, blue gum/bicycle/scrapyard materials, 2001 dropout, Daily Times Nov 2006, TEDGlobal 2007 Arusha, ALA, Dartmouth Class of 2014, Moving Windmills Project, 2009 book, 2019 film."
+    },
+    {
+      "title": "William Kamkwamba: How I harnessed the wind",
+      "publisher": "TED",
+      "url": "https://www.ted.com/talks/william_kamkwamba_how_i_built_a_windmill",
+      "publishedDate": "2007-07",
+      "note": "Primary talk context: TEDGlobal Arusha 2007, young Malawian inventor explaining the windmill."
+    },
+    {
+      "title": "Moving Windmills Project",
+      "publisher": "Moving Windmills Project",
+      "url": "https://www.movingwindmills.org/",
+      "publishedDate": "2026",
+      "note": "Organisation founded by Kamkwamba; projects in Kasungu/Malawi for water, schools, solar and farming."
+    },
+    {
+      "title": "A Young Tinkerer Builds a Windmill, Electrifying a Nation",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/articles/SB119742696302722641",
+      "publishedDate": "2007-12-12",
+      "note": "Early international reporting by Sarah Childress on the windmill and village impact."
+    },
+    {
+      "title": "File:William Kamkwamba at TED in 2007.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Kamkwamba_at_TED_in_2007.jpg",
+      "publishedDate": "2007",
+      "note": "Hero image. Author: Erik (HASH) Hersman. License: CC BY 2.0."
+    },
+    {
+      "title": "File:William Kamkwambas old windmill.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Kamkwambas_old_windmill.jpg",
+      "publishedDate": "2007",
+      "note": "Old/early windmill image. Uploaded by Erik (HASH) Hersman; Commons description notes photo by Tom Rielly after TEDGlobal. License: CC BY 2.0."
+    },
+    {
+      "title": "File:William Kamkwambas new windmill.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Kamkwambas_new_windmill.jpg",
+      "publishedDate": "2007",
+      "note": "Later windmill image. Uploaded by Erik (HASH) Hersman; Commons description notes photo by Tom Rielly after TEDGlobal. License: CC BY 2.0."
+    },
+    {
+      "title": "File:Kamkwamba and Mealer.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kamkwamba_and_Mealer.jpg",
+      "publishedDate": "2009-10-13",
+      "note": "Book-signing image with Bryan Mealer. Author: Joshdboz. License: Public domain."
+    }
+  ],
+  "tags": [
+    "technology",
+    "environment",
+    "Malawi",
+    "windmill",
+    "innovation",
+    "education",
+    "famine"
+  ],
+  "verified": true,
+  "verifiedAt": "2026-12-16"
+}
