@@ -1590,5 +1590,33 @@
       "peace"
     ],
     "verified": true
+  },
+  {
+    "id": 51,
+    "slug": "soichiro-honda",
+    "personName": "Soichiro Honda",
+    "title": "The Boy Who Chased a Car",
+    "shortDescription": "A blacksmith's son who left school at fifteen became a garage apprentice, failed, studied, and built Honda into a name the whole world knows.",
+    "country": "Japan",
+    "state": "Shizuoka",
+    "city": "Hamamatsu",
+    "category": [
+      "Technology",
+      "Perseverance",
+      "Business"
+    ],
+    "birthYear": 1906,
+    "deathYear": 1991,
+    "storyDate": "1906–1991",
+    "heroImage": "assets/images/stories/soichiro-honda/portrait-1954.jpg",
+    "tags": [
+      "honda",
+      "japan",
+      "motorcycles",
+      "cars",
+      "inventor",
+      "entrepreneur"
+    ],
+    "verified": true
   }
 ]
