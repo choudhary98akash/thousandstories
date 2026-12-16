@@ -1674,5 +1674,33 @@
       "fulham"
     ],
     "verified": true
+  },
+  {
+    "id": 54,
+    "slug": "harland-sanders",
+    "personName": "Harland Sanders",
+    "title": "The Colonel Who Started at Sixty-Five",
+    "shortDescription": "A boy who cooked for his family after his father's death worked odd jobs for decades, then turned a roadside chicken recipe into KFC.",
+    "country": "United States",
+    "state": "Kentucky",
+    "city": "Corbin",
+    "category": [
+      "Business",
+      "Perseverance",
+      "Food"
+    ],
+    "birthYear": 1890,
+    "deathYear": 1980,
+    "storyDate": "1890–1980",
+    "heroImage": "assets/images/stories/harland-sanders/portrait-1970s.jpg",
+    "tags": [
+      "kfc",
+      "kentucky",
+      "fried-chicken",
+      "entrepreneur",
+      "late-bloomer",
+      "franchise"
+    ],
+    "verified": true
   }
 ]
