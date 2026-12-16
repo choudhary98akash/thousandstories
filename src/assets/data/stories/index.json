@@ -1618,5 +1618,61 @@
       "entrepreneur"
     ],
     "verified": true
+  },
+  {
+    "id": 52,
+    "slug": "ingvar-kamprad",
+    "personName": "Ingvar Kamprad",
+    "title": "The Boy Who Sold Matches",
+    "shortDescription": "A farm boy in rural Sweden sold matches from his bicycle, then built IKEA on a simple idea: good furniture should not cost too much.",
+    "country": "Sweden",
+    "state": "Småland",
+    "city": "Älmhult",
+    "category": [
+      "Business",
+      "Perseverance",
+      "Design"
+    ],
+    "birthYear": 1926,
+    "deathYear": 2018,
+    "storyDate": "1926–2018",
+    "heroImage": "assets/images/stories/ingvar-kamprad/portrait-2010.jpg",
+    "tags": [
+      "ikea",
+      "sweden",
+      "smaland",
+      "entrepreneur",
+      "furniture",
+      "frugality"
+    ],
+    "verified": true
+  },
+  {
+    "id": 53,
+    "slug": "shahid-khan",
+    "personName": "Shahid Khan",
+    "title": "The Boy with Five Hundred Dollars",
+    "shortDescription": "A 16-year-old from Lahore arrived in Illinois with little money, washed dishes, learned engineering, and built a business that changed car bumpers.",
+    "country": "Pakistan",
+    "state": "Punjab",
+    "city": "Lahore",
+    "category": [
+      "Business",
+      "Perseverance",
+      "Immigration"
+    ],
+    "birthYear": 1950,
+    "deathYear": null,
+    "storyDate": "1950–present",
+    "heroImage": "assets/images/stories/shahid-khan/portrait-2012.jpg",
+    "tags": [
+      "pakistan",
+      "immigrant",
+      "engineering",
+      "automotive",
+      "nfl",
+      "fulham"
+    ],
+    "verified": true
   }
 ]
