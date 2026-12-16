@@ -1534,5 +1534,33 @@
       "famine"
     ],
     "verified": true
+  },
+  {
+    "id": 49,
+    "slug": "qi-baishi",
+    "personName": "Qi Baishi",
+    "title": "The Carpenter Who Painted Shrimp",
+    "shortDescription": "Born to poor farmers in Hunan with barely a year of school, a sickly carpenter taught himself to paint from a worn picture book and became China's most loved modern artist.",
+    "country": "China",
+    "state": "Hunan",
+    "city": "Xiangtan",
+    "category": [
+      "Art",
+      "Perseverance",
+      "Culture"
+    ],
+    "birthYear": 1864,
+    "deathYear": 1957,
+    "storyDate": "1864–1957",
+    "heroImage": "assets/images/stories/qi-baishi/portrait-1956.jpg",
+    "tags": [
+      "painter",
+      "self-taught",
+      "carpenter",
+      "china",
+      "shrimp",
+      "art"
+    ],
+    "verified": true
   }
 ]
