@@ -1562,5 +1562,33 @@
       "art"
     ],
     "verified": true
+  },
+  {
+    "id": 50,
+    "slug": "bob-marley",
+    "personName": "Bob Marley",
+    "title": "The Boy Who Made the World Listen",
+    "shortDescription": "A poor boy from a Jamaican yard left school at fourteen and tried welding, then carried reggae and Rastafari from Trench Town to the whole world.",
+    "country": "Jamaica",
+    "state": "Saint Ann",
+    "city": "Nine Mile",
+    "category": [
+      "Music",
+      "Culture",
+      "Social Change"
+    ],
+    "birthYear": 1945,
+    "deathYear": 1981,
+    "storyDate": "1945–1981",
+    "heroImage": "assets/images/stories/bob-marley/portrait-1976.jpg",
+    "tags": [
+      "reggae",
+      "jamaica",
+      "music",
+      "rastafari",
+      "trench-town",
+      "peace"
+    ],
+    "verified": true
   }
 ]
