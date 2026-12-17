@@ -19,6 +19,46 @@ const root = path.resolve(__dirname, "..");
 const DEFAULT_BANNER = "og-default.png";
 const SITE_NAME = "A Thousand Stories";
 
+// Static SPA routes are also listed in the sitemap. Without a real file at
+// each path, GitHub Pages serves 404.html for them (HTTP 404 + noindex), and
+// `/stories/` gets restored with an empty :slug, which shows "story gone
+// missing". These shells make every static route a real 200 page.
+const STATIC_PAGES = [
+  {
+    path: "stories",
+    title: "Explore Stories — A Thousand Stories",
+    description:
+      "Browse real stories of real people from around the world. Search by person, place, theme or year.",
+  },
+  {
+    path: "people",
+    title: "People — A Thousand Stories",
+    description: "Browse the people behind the stories.",
+  },
+  {
+    path: "collections",
+    title: "Collections — A Thousand Stories",
+    description: "Browse stories grouped into collections.",
+  },
+  {
+    path: "about",
+    title: "About — A Thousand Stories",
+    description:
+      "Why A Thousand Stories exists, who writes it and how it stays truthful.",
+  },
+  {
+    path: "ebook",
+    title: "Create eBook — A Thousand Stories",
+    description: "Choose stories and build an ebook to read offline.",
+  },
+  {
+    path: "methodology",
+    title: "Sources & Methodology — A Thousand Stories",
+    description:
+      "How we check facts, choose free-license images and write each story.",
+  },
+];
+
 // Resolve the location of the built app. Supports both CI layout
 // (dist/thousandstories-app/browser with --output-path) and local builds.
 function findBrowserDir() {
@@ -138,6 +178,31 @@ function buildHeadBlock(story, canonical, image, siteRoot) {
   ].join("\n    ");
 }
 
+// Static pages need the same managed tags restored after stripManagedTags(),
+// but as website pages rather than articles (no story-specific JSON-LD).
+function buildStaticHeadBlock(page, canonical, image) {
+  const description = truncate(page.description);
+  return [
+    `<title>${escapeAttr(page.title)}</title>`,
+    `<meta name="description" content="${escapeAttr(description)}" />`,
+    `<link rel="canonical" href="${escapeAttr(canonical)}" />`,
+    `<meta name="theme-color" content="#191714" />`,
+    `<meta property="og:title" content="${escapeAttr(page.title)}" />`,
+    `<meta property="og:description" content="${escapeAttr(description)}" />`,
+    `<meta property="og:type" content="website" />`,
+    `<meta property="og:url" content="${escapeAttr(canonical)}" />`,
+    `<meta property="og:site_name" content="${escapeAttr(SITE_NAME)}" />`,
+    `<meta property="og:image" content="${escapeAttr(image)}" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
+    `<meta property="og:image:alt" content="${escapeAttr(SITE_NAME)} — real stories of real people" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:title" content="${escapeAttr(page.title)}" />`,
+    `<meta name="twitter:description" content="${escapeAttr(description)}" />`,
+    `<meta name="twitter:image" content="${escapeAttr(image)}" />`,
+  ].join("\n    ");
+}
+
 const stories = JSON.parse(
   readFileSync(path.join(root, "src", "assets", "data", "stories", "index.json"), "utf8"),
 );
@@ -181,6 +246,19 @@ for (const story of stories) {
   written += 1;
 }
 
+const staticImage = absoluteImage(siteRoot, "");
+let staticWritten = 0;
+for (const page of STATIC_PAGES) {
+  const canonical = `${siteRoot}/${page.path}`;
+  const headBlock = buildStaticHeadBlock(page, canonical, staticImage);
+  const pageHtml = baseBody.replace(/<\/head>/, `    ${headBlock}\n  </head>`);
+
+  const outDir = path.join(browserDir, page.path);
+  mkdirSync(outDir, { recursive: true });
+  writeFileSync(path.join(outDir, "index.html"), pageHtml);
+  staticWritten += 1;
+}
+
 console.log(
-  `Prerender: ${written} story page(s) -> ${path.relative(root, storiesDir)} (site root ${siteRoot})`,
+  `Prerender: ${written} story page(s) -> ${path.relative(root, storiesDir)}, ${staticWritten} static page shell(s) (site root ${siteRoot})`,
 );

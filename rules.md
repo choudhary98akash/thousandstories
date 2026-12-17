@@ -8,6 +8,7 @@
 ## Must
 - Run `ng lint` and `ng build --configuration production` before finishing.
 - Story data stays in `src/assets/data/` (static GitHub Pages hosting).
+- Every static route listed in the sitemap (and every other top-level app route) must have a prerendered `index.html` shell, and router URLs must ignore trailing slashes; on GitHub Pages a missing shell returns 404/noindex and `/stories/` otherwise binds an empty `:slug`.
 - Every story has sources — the project identity is truth-first.
 - **Human touch flow**: scene-led and relatable; facts arrive through a person's choices, losses and small acts of dignity. A lived story, never a fact sheet (user rule, repeated).
 - **Plain novice-level English**: short sentences, everyday words, one idea per sentence; explain a special or old term at first mention. Simplifying words never changes a fact, scene or source.

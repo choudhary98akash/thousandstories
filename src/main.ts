@@ -13,9 +13,16 @@ bootstrapApplication(App, appConfig)
     const pending = sessionStorage.getItem(RESTORE_KEY);
     if (pending) {
       sessionStorage.removeItem(RESTORE_KEY);
-      const path = pending.replace(/^\/thousandstories/, "");
+      // GitHub Pages often redirects /path to /path/. Split the saved URL so
+      // a protocol-relative path can never become a different origin, and
+      // drop the trailing slash before restoring the deep link.
+      const marker = pending.indexOf("?");
+      const rawPath = marker === -1 ? pending : pending.slice(0, marker);
+      const query = marker === -1 ? "" : pending.slice(marker);
+      const path =
+        rawPath.replace(/^\/thousandstories/, "").replace(/\/+$/, "") || "/";
       const router = appRef.injector.get(Router);
-      router.navigateByUrl(path.length ? path : "/");
+      router.navigateByUrl(`${path}${query}`);
     }
   })
   .catch((err) => console.error(err));
