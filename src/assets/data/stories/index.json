@@ -1702,5 +1702,34 @@
       "franchise"
     ],
     "verified": true
+  },
+  {
+    "id": 55,
+    "slug": "charlie-chaplin",
+    "personName": "Charlie Chaplin",
+    "title": "The Boy Who Made the World Laugh",
+    "shortDescription": "Born into poverty in London, a hungry workhouse boy turned his hard childhood into the Little Tramp and made the whole world laugh.",
+    "country": "United Kingdom",
+    "state": "England",
+    "city": "London",
+    "category": [
+      "Art",
+      "Film"
+    ],
+    "birthYear": 1889,
+    "deathYear": 1977,
+    "storyDate": "1889–1977",
+    "heroImage": "assets/images/stories/charlie-chaplin/chaplin-portrait-1921.jpg",
+    "tags": [
+      "charlie chaplin",
+      "film",
+      "silent film",
+      "london",
+      "poverty",
+      "comedy",
+      "workhouse",
+      "united kingdom"
+    ],
+    "verified": true
   }
 ]
