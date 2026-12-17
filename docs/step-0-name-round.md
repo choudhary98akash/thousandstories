@@ -8,8 +8,13 @@ pitched but not chosen. Never show a listed name again unless the user
 explicitly asks for it. When the user rejects a new name, add it to that file in
 the same session.
 
-Pitch 6–8 names at once, never one at a time. Every pitch must clear five gates
-*before* it is offered.
+## Batch process (user rule, 2026-12-17)
+
+When the user asks for the next batch:
+1. **First pitch (no other gates).** Give 6–8 famous personalities with a clear rags-to-riches / self-made rise. Do not block this pitch on coverage, image, or truth pre-checks. For each name, write a ~250-word summary that tells the rise plainly (where they started, what they lacked, what they did, and what they reached).
+2. **After the user picks or reacts.** Run the remaining gates before research or writing: coverage check (report gaps, do not silently substitute), image pre-check (≥3 verified PD/CC BY/CC BY-SA files with author/licence), and truth pre-check (no claim that fails verification). Report any gate failure plainly, then offer the nearest clean alternative.
+
+Pitch 6–8 names at once, never one at a time.
 
 **1. Archetype filter — the default target is self-made ascent.** Prioritise
 people who started with nothing and reached a national or global peak on their
