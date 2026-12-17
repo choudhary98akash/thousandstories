@@ -8,7 +8,7 @@ pitched but not chosen. Never show a listed name again unless the user
 explicitly asks for it. When the user rejects a new name, add it to that file in
 the same session.
 
-Pitch 6–8 names at once, never one at a time. Every pitch must clear four gates
+Pitch 6–8 names at once, never one at a time. Every pitch must clear five gates
 *before* it is offered.
 
 **1. Archetype filter — the default target is self-made ascent.** Prioritise
@@ -24,8 +24,7 @@ own work:
 The one question a candidate must be able to answer in a single line: *how did
 someone with nothing end up with everything?* A pitch without that is not ready.
 
-**Standing user preference (set 2026-09-26).** Default the round to
-**India** and to the rags-to-riches archetype unless the user says otherwise.
+**Standing user preference (set 2026-09-26). the rags-to-riches archetype unless the user says otherwise.
 Where the archetype and the coverage filter disagree, say so in one line and
 let the user choose — do not silently substitute a different region.
 
@@ -35,7 +34,7 @@ of 2026-09-26: Europe 0/15, Medicine 0/15, Environment 0/15, East Asia 0/15,
 Africa 2/15, Technology 1/15). The archetype never overrides a zero cell — a
 candidate that is both self-made *and* from an uncovered region goes first.
 Aims and near-misses from the user are recorded; if a suggestion round is
-declined twice, re-pitch it later rather than dropping it.
+declined twice, re-pitch it later rather than dropping it. This is not much that of an issue though it could be used kind of 50,50.
 
 **3. Image pre-check — never pitch an unlicensable name.** For each candidate
 before offering it: list Commons files (`list=search srnamespace=6`, or
@@ -49,3 +48,10 @@ writing.
 that fails verification (misattributed firsts, invented quotes, fabricated
 episodes, disputes presented as settled). Log every rejected fact in the session
 memory file so it is never resurrected.
+
+**5. World-known or forgotten-but-worthy (user rule, 2026-12-17).** Prefer
+people the world already knows and appreciates — the Lincoln, A. P. J. Abdul
+Kalam, Oprah Winfrey, Colonel Harland Sanders kind — or people who were once
+famous but slipped from memory. The reader should either recognise the name
+with warmth or feel "why didn't I know this person?" A name with no recognition
+path and no extraordinary hook does not belong in the round.
