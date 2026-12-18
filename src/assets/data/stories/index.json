@@ -1761,5 +1761,33 @@
       "south america"
     ],
     "verified": true
+  },
+  {
+    "id": 57,
+    "slug": "usain-bolt",
+    "personName": "Usain Bolt",
+    "title": "The Boy Who Ran Past the World",
+    "shortDescription": "A boy from a small Jamaican village loved cricket more than running. After losses, injuries and hard training, he became the fastest man the world had ever seen.",
+    "country": "Jamaica",
+    "state": "Trelawny",
+    "city": "Sherwood Content",
+    "category": [
+      "Sports",
+      "Perseverance"
+    ],
+    "birthYear": 1986,
+    "deathYear": null,
+    "storyDate": "2008–2016",
+    "heroImage": "assets/images/stories/usain-bolt/bolt-beijing-2008.jpg",
+    "tags": [
+      "usain-bolt",
+      "jamaica",
+      "athletics",
+      "olympics",
+      "track-and-field",
+      "perseverance",
+      "rags-to-riches"
+    ],
+    "verified": true
   }
 ]
