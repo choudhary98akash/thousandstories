@@ -1817,5 +1817,36 @@
       "rags-to-riches"
     ],
     "verified": true
+  },
+  {
+    "id": 59,
+    "slug": "andrew-carnegie",
+    "personName": "Andrew Carnegie",
+    "title": "The Boy Who Borrowed a Library",
+    "shortDescription": "A poor weaver's son from Scotland crossed the ocean with almost nothing, worked his way from a factory floor to the top of American steel, and then spent his fortune building libraries for people like the boy he had been.",
+    "country": "United States",
+    "state": "Pennsylvania",
+    "city": "Pittsburgh",
+    "category": [
+      "Entrepreneurship",
+      "Philanthropy",
+      "Rags to Riches",
+      "History"
+    ],
+    "birthYear": 1835,
+    "deathYear": 1919,
+    "storyDate": "1835-1919",
+    "heroImage": "assets/images/stories/andrew-carnegie/portrait-1913.jpg",
+    "tags": [
+      "andrew carnegie",
+      "rags to riches",
+      "steel",
+      "philanthropy",
+      "libraries",
+      "pittsburgh",
+      "scotland",
+      "immigrant"
+    ],
+    "verified": true
   }
 ]
