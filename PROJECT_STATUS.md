@@ -2,7 +2,7 @@
 
 - Phase: Phase 1 — Daily Story Pipeline
 - Milestone: Angular scaffold + deploy live; daily story pipeline defined (see `docs/daily-story-workflow.md`)
-- Content: 59 stories in `src/assets/data/stories/` (ADR-004 per-story files, one `<slug>.json` each + lightweight `index.json` for cards/search) — Lincoln (1) through Walt Disney (58), plus Andrew Carnegie (59). All follow the long-form narrative per `docs/daily-story-workflow.md`: reader-first "orator's plan" (assume zero prior knowledge; orient before conveying), 2,500–3,500 words, free-license images with credits, full sources. The legacy fixed-section fallback stays in the component for back-compat.
+- Content: 60 stories in `src/assets/data/stories/` (ADR-004 per-story files, one `<slug>.json` each + lightweight `index.json` for cards/search) — Lincoln (1) through Walt Disney (58), plus Andrew Carnegie (59) and Jack Ma (60). All follow the long-form narrative per `docs/daily-story-workflow.md`: reader-first "orator's plan" (assume zero prior knowledge; orient before conveying), 2,500–3,500 words, free-license images with credits, full sources. The legacy fixed-section fallback stays in the component for back-compat.
 - Editorial format (ADR-002): `StoryChapter { heading, paragraphs[], media? }` — chapter media floats beside text (inline figure, alternating sides), Source Serif 4 reading font + drop caps, numbered chapters. No separate image gallery.
 - Reader feedback channel: `mailto:choudhary98akash@gmail.com` in the footer (all pages) and on the About page.
 

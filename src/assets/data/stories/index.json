@@ -1848,5 +1848,36 @@
       "immigrant"
     ],
     "verified": true
+  },
+  {
+    "id": 60,
+    "slug": "jack-ma",
+    "personName": "Jack Ma",
+    "title": "The Teacher Who Would Not Quit",
+    "shortDescription": "A boy in Hangzhou who failed exams and got rejected from jobs learned English on a bicycle, became a teacher, and later helped build Alibaba into one of China's biggest internet companies.",
+    "country": "China",
+    "state": "Zhejiang",
+    "city": "Hangzhou",
+    "category": [
+      "Entrepreneurship",
+      "Technology",
+      "Perseverance",
+      "Rags to Riches"
+    ],
+    "birthYear": 1964,
+    "deathYear": null,
+    "storyDate": "1964-present",
+    "heroImage": "assets/images/stories/jack-ma/jack-ma-2008.jpg",
+    "tags": [
+      "jack ma",
+      "alibaba",
+      "china",
+      "entrepreneurship",
+      "rags to riches",
+      "technology",
+      "hangzhou",
+      "internet"
+    ],
+    "verified": true
   }
 ]
