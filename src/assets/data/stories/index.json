@@ -1879,5 +1879,59 @@
       "internet"
     ],
     "verified": true
+  },
+  {
+    "id": 61,
+    "slug": "rihanna",
+    "personName": "Rihanna",
+    "title": "The Girl Who Set Up a Stall",
+    "shortDescription": "A schoolgirl in Barbados sold hats by the road. One song in a hotel room carried her to the world's biggest stages.",
+    "country": "Barbados",
+    "state": "Saint Michael",
+    "city": "Bridgetown",
+    "category": [
+      "Music",
+      "Business"
+    ],
+    "birthYear": 1988,
+    "storyDate": "1988–present",
+    "heroImage": "assets/images/stories/rihanna/portrait.png",
+    "tags": [
+      "Music",
+      "Business",
+      "Barbados",
+      "Caribbean",
+      "rags-to-riches",
+      "Fenty Beauty",
+      "self-made"
+    ],
+    "verified": true
+  },
+  {
+    "id": 62,
+    "slug": "novak-djokovic",
+    "personName": "Novak Djokovic",
+    "title": "The Boy Who Packed His Own Bag",
+    "shortDescription": "A boy at a ski resort in Serbia watched tennis through a fence. Sirens, cracked courts and one self-packed bag took him to the top of the game.",
+    "country": "Serbia",
+    "state": "City of Belgrade",
+    "city": "Belgrade",
+    "category": [
+      "Sport",
+      "Philanthropy"
+    ],
+    "birthYear": 1987,
+    "storyDate": "1987–present",
+    "heroImage": "assets/images/stories/novak-djokovic/roland-garros-2024.jpg",
+    "tags": [
+      "Sport",
+      "Tennis",
+      "Serbia",
+      "Resilience",
+      "Philanthropy",
+      "Rags to Riches",
+      "Olympics"
+    ],
+    "verified": true
   }
 ]

@@ -194,7 +194,7 @@ Full rules — four gates (archetype, coverage, image pre-check, truth pre-check
    - record author + license per image in `sources[]`
 5. Word-count check: total 2,500–3,500 (intro ~100). Adjust until in range.
 6. Verify: `ng build --configuration production` passes; `node scripts/build-story-index.mjs` clean; sitemap + prerender scripts still succeed (lint target not
-   configured yet).
+   configured yet). Run `npm run prerender` **after** the production build: the build cleans `dist/`, so prerendering before it leaves no story shells in the final output.
 
 ## Hard rules
 - Never fabricate facts, figures, or quotes. Research first, then write.
