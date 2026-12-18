@@ -1789,5 +1789,33 @@
       "rags-to-riches"
     ],
     "verified": true
+  },
+  {
+    "id": 58,
+    "slug": "walt-disney",
+    "personName": "Walt Disney",
+    "title": "The Boy Who Kept Drawing",
+    "shortDescription": "A farm boy who delivered newspapers before dawn kept drawing through failure and debt. With his brother Roy and artist Ub Iwerks, he built a world of stories that outlived him.",
+    "country": "United States",
+    "state": "Missouri",
+    "city": "Marceline",
+    "category": [
+      "Film",
+      "Culture"
+    ],
+    "birthYear": 1901,
+    "deathYear": 1966,
+    "storyDate": "1928–1955",
+    "heroImage": "assets/images/stories/walt-disney/walt-disney-mickey-1931.jpg",
+    "tags": [
+      "walt-disney",
+      "animation",
+      "film",
+      "united-states",
+      "entrepreneurship",
+      "perseverance",
+      "rags-to-riches"
+    ],
+    "verified": true
   }
 ]
