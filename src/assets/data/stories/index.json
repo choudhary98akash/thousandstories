@@ -1933,5 +1933,32 @@
       "Olympics"
     ],
     "verified": true
+  },
+  {
+    "id": 63,
+    "slug": "li-ka-shing",
+    "personName": "Li Ka-shing",
+    "title": "The Boy Who Left School Too Early",
+    "shortDescription": "War sent a schoolboy from China to Hong Kong with almost nothing. He left class for a plastics factory, then built ports, phones and a university.",
+    "country": "Hong Kong",
+    "state": "Hong Kong Special Administrative Region",
+    "city": "Hong Kong",
+    "category": [
+      "Business",
+      "Philanthropy",
+      "Rags to Riches"
+    ],
+    "birthYear": 1928,
+    "storyDate": "1928–present",
+    "heroImage": "assets/images/stories/li-ka-shing/portrait.jpg",
+    "tags": [
+      "Business",
+      "Hong Kong",
+      "Rags to Riches",
+      "Philanthropy",
+      "Education",
+      "Innovation"
+    ],
+    "verified": true
   }
 ]
