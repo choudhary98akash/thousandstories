@@ -1960,5 +1960,32 @@
       "Innovation"
     ],
     "verified": true
+  },
+  {
+    "id": 64,
+    "slug": "jackie-chan",
+    "personName": "Jackie Chan",
+    "title": "The Boy Who Learned to Fall",
+    "shortDescription": "A poor boy in Hong Kong learned to tumble at a strict opera school. He became the man who did his own falls, then opened Hollywood's door with Rush Hour.",
+    "country": "Hong Kong",
+    "state": "Hong Kong Special Administrative Region",
+    "city": "Hong Kong",
+    "category": [
+      "Film",
+      "Martial Arts",
+      "Philanthropy"
+    ],
+    "birthYear": 1954,
+    "storyDate": "1954–present",
+    "heroImage": "assets/images/stories/jackie-chan/portrait.jpg",
+    "tags": [
+      "Film",
+      "Hong Kong",
+      "Martial Arts",
+      "Philanthropy",
+      "Stunts",
+      "Hollywood"
+    ],
+    "verified": true
   }
 ]
