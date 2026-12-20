@@ -2045,5 +2045,35 @@
       "Los Angeles"
     ],
     "verified": true
+  },
+  {
+    "id": 67,
+    "slug": "jim-carrey",
+    "personName": "Jim Carrey",
+    "title": "The Boy Who Made Faces",
+    "shortDescription": "From a family van and a tent in Ontario to twenty-million-dollar films, two Golden Globes and a life spent asking what lies behind a funny face.",
+    "country": "Canada",
+    "state": "Ontario",
+    "city": "Newmarket",
+    "category": [
+      "Film",
+      "Rags to Riches",
+      "Art"
+    ],
+    "birthYear": 1962,
+    "storyDate": "1962–2026",
+    "heroImage": "assets/images/stories/jim-carrey/portrait.jpg",
+    "tags": [
+      "stand-up comedy",
+      "impressions",
+      "Ontario",
+      "Toronto",
+      "In Living Color",
+      "The Truman Show",
+      "painting",
+      "Kidding",
+      "Sonic the Hedgehog"
+    ],
+    "verified": true
   }
 ]
