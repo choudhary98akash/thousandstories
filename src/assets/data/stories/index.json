@@ -1987,5 +1987,34 @@
       "Hollywood"
     ],
     "verified": true
+  },
+  {
+    "id": 65,
+    "slug": "howard-schultz",
+    "personName": "Howard Schultz",
+    "title": "The Boy Who Watched His Father Fall",
+    "shortDescription": "A boy in Brooklyn public housing grew up to bring coffee bars to the world and to build Starbucks into a global company.",
+    "country": "United States",
+    "state": "New York",
+    "city": "Brooklyn",
+    "category": [
+      "Business",
+      "Food"
+    ],
+    "birthYear": 1953,
+    "storyDate": "1953–2023",
+    "heroImage": "assets/images/stories/howard-schultz/portrait.jpg",
+    "tags": [
+      "self-made",
+      "coffee",
+      "public housing",
+      "Starbucks",
+      "business",
+      "immigrant family",
+      "Milan",
+      "Seattle",
+      "health benefits"
+    ],
+    "verified": true
   }
 ]
