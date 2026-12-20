@@ -2016,5 +2016,34 @@
       "health benefits"
     ],
     "verified": true
+  },
+  {
+    "id": 66,
+    "slug": "john-paul-dejoria",
+    "personName": "John Paul DeJoria",
+    "title": "The Man Who Slept in His Car",
+    "shortDescription": "From foster care and two periods of homelessness to building Paul Mitchell hair products and Patrón tequila.",
+    "country": "United States",
+    "state": "California",
+    "city": "Los Angeles",
+    "category": [
+      "Business",
+      "Food"
+    ],
+    "birthYear": 1944,
+    "storyDate": "1944–2026",
+    "heroImage": "assets/images/stories/john-paul-dejoria/portrait.jpg",
+    "tags": [
+      "self-made",
+      "homeless",
+      "foster care",
+      "Paul Mitchell",
+      "Patron",
+      "sales",
+      "business",
+      "immigrant family",
+      "Los Angeles"
+    ],
+    "verified": true
   }
 ]
