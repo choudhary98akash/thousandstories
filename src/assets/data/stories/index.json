@@ -2103,5 +2103,31 @@
       "persistence"
     ],
     "verified": true
+  },
+  {
+    "id": 69,
+    "slug": "ralph-lauren",
+    "personName": "Ralph Lauren",
+    "title": "The Boy Who Sold a Dream in a Tie",
+    "shortDescription": "A Bronx boy born to poor immigrants changed his name, sold wide ties from a drawer, and built a fashion world people wanted to live in.",
+    "country": "United States",
+    "state": "New York",
+    "city": "New York City",
+    "category": [
+      "Resilience",
+      "Leadership"
+    ],
+    "birthYear": 1939,
+    "deathYear": null,
+    "storyDate": "1939–present",
+    "heroImage": "assets/images/stories/ralph-lauren/ralph-lauren-2013.jpg",
+    "tags": [
+      "fashion",
+      "business",
+      "immigrant story",
+      "new york",
+      "design"
+    ],
+    "verified": true
   }
 ]
