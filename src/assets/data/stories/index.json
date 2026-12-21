@@ -2075,5 +2075,33 @@
       "Sonic the Hedgehog"
     ],
     "verified": true
+  },
+  {
+    "id": 68,
+    "slug": "ray-charles",
+    "personName": "Ray Charles",
+    "title": "The Sound He Made His Own",
+    "shortDescription": "A poor blind boy in Florida taught himself piano, crossed the country with sixty dollars, and built a sound the world had not heard before.",
+    "country": "United States",
+    "state": "Georgia",
+    "city": "Albany",
+    "category": [
+      "Music",
+      "Rags to Riches"
+    ],
+    "birthYear": 1930,
+    "deathYear": 2004,
+    "storyDate": "1930–2004",
+    "heroImage": "assets/images/stories/ray-charles/piano.jpg",
+    "tags": [
+      "music",
+      "soul",
+      "blindness",
+      "poverty",
+      "Seattle",
+      "Tangerine Records",
+      "persistence"
+    ],
+    "verified": true
   }
 ]
