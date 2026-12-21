@@ -2129,5 +2129,32 @@
       "design"
     ],
     "verified": true
+  },
+  {
+    "id": 70,
+    "slug": "jet-li",
+    "personName": "Jet Li",
+    "title": "The Small Champion Who Chose to Protect",
+    "shortDescription": "A small boy from Beijing trained in wushu, became a national champion, then used film fame to help people after disaster.",
+    "country": "China",
+    "state": "Beijing",
+    "city": "Beijing",
+    "category": [
+      "Sports",
+      "Art",
+      "Humanitarianism"
+    ],
+    "birthYear": 1963,
+    "deathYear": null,
+    "storyDate": "1963–present",
+    "heroImage": "assets/images/stories/jet-li/jet-li-2009.jpg",
+    "tags": [
+      "martial arts",
+      "film",
+      "china",
+      "wushu",
+      "philanthropy"
+    ],
+    "verified": true
   }
 ]
