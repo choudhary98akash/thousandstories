@@ -2276,5 +2276,36 @@
       "world champion"
     ],
     "verified": true
+  },
+  {
+    "id": 75,
+    "slug": "kalpana-saroj",
+    "personName": "Kalpana Saroj",
+    "title": "The Girl They Called a Pocket of Poison",
+    "shortDescription": "Married off at 12 and beaten in a Mumbai slum, Kalpana Saroj fought her way back to school, work and business. She became chairperson of Kamani Tubes and received India's Padma Shri.",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Akola",
+    "category": [
+      "Rags to Riches",
+      "Courage",
+      "Entrepreneurship",
+      "Women Who Changed History"
+    ],
+    "birthYear": 1961,
+    "deathYear": null,
+    "storyDate": "1961–",
+    "heroImage": "assets/images/stories/kalpana-saroj/kalpana-saroj-portrait.jpg",
+    "tags": [
+      "india",
+      "dalit",
+      "rags to riches",
+      "entrepreneurship",
+      "child marriage",
+      "resilience",
+      "padma shri",
+      "kamani tubes"
+    ],
+    "verified": true
   }
 ]
