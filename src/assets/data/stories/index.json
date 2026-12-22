@@ -2186,5 +2186,35 @@
       "family"
     ],
     "verified": true
+  },
+  {
+    "id": 72,
+    "slug": "eliud-kipchoge",
+    "personName": "Eliud Kipchoge",
+    "title": "The Man Who Wrote His Plan on His Arm",
+    "shortDescription": "A boy in rural Kenya wrote a training plan on his arm before it could fade. Years later, he ran the marathon distance in under two hours and kept returning to help the next runner.",
+    "country": "Kenya",
+    "state": "Nandi County",
+    "city": "Kapsisiywa",
+    "category": [
+      "Sport",
+      "Athletics",
+      "Resilience"
+    ],
+    "birthYear": 1984,
+    "storyDate": "1984–present",
+    "heroImage": "assets/images/stories/eliud-kipchoge/portrait.jpg",
+    "tags": [
+      "eliud kipchoge",
+      "kenya",
+      "marathon",
+      "olympics",
+      "nandi county",
+      "running",
+      "world record",
+      "resilience",
+      "mentorship"
+    ],
+    "verified": true
   }
 ]
