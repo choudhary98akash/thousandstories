@@ -2156,5 +2156,35 @@
       "philanthropy"
     ],
     "verified": true
+  },
+  {
+    "id": 71,
+    "slug": "gordon-ramsay",
+    "personName": "Gordon Ramsay",
+    "title": "The Boy Who Found the Kitchen",
+    "shortDescription": "A boy from a rented estate was told to choose another job after a knee injury. He became one of the world's best-known chefs. The shouting was loud; the loss and loyalty behind it were quieter.",
+    "country": "United Kingdom",
+    "state": "Scotland / England",
+    "city": "Johnstone / Stratford-upon-Avon",
+    "category": [
+      "Food",
+      "Business",
+      "Resilience"
+    ],
+    "birthYear": 1966,
+    "storyDate": "1966–present",
+    "heroImage": "assets/images/stories/gordon-ramsay/portrait.jpg",
+    "tags": [
+      "gordon ramsay",
+      "chef",
+      "michelin stars",
+      "restaurants",
+      "television",
+      "scotland",
+      "stratford-upon-avon",
+      "resilience",
+      "family"
+    ],
+    "verified": true
   }
 ]
