@@ -2247,5 +2247,34 @@
       "refugee"
     ],
     "verified": true
+  },
+  {
+    "id": 74,
+    "slug": "manny-pacquiao",
+    "personName": "Manny Pacquiao",
+    "title": "The Boy Who Fought for His Next Meal",
+    "shortDescription": "Manny Pacquiao grew up poor in the Philippines, left home as a teenager, and lived on the streets of Manila. He kept fighting for small chances until he became a world boxing champion in eight weight classes.",
+    "country": "Philippines",
+    "state": "South Cotabato",
+    "city": "General Santos",
+    "category": [
+      "Sport",
+      "Courage",
+      "History"
+    ],
+    "birthYear": 1978,
+    "deathYear": null,
+    "storyDate": "1978–",
+    "heroImage": "assets/images/stories/manny-pacquiao/manny-pacquiao-2010.jpg",
+    "tags": [
+      "sport",
+      "boxing",
+      "philippines",
+      "poverty",
+      "courage",
+      "manila",
+      "world champion"
+    ],
+    "verified": true
   }
 ]
