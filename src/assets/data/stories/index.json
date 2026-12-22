@@ -2216,5 +2216,36 @@
       "mentorship"
     ],
     "verified": true
+  },
+  {
+    "id": 73,
+    "slug": "mo-farah",
+    "personName": "Mo Farah",
+    "title": "The Boy Who Ran Back to His Name",
+    "shortDescription": "Born in Somalia and brought to Britain as a child under a false name, Mo Farah found safety on the running track. He became one of the greatest distance runners in history and later told the truth about who he was.",
+    "country": "United Kingdom",
+    "state": "London",
+    "city": "Hounslow",
+    "category": [
+      "Sport",
+      "Courage",
+      "History"
+    ],
+    "birthYear": 1983,
+    "deathYear": null,
+    "storyDate": "1983–",
+    "heroImage": "assets/images/stories/mo-farah/mo-farah-doha-2015.jpg",
+    "tags": [
+      "sport",
+      "running",
+      "somalia",
+      "united kingdom",
+      "london",
+      "olympics",
+      "courage",
+      "childhood",
+      "refugee"
+    ],
+    "verified": true
   }
 ]
