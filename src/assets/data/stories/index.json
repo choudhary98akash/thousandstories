@@ -2307,5 +2307,31 @@
       "kamani tubes"
     ],
     "verified": true
+  },
+  {
+    "id": 76,
+    "slug": "lebron-james",
+    "personName": "LeBron James",
+    "title": "The Boy Who Carried One Backpack",
+    "shortDescription": "A boy in Akron, Ohio, moved from couch to couch with his young mother. Basketball gave him a steady place, and he carried that chance all the way to the top of the game.",
+    "country": "United States",
+    "state": "Ohio",
+    "city": "Akron",
+    "category": [
+      "Sport",
+      "Courage"
+    ],
+    "birthYear": 1984,
+    "deathYear": null,
+    "storyDate": "1984–present",
+    "heroImage": "assets/images/stories/lebron-james/lebron-lakers-2022.jpg",
+    "tags": [
+      "basketball",
+      "Akron",
+      "poverty",
+      "perseverance",
+      "NBA"
+    ],
+    "verified": true
   }
 ]
