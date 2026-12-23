@@ -2333,5 +2333,33 @@
       "NBA"
     ],
     "verified": true
+  },
+  {
+    "id": 77,
+    "slug": "khalil-gibran",
+    "personName": "Kahlil Gibran",
+    "title": "The Boy Who Carried Two Languages",
+    "shortDescription": "A poor boy from a mountain village in Lebanon sailed to Boston, learned to write in two languages, and gave the world The Prophet.",
+    "country": "Lebanon",
+    "state": "Mount Lebanon",
+    "city": "Bsharri",
+    "category": [
+      "Literature",
+      "Art"
+    ],
+    "birthYear": 1883,
+    "deathYear": 1931,
+    "storyDate": "1883–1931",
+    "heroImage": "assets/images/stories/khalil-gibran/khali-gibran-1898.jpg",
+    "tags": [
+      "literature",
+      "art",
+      "immigration",
+      "Lebanon",
+      "Boston",
+      "The Prophet",
+      "poetry"
+    ],
+    "verified": true
   }
 ]
