@@ -2361,5 +2361,32 @@
       "poetry"
     ],
     "verified": true
+  },
+  {
+    "id": 78,
+    "slug": "coco-chanel",
+    "personName": "Coco Chanel",
+    "title": "The Girl Who Sewed a New Kind of Freedom",
+    "shortDescription": "Born poor in France and left in an orphanage, Gabrielle Chanel learned to sew, built a fashion house that changed how women dressed, and left behind a life that holds both great invention and serious moral failure.",
+    "country": "France",
+    "state": "",
+    "city": "Saumur",
+    "category": [
+      "Fashion",
+      "Business"
+    ],
+    "birthYear": 1883,
+    "deathYear": 1971,
+    "storyDate": "1883–1971",
+    "heroImage": "assets/images/stories/coco-chanel/coco-chanel-1931-los-angeles.jpg",
+    "tags": [
+      "fashion",
+      "france",
+      "business",
+      "women-history",
+      "design",
+      "world-war-2"
+    ],
+    "verified": true
   }
 ]

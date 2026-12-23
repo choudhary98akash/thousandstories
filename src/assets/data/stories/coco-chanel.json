@@ -1,0 +1,194 @@
+{
+  "id": 78,
+  "slug": "coco-chanel",
+  "slugKey": "stories/coco-chanel",
+  "title": "The Girl Who Sewed a New Kind of Freedom",
+  "personName": "Coco Chanel",
+  "person": {
+    "name": "Coco Chanel",
+    "gender": "female",
+    "bornLabel": "1883–1971"
+  },
+  "shortDescription": "Born poor in France and left in an orphanage, Gabrielle Chanel learned to sew, built a fashion house that changed how women dressed, and left behind a life that holds both great invention and serious moral failure.",
+  "country": "France",
+  "state": "",
+  "city": "Saumur",
+  "category": [
+    "Fashion",
+    "Business"
+  ],
+  "birthYear": 1883,
+  "deathYear": 1971,
+  "storyDate": "1883–1971",
+  "heroImage": "assets/images/stories/coco-chanel/coco-chanel-1931-los-angeles.jpg",
+  "heroImageCaption": "Coco Chanel in Los Angeles, 1931. Photo: Los Angeles Times, UCLA Library Digital Collections, CC BY 4.0, via Wikimedia Commons.",
+  "introduction": "In a charity hospital in Saumur, a small town in western France, a baby girl was born in 1883 to a mother who washed other people's clothes for a living. Her name was Gabrielle Chanel. Before she was twelve, her mother was dead and her father had left. She grew up behind the plain walls of a convent orphanage, a home for children with no parents to care for them, learning to sew straight seams and keep her head down. Years later, the world knew her as Coco Chanel. She changed the way women dressed, making comfort look elegant. Her life also holds a darker truth: during World War II, the war in which Nazi Germany took over much of Europe, she chose ties with Nazi German intelligence that still stain her name.",
+  "chapters": [
+    {
+      "heading": "A name written wrong",
+      "paragraphs": [
+        "Gabrielle Bonheur Chanel was born on 19 August 1883 in Saumur, a town in western France on the Loire River. Her mother, Eugénie Jeanne Devolle, was a laundrywoman, a woman paid to wash other people's clothes. Her father, Albert Chanel, was a street seller who moved from town to town selling work clothes and underwear. The family had little money, and home was wherever they could afford a room.",
+        "When Gabrielle's birth was recorded, her last name was written as \"Chasnel\", with the letters in the wrong place. Her mother was too sick to attend the office, and her father was marked as travelling. No one fixed the mistake. For a poor family, even a name on paper could be treated as something that did not deserve care. Years later, Gabrielle would still carry that wrong spelling in official records, and she would hide parts of her early life rather than explain them.",
+        "Gabrielle was the second of six children: Julia, Gabrielle, Alphonse, Antoinette, Lucien, and Augustin, who died as a baby. The family lived crowded into one room in Brive-la-Gaillarde, a town in central France. There was not much space, not much food, and not much safety. The children grew up knowing that each day depended on whether their parents could earn enough. Their father's work kept him on the road, and their mother's work kept her close to washtubs and tired hands.",
+        "In 1895, when Gabrielle was about eleven, her mother died at thirty-two. The children were left without the one person who had held their hard life together. Albert Chanel did not keep the family under one roof. He sent his two sons out to work as farm labourers. He took his three daughters to Aubazine, a convent and orphanage in the countryside of central France run by Catholic nuns. Gabrielle arrived there with grief, little schooling, and no promise that anyone was coming back for her. The gates closed behind her, and childhood became a set of rules. She had lost a mother, a home, and the ordinary comfort of being wanted.",
+        "The loss did not make her soft in public. As an adult, Chanel told grander stories about her beginnings, including a tale about a father who went to America. The real story was harder and more common: a poor child left behind by a poor man. That gap between the life she lived and the life she claimed matters. It shows how deeply shame and survival were mixed in her. She was trying to build a self that no one could throw away again."
+      ]
+    },
+    {
+      "heading": "The orphanage with a needle",
+      "paragraphs": [
+        "Life at Aubazine was strict and plain. The days were built around prayer, cleaning, and order. The girls wore simple clothes and followed a routine that left little room for choice. For a child who had already lost her mother, the place offered shelter but not warmth. It taught Gabrielle how to live inside limits and how to keep her feelings to herself.",
+        "It also gave her a skill. In the orphanage, she learned to sew. She learned to thread a needle, make straight seams, mend worn cloth, and pay attention to small details. A crooked line had to be fixed. A loose stitch had to be done again. The work was quiet and repeated day after day, but it trained her hands and her eyes. She was learning a trade before she knew it would become her way out.",
+        "Those years left marks that showed up later in her work. The black and white of convent clothing, the clean lines, and the dislike of fuss all echoed the world she grew up in. Even the simple beauty of the place, with its plain stone and ordered patterns, may have shaped her taste. She did not talk about Aubazine as a charming story when she was older. She often changed the facts of her childhood, saying she had been raised by aunts, as if the truth was too bare to hand to strangers. The habit of hiding pain became part of her public mask.",
+        "When she was eighteen, Gabrielle was too old to stay at the orphanage. She was sent to a boarding house for young Catholic women in Moulins, a town in central France. There she found work as a seamstress, a person who sews and repairs clothes for pay. The pay was small, but she had a skill people needed. In the evenings she sang in café-concerts, small places where people drank and watched performers. Soldiers in the audience called her \"Coco\", a nickname taken from songs she sang. She kept it. It was shorter, sharper, and easier to carry than the life she had come from.",
+        "The sewing room gave her more than a skill. It gave her a way to control something. Fabric could be difficult, but it did not lie. If a seam was wrong, she could unpick it and sew it again. If a cuff sat badly, she could fix it. In a life where adults had made choices that hurt her, the needle offered a small kind of power. She could make one piece fit another. That lesson stayed with her long after she left the convent walls."
+      ],
+      "media": {
+        "src": "assets/images/stories/coco-chanel/coco-chanel-1920.jpg",
+        "alt": "Portrait of Gabrielle Coco Chanel around 1920",
+        "caption": "Gabrielle \"Coco\" Chanel around 1920, when her name was becoming known in French fashion.",
+        "credit": "Unknown author, public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "A small hat shop in Paris",
+      "paragraphs": [
+        "In Moulins, Coco met Étienne Balsan, a wealthy former cavalry officer, a soldier who served on horseback, and textile heir. He offered her a way into his world, and she later lived at his estate near Compiègne, north of Paris. There she watched rich people at ease. She saw their horses, their parties, and their clothes. She also saw something useful: fashionable women were dressed in ways that made simple movement hard.",
+        "At the time, many women wore tight corsets that squeezed the waist, long heavy skirts, and large hats loaded with feathers and decoration. The clothes looked grand, but they were not made for comfort. Sitting down, walking fast, or breathing deeply could be difficult. Coco began borrowing clothes with a plainer style, including riding clothes meant for men. She also made hats for herself. People noticed. The hats were different because they were not trying to shout. They framed the face instead of burying it.",
+        "Through Balsan she met Arthur \"Boy\" Capel, an English businessman and polo player. Capel took her ambition seriously. He saw that her plain taste was not a lack of skill. It was a choice. In 1910 he helped her open a hat shop at 21 rue Cambon in Paris, the capital of France. She called it Chanel Modes. A woman who had once mended clothes for wages was now placing her own name above a Paris door.",
+        "The shop did well because the idea was simple. Coco made hats with clean shapes that did not weigh a woman down. She removed the feathers, the fruit, and the heavy decorations. In 1913 she opened a shop in Deauville, a seaside town in northern France where wealthy people spent holidays. In 1915 she opened another in Biarritz, near the Spanish border. Customers arrived for something light to wear and found a new kind of style. Coco was not selling decoration. She was selling ease, and women recognised the difference the moment they put her work on.",
+        "For Chanel, this was more than business. It was a break from the role life had written for her. She had been the poor girl left at a convent, then the seamstress with a nickname. Now she was a woman with a shop, workers, and customers who came by choice. She was still in a world run by men and money, but she was no longer only asking for a place in it. She was making one. Every hat sold was proof that her eye had value."
+      ],
+      "media": {
+        "src": "assets/images/stories/coco-chanel/gabrielle-chanel-mariniere-1928.jpg",
+        "alt": "Coco Chanel wearing a sailor-style mariniere top in 1928",
+        "caption": "Coco Chanel in a sailor-style top, 1928. Her own clothes often showed the simple style she sold.",
+        "credit": "Unknown author, public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "Comfort becomes style",
+      "paragraphs": [
+        "World War I, the great war that spread across Europe from 1914 to 1918, changed daily life in France. Men went to the front to fight. Women took on jobs, managed homes alone, nursed the wounded, and moved through cities with new responsibilities. Heavy, fussy clothing made less sense in a world of work, worry, and shortage. A woman who had to catch a tram or stand in a shop all day needed clothes that worked with her body.",
+        "Coco Chanel's designs fit that moment. She used jersey, a soft knitted fabric that had often been used for men's underwear. In high fashion, jersey was not considered elegant. It was seen as too plain and too ordinary. Chanel saw something else: it was cheap, comfortable, and it fell well on the body. She cut it into dresses, cardigans, and simple suits. She turned a plain material into clothing that looked modern.",
+        "This choice said something about her. She was not impressed by old rules just because they were old. Her dresses and suits gave women room to walk, breathe, and work. Skirts became simpler. Waists became less tight. Lines became cleaner. She was building a look that matched the way women were actually living, not the way fashion had imagined them. The change was practical, but it also carried a quiet kind of freedom. A woman could look smart without being squeezed into pain.",
+        "Her rise also carried grief. In 1919, Boy Capel died in a car accident. He had been her supporter, her partner in love, and a key person in her early business. After his death, Chanel kept building. She did not stop and retreat into private life. By the early 1920s she was a known name in Paris fashion. In 1921 she worked with perfumer Ernest Beaux, a maker of perfumes, to launch Chanel No. 5. The scent had a plain name and a clear bottle, very different from the fancy perfume bottles of the time. It became one of the most famous perfumes in the world and gave her business a new source of strength.",
+        "Chanel No. 5 also brought a business fight. To make and sell the perfume in large numbers, Chanel entered a deal in 1924 with Pierre Wertheimer and Paul Wertheimer, owners of a perfume business, and with Théophile Bader, who ran the Galeries Lafayette department store in Paris. Chanel kept a share of Parfums Chanel, the company behind the perfume, but she did not control it. As the perfume made huge amounts of money, she grew angry about the deal and spent years trying to gain more control. The lesson was harsh: a woman could create something the world wanted and still lose power over it on paper."
+      ]
+    },
+    {
+      "heading": "The black dress and the Paris years",
+      "paragraphs": [
+        "In 1926, the American fashion magazine Vogue published an image of a simple black Chanel dress. Vogue compared it to the Ford car, a product known for being widely used and easy to recognise. The message was bold: this plain dress could become a uniform for modern women. At a time when black in Europe was often linked with mourning, the period after a death, Chanel made it look sharp, useful, and free.",
+        "The little black dress became one of her best known ideas, but it was only part of a larger change. Chanel was stripping away the extra weight of old fashion. She used simple colours, clean cuts, and fabrics that let the body move. Her clothes did not ask a woman to stand still and be looked at like an ornament. They let her get on with her day. For women who wanted to work, travel, and live in public, that mattered. Comfort was no longer the opposite of elegance.",
+        "Through the 1920s and 1930s, her business grew into a full house of style. She designed clothes, hats, jewellery, and perfume. She also mixed real jewels with costume jewellery, pieces made from less costly materials. That choice upset old ideas about status. Rich women had often used jewellery to prove wealth. Chanel suggested that style was not the same thing as cost. A woman could choose what looked good, not just what was expensive.",
+        "She moved among artists, writers, and wealthy families in France and Britain. Her name now opened doors that had once been closed to a poor girl from Saumur. She had money, fame, and influence. But the style she sold still carried traces of the orphanage: plain lines, dark and light contrast, and discipline. She had turned the hard lessons of her early life into a look the whole world wanted. The girl who once sewed for others was now setting the rules.",
+        "Chanel's own life became part of the brand. She wore simple suits, pearls, and clean lines, often borrowing ease from men's clothing. She kept her hair short and her manner direct. In her workrooms, seamstresses cut and pinned fabric around real bodies, not just drawings on paper. Chanel would pull at a sleeve, raise a hem, or remove a detail until the clothes looked natural. Customers came for the result, but the result came from stubborn work. Her success was not only taste. It was hard work, sharp judgment, and a belief that women should not suffer for fashion."
+      ]
+    },
+    {
+      "heading": "The war years and a dark record",
+      "paragraphs": [
+        "In 1939, when World War II began in Europe, Chanel closed her fashion house. After Nazi Germany occupied Paris in 1940, she stayed in the city and lived at the Ritz Hotel. The Ritz was not just a luxury hotel then. German officers also used it during the occupation. Chanel's choice to remain there placed her close to the centre of German power in Paris, while many other people in the city were struggling to survive under occupation. The shop shutters were down, but her life did not move away from danger and compromise.",
+        "During the occupation, she began a relationship with Hans Günther von Dincklage, a German intelligence officer and agent. Years later, records showed that Chanel was listed by the Abwehr, Germany's spy service at the time, as an agent. Her file listed the number F.7124 and the code name \"Westminster\". This was not a rumour from gossip columns. It came from intelligence records that were later made public.",
+        "In 1943, Chanel took part in a failed German plan called Operation Modellhut, or Operation Model Hat. The idea was to use her old social connections to reach Winston Churchill, Britain's wartime leader, and pass along a message linked to possible talks. She travelled to Berlin for this effort and was connected to senior German intelligence figures, including Walter Schellenberg, a high-ranking SS intelligence chief. The plan went nowhere. But her willingness to take part shows the choice she made. She was not a bystander pulled in by accident.",
+        "The war also gave Chanel a chance she tried to use for business. The Wertheimer brothers, Pierre and Paul, were Jewish business partners who co-owned Parfums Chanel, the perfume company. Nazi rules in occupied France targeted Jewish-owned property. Chanel tried to use those rules to take control of Parfums Chanel away from them. The Wertheimers had already protected the business by passing control to a non-Jewish French partner before leaving for the United States. Chanel's attempt failed. This part of the record makes her wartime choices even harder to excuse, because it shows her using a cruel system for personal gain while Europe was under Nazi violence.",
+        "When France was liberated in 1944, French forces and their allies freed the country from German control. Chanel was questioned by French authorities. She was released soon after and was not put on trial. Historians still discuss why she escaped punishment. After the war she left France and lived for years in Switzerland. This chapter matters because it is not separate from the famous name. The woman who changed fashion also made choices that caused real moral harm."
+      ]
+    },
+    {
+      "heading": "A comeback at seventy-one",
+      "paragraphs": [
+        "For nearly a decade after the war, Chanel stayed away from the Paris fashion world. In France, memories of the occupation were still raw. People remembered who had suffered, who had resisted, and who had stayed close to the Germans. Chanel's wartime record made many keep their distance. Her name still meant style, but it also carried suspicion.",
+        "In 1954, when she was seventy-one, she returned to Paris and presented a new collection. The first response in France was cool. Some critics were not ready to praise her, and the memory of the war still hung over her name. In the United States, buyers and fashion editors paid more attention. They saw the value of what she was offering: clothes that looked elegant but felt easy. The comeback worked, and Chanel's house became powerful again. It was a late return, and it depended on the same instinct she had always trusted: women wanted to move.",
+        "The Chanel suit was one of the strongest designs of this late period. It had a collarless jacket, a straight skirt, and braid trim. The suit looked neat, but it did not trap the body. A woman could move her arms, sit down, and walk through a day without fighting her clothes. It was the same promise she had made from the start, now shaped by an older, determined designer who refused to disappear.",
+        "Back in Paris, Chanel worked with close attention. She watched fittings, studied how a jacket sat on the shoulders, and insisted that pockets and sleeves be useful. Her clothes were not meant for a woman who stood still. They were meant for a woman who walked, worked, travelled, and lived in public. Younger designers were changing fashion too, but Chanel's return proved that her old idea still had force. Comfort, in her hands, was not plain. It was a kind of respect.",
+        "Coco Chanel kept working into old age in Paris, still directing her fashion house. On 10 January 1971, she died there at the age of eighty-seven. She was buried in Lausanne, Switzerland. Her story leaves a mixed legacy. She helped women dress with freedom and ease, and she also made wartime choices that deserve clear judgment. Both parts are true, and neither should be hidden."
+      ],
+      "media": {
+        "src": "assets/images/stories/coco-chanel/chanel-suit-1965.jpg",
+        "alt": "A purple mohair Chanel suit from around 1965 on display",
+        "caption": "A Chanel suit from around 1965. Its simple shape reflects Chanel's long fight for comfortable elegance.",
+        "credit": "Mabalu, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coco Chanel",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Coco_Chanel",
+      "note": "Life overview: birth record (Chasnel), Saumur, Aubazine, Balsan/Capel, Deauville/Biarritz shops, jersey, WWII occupation, Abwehr file F.7124/Westminster, Operation Modellhut, post-war questioning, Switzerland, 1954 comeback, death."
+    },
+    {
+      "title": "Coco Chanel",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Coco-Chanel",
+      "note": "Biographical cross-check for career and dates (reference)."
+    },
+    {
+      "title": "Gabrielle \"Coco\" Chanel (1883–1971) and the House of Chanel",
+      "publisher": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History",
+      "url": "https://www.metmuseum.org/toah/hd/chnl/hd_chnl.htm",
+      "note": "Fashion-history context for jersey, little black dress, and design impact (standard Met source)."
+    },
+    {
+      "title": "Chanel No. 5",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chanel_No._5",
+      "note": "Confirms 1921 launch and Ernest Beaux as perfumer."
+    },
+    {
+      "title": "Sleeping with the Enemy: Coco Chanel's Secret War",
+      "publisher": "Hal Vaughan / Knopf (summary via Wikipedia and public reporting)",
+      "url": "https://en.wikipedia.org/wiki/Sleeping_with_the_Enemy:_Coco_Chanel%27s_Secret_War",
+      "note": "Background for declassified intelligence-file reporting; used cautiously and cross-checked against Wikipedia's cited archival claims."
+    },
+    {
+      "title": "Hans Günther von Dincklage",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hans_G%C3%BCnther_von_Dincklage",
+      "note": "Confirms Dincklage as German intelligence officer/agent during WWII."
+    },
+    {
+      "title": "Aubazines",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aubazine",
+      "note": "Location context for Aubazine convent/orphanage."
+    },
+    {
+      "title": "Coco Chanel sitting at a desk during a visit to Los Angeles (1931)",
+      "publisher": "Los Angeles Times / UCLA Library Digital Collections, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Coco_Chanel_in_Los_Angeles,_1931_(cropped).jpg",
+      "note": "Hero image. Los Angeles Times, 18 March 1931, CC BY 4.0."
+    },
+    {
+      "title": "Gabrielle Chanel en marinière (1928)",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Gabrielle_Chanel_en_marini%C3%A8re.jpg",
+      "note": "Chapter image. Unknown author, 1928, public domain."
+    },
+    {
+      "title": "Coco Chanel, ca 1920",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Coco_Chanel,_ca_1920.jpg",
+      "note": "Chapter image. Unknown author, c. 1920, public domain."
+    },
+    {
+      "title": "1965 purple Chanel suit",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:1965_purple_Chanel_suit.jpg",
+      "note": "Chapter image. Mabalu, photo of c. 1965 suit, CC BY-SA 4.0."
+    }
+  ],
+  "tags": [
+    "fashion",
+    "france",
+    "business",
+    "women-history",
+    "design",
+    "world-war-2"
+  ],
+  "verified": true,
+  "verifiedAt": "2026-12-23"
+}
