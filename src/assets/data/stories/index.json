@@ -2388,5 +2388,35 @@
       "world-war-2"
     ],
     "verified": true
+  },
+  {
+    "id": 79,
+    "slug": "henry-ford",
+    "personName": "Henry Ford",
+    "title": "The Boy Who Took the Watch Apart",
+    "shortDescription": "A farm boy who loved machines built a car ordinary people could afford — and left a record with bright and dark sides.",
+    "country": "United States",
+    "state": "Michigan",
+    "city": "Dearborn",
+    "category": [
+      "Business",
+      "Technology"
+    ],
+    "birthYear": 1863,
+    "deathYear": 1947,
+    "storyDate": "1863–1947",
+    "heroImage": "assets/images/stories/henry-ford/henry-ford-1919.jpg",
+    "tags": [
+      "Henry Ford",
+      "Ford Motor Company",
+      "Model T",
+      "assembly line",
+      "Michigan",
+      "Dearborn",
+      "industry",
+      "business",
+      "technology"
+    ],
+    "verified": true
   }
 ]
