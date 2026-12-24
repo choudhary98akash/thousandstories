@@ -2418,5 +2418,33 @@
       "technology"
     ],
     "verified": true
+  },
+  {
+    "id": 80,
+    "slug": "marilyn-monroe",
+    "personName": "Marilyn Monroe",
+    "title": "The Girl Who Studied the Mirror",
+    "shortDescription": "A girl who grew up in foster homes became the most famous blonde in the world — and fought to be taken seriously as an actress.",
+    "country": "United States",
+    "state": "California",
+    "city": "Los Angeles",
+    "category": [
+      "Film",
+      "Culture",
+      "Resilience"
+    ],
+    "birthYear": 1926,
+    "deathYear": 1962,
+    "storyDate": "1926–1962",
+    "heroImage": "assets/images/stories/marilyn-monroe/portrait.jpg",
+    "tags": [
+      "hollywood",
+      "film",
+      "actors studio",
+      "los angeles",
+      "rags to riches",
+      "women in film"
+    ],
+    "verified": true
   }
 ]
