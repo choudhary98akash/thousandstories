@@ -2446,5 +2446,36 @@
       "women in film"
     ],
     "verified": true
+  },
+  {
+    "id": 81,
+    "slug": "m-g-ramachandran",
+    "personName": "M. G. Ramachandran",
+    "title": "The Boy Who Never Forgot Hunger",
+    "shortDescription": "A poor boy born in Ceylon became a famous Tamil film star, then chief minister of Tamil Nadu — and never forgot what hunger felt like.",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "city": "Chennai",
+    "category": [
+      "Film",
+      "Politics",
+      "Resilience"
+    ],
+    "birthYear": 1917,
+    "deathYear": 1987,
+    "storyDate": "1917–1987",
+    "heroImage": "assets/images/stories/m-g-ramachandran/mgr-stamp-portrait.jpg",
+    "tags": [
+      "tamil nadu",
+      "sri lanka",
+      "ceylon",
+      "kandy",
+      "tamil cinema",
+      "actors",
+      "politics",
+      "midday meals",
+      "rags to riches"
+    ],
+    "verified": true
   }
 ]
