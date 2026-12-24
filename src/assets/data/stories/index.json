@@ -2477,5 +2477,33 @@
       "rags to riches"
     ],
     "verified": true
+  },
+  {
+    "id": 82,
+    "slug": "jennifer-lopez",
+    "personName": "Jennifer Lopez",
+    "title": "The Girl Who Slept on the Studio Sofa",
+    "shortDescription": "A Bronx girl who left home to dance slept on a studio sofa. Decades later, she was still choosing the hardest room to walk into.",
+    "country": "United States",
+    "state": "New York",
+    "city": "Bronx",
+    "category": [
+      "Music",
+      "Film",
+      "Resilience"
+    ],
+    "birthYear": 1969,
+    "storyDate": "1969–2025",
+    "heroImage": "assets/images/stories/jennifer-lopez/jennifer-lopez-glaad-2014.jpg",
+    "tags": [
+      "Bronx",
+      "Puerto Rican heritage",
+      "Dance",
+      "Film",
+      "Music",
+      "Resilience",
+      "Business"
+    ],
+    "verified": true
   }
 ]
