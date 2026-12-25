@@ -2537,5 +2537,40 @@
       "rags to riches"
     ],
     "verified": true
+  },
+  {
+    "id": 84,
+    "slug": "alexandre-dumas",
+    "personName": "Alexandre Dumas",
+    "title": "The Boy Who Wrote His Way Free",
+    "shortDescription": "His father was the son of an enslaved woman and rose to general. When the father died, the boy had almost nothing. He went to Paris with beautiful handwriting and wrote stories the world still reads.",
+    "country": "France",
+    "state": "Hauts-de-France",
+    "city": "Villers-Cotterêts",
+    "category": [
+      "Literature",
+      "Black History",
+      "Resilience",
+      "Rags to Riches"
+    ],
+    "birthYear": 1802,
+    "deathYear": 1870,
+    "storyDate": "1802–1870",
+    "heroImage": "assets/images/stories/alexandre-dumas/portrait-nadar-1855.jpg",
+    "tags": [
+      "France",
+      "Haiti",
+      "Saint-Domingue",
+      "Villers-Cotterêts",
+      "Paris",
+      "The Three Musketeers",
+      "The Count of Monte Cristo",
+      "literature",
+      "Panthéon",
+      "Black History",
+      "resilience",
+      "rags to riches"
+    ],
+    "verified": true
   }
 ]
