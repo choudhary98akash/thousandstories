@@ -1,0 +1,244 @@
+{
+  "id": 83,
+  "slug": "edith-piaf",
+  "slugKey": "stories/edith-piaf",
+  "title": "The Girl Who Became the Little Sparrow",
+  "personName": "Édith Piaf",
+  "person": {
+    "name": "Édith Piaf",
+    "gender": "female",
+    "bornLabel": "1915–1963"
+  },
+  "shortDescription": "A baby left at a Paris hospital grew up in a brothel in Normandy and sang on the street for coins. She became the voice of France — and kept singing through every loss.",
+  "country": "France",
+  "state": "Île-de-France",
+  "city": "Paris",
+  "category": ["Music", "Culture", "Resilience"],
+  "birthYear": 1915,
+  "deathYear": 1963,
+  "storyDate": "1915–1963",
+  "heroImage": "assets/images/stories/edith-piaf/portrait-1939.jpg",
+  "heroImageCaption": "Édith Piaf in a Studio Harcourt portrait, 1939 · Studio Harcourt / RMN, public domain, via Wikimedia Commons",
+  "introduction": "On a street corner in Paris in the autumn of 1935, a small young woman sang for coins. She was barely four feet eight inches tall. A nightclub owner stopped to listen, and gave her a name that stuck: La Môme Piaf, the little sparrow. Her real name was Édith Gassion. She had grown up in a brothel, lost her sight for years, and buried a daughter. In the years that followed, she became one of France's best-loved singers and gave the world songs about love, loss and refusing to give up.",
+  "chapters": [
+    {
+      "heading": "A Baby Nobody Could Keep",
+      "paragraphs": [
+        "Édith Giovanna Gassion was born on 19 December 1915 in Paris. Her birth certificate says she was born at the Hôpital Tenon, a public hospital in the east of the city. Her mother, Annetta Giovanna Maillard, sang in cafés under the name Line Marsa. Her father, Louis Alphonse Gassion, was a street acrobat who travelled from town to town and walked on his hands for crowds. Both came from families of fairground performers. They had little money and no steady home.",
+        "Her mother left her at the hospital. Her father joined the French army in 1916 to fight in the First World War. The baby went to live with her father's mother, Léontine Descamps, in Bernay, a small town in Normandy. Léontine ran a brothel, a house where men paid women for sex. About ten women lived and worked there. They took turns feeding Édith, washing her and keeping her warm. One of them, known as Madam Gaby, became almost like family to her.",
+        "When Édith was a small child, her eyesight failed. For several years she could barely see. The women of the house pooled their earnings and took her on a pilgrimage, a trip to a holy place, to honour Saint Thérèse of Lisieux, a French saint known for answering prayers. In 1921, when Édith was five, her sight came back. She always said the prayer had healed her.",
+        "In 1922 her father came back from the war and took her away from Bernay. She left behind the women who had fed and washed her, and went with him onto the road."
+      ],
+      "media": {
+        "src": "assets/images/stories/edith-piaf/bernay-grandmother-house.jpg",
+        "alt": "The house in Bernay, Normandy, where Édith Piaf's father's mother ran a brothel and Piaf spent part of her childhood.",
+        "caption": "The house in Bernay, Normandy, where Piaf's grandmother raised her. The women who worked there fed her and looked after her.",
+        "credit": "Parisette · CC BY-SA 4.0 · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "Coins on the Pavement",
+      "paragraphs": [
+        "For the next seven years, Édith travelled the roads of France with her father. When he performed his acrobatic act, she sang in front of the crowds. She was still a child when she learned to hold strangers' attention with her voice. In 1929, at thirteen, she left him and went to Paris to sing on her own. She worked the streets of Pigalle, a district known for its cabarets, small clubs where people came to hear singers and dance. She put a bowl or a hat on the ground, sang, and counted what people dropped in.",
+        "In 1931 she met Simone Berteaut, known as Mômone. Simone stood beside Édith, held the bowl and collected the coins while Édith sang. The two rented a room together. They sang in the street, in small cinemas and at local dances. Food was never certain. A good day meant a meal; a bad day meant going hungry.",
+        "Then Édith met a young man named Louis Dupont. In 1933, at seventeen, she had a daughter, Marcelle. For a while she tried to be both a mother and a street singer. The money was not enough to keep them together. Marcelle went to live with her father. In July 1935, the little girl caught meningitis, an infection of the covering of the brain, and died. She was two years old. Édith had no family plot, so Marcelle was buried in a pauper's grave, a grave the town paid for, in Thiais, just south of Paris.",
+        "That summer, she was back on the pavement. Singing was not a hobby and not a dream of fame. It was how she ate, and it was the only place where the pain had somewhere to go. People passing through Pigalle began to recognise the small, thin girl with the strong voice. One of them was about to change her life."
+      ]
+    },
+    {
+      "heading": "La Môme Piaf",
+      "paragraphs": [
+        "In October 1935 Louis Leplée heard Édith singing near the Champs-Élysées, the wide avenue at the heart of Paris. Leplée owned Le Gerny's, a smart cabaret on a side street off that avenue. He asked the nervous young singer to come and perform for him. She was 142 centimetres tall, about four feet eight inches, and weighed around forty kilos. Her voice came out like a small bird's, clear and full of feeling. Leplée gave her a new name on the spot: La Môme Piaf. In Paris slang, piaf means sparrow, and la môme means kid. He told her to wear a plain black dress. It became the outfit she wore for the rest of her life.",
+        "She opened at Le Gerny's on 24 or 25 October 1935. The actor and singer Maurice Chevalier was in the audience and spoke warmly about her. Radio followed within days, and her first records were made in December. The bandleader that night was Django Reinhardt, a guitarist who would become famous across Europe. For the first time, Édith was paid to sing indoors, under lights, with people listening in silence.",
+        "Six months later, on 6 April 1936, Louis Leplée was found murdered in his home. The police questioned Édith and for a while treated her as if she had helped. She was cleared, but newspapers feasted on the scandal and Le Gerny's closed. Her career could have ended there. Instead she went to a songwriter named Raymond Asso, who saw what her life had made of her. Asso dropped 'La Môme' and gave her the name Édith Piaf. He kept bad company away from her and wrote songs about the streets she knew, working with the composer Marguerite Monnot.",
+        "Their song 'Mon légionnaire' — 'My Legionnaire', about a soldier in the French Foreign Legion, a volunteer force in the French army — made her a star of the big music halls. In 1937 she sang at the ABC, one of Paris's famous variety theatres. She had been booked for five songs. The crowd shouted for more. The little sparrow had learned to fill a room."
+      ],
+      "media": {
+        "src": "assets/images/stories/edith-piaf/legionnaire-1938-drawing.jpg",
+        "alt": "A 1938 drawing by Pierre Payen showing Édith Piaf singing 'Mon légionnaire' in the Lune Rousse revue in Paris.",
+        "caption": "Piaf singing 'Mon légionnaire' in a 1938 drawing by Pierre Payen. The song turned her street life into a stage act.",
+        "credit": "Pierre Payen · Public domain · Bibliothèque nationale de France, via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "Singing Under Occupation",
+      "paragraphs": [
+        "In the spring of 1940, German forces defeated France. They entered Paris in June and occupied the city for four years. Piaf was twenty-four, and already one of the city's best-known voices. In April, just before the defeat, she had starred alongside Paul Meurisse in Le Bel Indifférent, a short play by the French writer Jean Cocteau about a woman waiting for a man who barely notices her. In February 1940 Michel Emer, a Jewish songwriter, brought her 'L'Accordéoniste'. An accordion is a small handheld keyboard instrument with folding bellows. The song tells of a street woman whose accordion-player lover goes away to war and never comes back. She recorded it in May. Audiences heard their own fear in it.",
+        "During the occupation, singers had to have their words checked by German censors. Piaf sang in cabarets and gave solo concerts at the Salle Pleyel. In October 1942 at the ABC, she ended her show with 'Où sont-ils tous mes copains' — 'Where Are All My Mates?' — in front of a French tricolour, the blue, white and red flag. The censor ordered the flag removed. She also took two tours to Germany, in August 1943 and February 1944, to sing for French prisoners of war and French workers sent there against their will.",
+        "Those trips made her name controversial, and they still do. Her secretary, Andrée Bigard, belonged to the French Resistance, the underground movement fighting German rule. Bigard later said that photographs of Piaf posing with prisoners were used to make false identity papers. Piaf herself said she helped 118 prisoners escape. The exact numbers are disputed, and she also accepted invitations from German officials. She walked a dangerous line, and it left a mark.",
+        "After Paris was freed in August 1944, Piaf sang for Allied soldiers in Marseille that December. Still, a purge committee — a post-war panel checking whether artists had helped the occupiers — examined her case. On 30 November 1945 she was cleared and congratulated, though her radio work was briefly blocked. She went straight back to benefit concerts in Paris. She had kept singing through the hardest years."
+      ]
+    },
+    {
+      "heading": "The Little Sparrow Crosses the Sea",
+      "paragraphs": [
+        "Peace brought a new song. In 1945 Piaf wrote the words to 'La Vie en rose' — 'Life in Pink', a French saying for seeing the world through happy eyes — to music by Louiguy. She recorded it around 1946. In 1945 she also made 'Les Trois Cloches' — 'The Three Bells' — with Les Compagnons de la Chanson, a group of nine male singers. The song tells of a village priest and three bells that ring for a baby's birth, a wedding and a death. It was a quiet song about a whole life, and it helped carry her beyond France.",
+        "In October 1947 she sailed for New York on the Queen Elizabeth with the Compagnons. American crowds expected a glittering show. Instead a tiny woman walked out in a plain black dress, with almost no movement and no scenery. At first they did not know what to make of her. Then the critic Virgil Thomson wrote in the New York Herald Tribune that she blended her voice and small gestures like an actress. 'One part musician and three parts actress,' he said, and added that she crossed the language barrier without effort. Her voice did what her English could not.",
+        "She went on to appear eight times on The Ed Sullivan Show and played Carnegie Hall in 1956 and 1957. She also used her name to lift other singers. She wrote 'What Can I Do?' for Yves Montand, a young singer she had met in 1944, and he became one of France's biggest stars. In the early 1950s she took the young Charles Aznavour on tour and recorded his songs, including 'Jezebel'. She knew how hard it was to be given a chance, and she kept giving it away.",
+        "On that 1947 crossing she met Marcel Cerdan, a French boxer who became the world middleweight champion, the title for a certain weight class, in September 1948. He was married with three children. Their affair became front-page news on both sides of the Atlantic. For a while it seemed that she had finally landed somewhere safe."
+      ],
+      "media": {
+        "src": "assets/images/stories/edith-piaf/compagnons-1946.jpg",
+        "alt": "Édith Piaf photographed with Les Compagnons de la Chanson at Studio Harcourt in Paris in 1946.",
+        "caption": "Piaf with Les Compagnons de la Chanson in 1946. Their song 'Les Trois Cloches' led to her first tour of the United States.",
+        "credit": "Studio Harcourt · Public domain · RMN via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The Song for Marcel",
+      "paragraphs": [
+        "By the autumn of 1949, Piaf was performing in New York and Cerdan was in France. In June he had lost his world title to Jake LaMotta and was preparing for a return fight. He planned to cross the Atlantic by ship. Piaf asked him to fly so he could reach her sooner. On the night of 27 October, Air France Flight 009 left Paris for New York. Near the island of Santa Maria in the Azores, it struck a mountain. Cerdan and all 47 other people on board died.",
+        "That night Piaf was due on stage at the Versailles club in New York. She refused to cancel. She told the crowd she was singing for Marcel Cerdan, and broke down while singing 'Hymne à l'amour' — 'Hymn to Love'. She had written the words with Marguerite Monnot in the spring of 1949, and recorded it in May 1950. The song says she would walk to the end of the world, even take the moon down from the sky, if her love asked her to. She could not bring him back. She could only stand under the lights and sing what she could not say.",
+        "The loss pulled her down. In the summer of 1951 she was in two car crashes. Charles Aznavour, a young singer who worked with her, was driving in the first and was with her in the second. In hospital after the second crash, doctors gave her morphine for pain and arthritis, a painful swelling of the joints. She could not stop taking it, and she also drank heavily. In September 1952 she married the singer Jacques Pills, with the actress Marlene Dietrich as her maid of honour. Pills got her into a detox clinic three times — a place where people stop using drugs or alcohol. Their marriage ended by 1957.",
+        "Yet the songs kept coming: 'Padam, padam...' in 1951, 'La Foule' in 1957, 'Milord' in 1959 with words by Georges Moustaki, a young songwriter she had taken into her circle. She was breaking, and she was still working. Every record was another way of staying upright."
+      ]
+    },
+    {
+      "heading": "No Regrets",
+      "paragraphs": [
+        "By 1960 Piaf's body was giving out. Years of illness, operations, morphine and alcohol had worn her down. In June she fell into a coma from a severe liver problem. She had to cancel her autumn shows at the Olympia, the great Paris music hall, and sell her country house to pay her bills. Then, on 24 October, two songwriters, Charles Dumont and Michel Vaucaire, brought her a new song. The moment she heard it, she asked them to play it again. It was called 'Non, je ne regrette rien' — 'No, I Regret Nothing'.",
+        "She recorded it on 10 November 1960 and sang it on television on 2 December. On 29 December she went back to the Olympia, which was close to going broke. The shows ran into April 1961 and saved the hall. The song was also taken up during France's war in Algeria, which ran from 1954 to 1962, and Piaf dedicated it to the Foreign Legion. For many listeners it was more than a pop song. It was a way of facing what had happened and carrying on.",
+        "In 1962 she married Théo Sarapo, a singer and former hairdresser twenty years younger than her, and they recorded 'À quoi ça sert l'amour?' — 'What Is Love For?' — together. Her last show in Paris was on 28 March 1963; her last live show anywhere was in Lille at the end of March. On 7 April she made her final recording, 'L'Homme de Berlin', with Sarapo. Days later she fell into a coma caused by liver cancer. She was taken to a villa at Plascassier, near Grasse in the south of France, and died there on 10 October 1963. She was forty-seven.",
+        "Her body was taken secretly back to Paris so her death certificate was signed there on 11 October. That let her be buried at Père Lachaise Cemetery beside her father and her daughter Marcelle. An estimated 100,000 people filed past her coffin. The Cardinal of Paris refused a Catholic Requiem Mass, the funeral service, because she had remarried after divorce. Traffic in Paris stopped for her burial on 14 October. Fifty years later, in 2013, the Church held a Requiem Mass for her in the Belleville church where she had been baptised."
+      ],
+      "media": {
+        "src": "assets/images/stories/edith-piaf/piaf-sarapo-1962.jpg",
+        "alt": "Édith Piaf with her husband Théo Sarapo in Rotterdam, Netherlands, on 13 December 1962.",
+        "caption": "Piaf with her second husband, Théo Sarapo, in Rotterdam in December 1962, a few months before her last performances.",
+        "credit": "Eric Koch for Anefo / Nationaal Archief · CC0 · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "What She Left Behind",
+      "paragraphs": [
+        "More than sixty years after her death, Piaf's songs are still sung in French and in many other languages. 'La Vie en rose', 'Hymne à l'amour' and 'Non, je ne regrette rien' have been recorded by singers around the world. In 2007 the film La Môme, released in English as La Vie en Rose, brought her story to a new generation, and Marion Cotillard won an Academy Award for playing her. In 2024 Celine Dion sang 'L'Hymne à l'amour' at the opening ceremony of the Paris Olympics. A two-room museum in Paris is filled with Piaf keepsakes, and a square in Belleville carries her name.",
+        "Her life was short and full of loss. She had no steady home as a child, lost her daughter, outlived the man she loved, and spent her last years in pain. But she never treated a stage as somewhere to hide. She walked out, took hold of the microphone, and gave the room everything she had. 'Non, je ne regrette rien' was never a claim that nothing hurt. It was a way of saying that pain would not have the last word.",
+        "She was a small woman with a voice that filled theatres, a city and generations of listeners. What she left behind was not a perfect life. It was the sound of someone who kept singing through it."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Edith Piaf",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Edith-Piaf",
+      "publishedDate": "2026",
+      "note": "Birth 19 Dec 1915 Paris, death 10 Oct 1963 Plascassier; official death certificate dated 11 Oct 1963 after the body was moved to Paris; Leplée, Cerdan, legacy. Britannica says her daughter was born in 1932; Looseley and Wikipedia give 1933."
+    },
+    {
+      "title": "Édith Piaf: A Cultural History (chronology and chapters)",
+      "publisher": "David Looseley, Liverpool University Press / Library of Congress",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/75/57/2019667557/2019667557.pdf",
+      "publishedDate": "2016",
+      "note": "Primary chronology for this story: Marcelle born 7 Feb 1933 and died 7 July 1935; Le Gerny's debut 24/25 Oct 1935; Leplée murdered 6 April 1936; 'L'Accordéoniste' Feb/May 1940; Germany tours Aug 1943 and Feb 1944; purge exoneration 30 Nov 1945; Cerdan met Oct 1947 and Flight 009 crash 27 Oct 1949; car crashes and morphine 1951; Dumont/Vaucaire 24 Oct 1960, Olympia 29 Dec 1960 to 6 April 1961; Sarapo wedding 9 Oct 1962; final shows/recording and death 10 Oct 1963. Note: the book's prose swaps the parents' death years against its own dated chronology and other sources; the chronology and Wikipedia agree (father March 1944, mother Feb 1945)."
+    },
+    {
+      "title": "Édith Giovanna Gassion dite Édith Piaf",
+      "publisher": "Encyclopædia Universalis",
+      "url": "https://www.universalis.fr/encyclopedie/edith-piaf",
+      "publishedDate": "2008",
+      "note": "Birth at Hôpital Tenon against the Belleville street legend; Bernay childhood; sight loss and Saint Thérèse prayer; Leplée at Le Gerny's."
+    },
+    {
+      "title": "Édith Giovanna Gassion dite Édith Piaf",
+      "publisher": "Larousse",
+      "url": "https://www.larousse.fr/encyclopedie/personnage/%C3%89dith_Giovanna_Gassion_dite_%C3%89dith_Piaf/138051",
+      "publishedDate": "2024",
+      "note": "Parents Louis Alphonse Gassion and Anita/Annetta Maillard (Line Marsa); blindness age given as 8 here vs 3–7 in Wikipedia/Britannica, so prose avoids a precise age; Asso and Monnot; 'L'Accordéoniste' dated 1942 here vs 1940 in Looseley/Wikipedia; 'La Vie en rose' dated 1946."
+    },
+    {
+      "title": "Édith Piaf",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/%C3%89dith_Piaf",
+      "publishedDate": "2026",
+      "note": "Cross-check for birth certificate at Hôpital Tenon, keratitis vs Britannica's meningitis, Marcelle born 11 Feb 1933 and died July 1935, Pills divorce 1957 (Looseley says June 1956, so prose says 'by 1957'), funeral crowds, 2013 Requiem Mass and legacy."
+    },
+    {
+      "title": "Édith Piaf",
+      "publisher": "RFI Musique",
+      "url": "https://www.rfi.fr/fr/musique/20160818-piaf-edith",
+      "publishedDate": "2016",
+      "note": "Birth certificate at Hôpital Tenon dated 19 Dec 1915; Leplée discovering her in Paris and naming her La Môme Piaf; 1960–61 Olympia return."
+    },
+    {
+      "title": "Édith Piaf : l'histoire de la chanson mythique 'Non, je ne regrette rien'",
+      "publisher": "Franceinfo / France 2",
+      "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/edith-piaf-l-histoire-de-la-chanson-mythique-non-je-ne-regrette-rien_4176125.html",
+      "publishedDate": "2020",
+      "note": "Dumont and Vaucaire's song recorded 10 Nov 1960, first heard on TV 2 Dec 1960, Olympia return 29 Dec 1960 and 16 minutes of applause."
+    },
+    {
+      "title": "Edith Piaf in Five Songs, 4. Hymne à l'amour",
+      "publisher": "BBC Radio 3",
+      "url": "https://www.bbc.co.uk/programmes/m001wqq6",
+      "publishedDate": "2024",
+      "note": "Air France Flight 009, 28 Oct 1949, and Piaf's recording of 'Hymne à l'amour' on 2 May 1950 with music by Marguerite Monnot and her own words."
+    },
+    {
+      "title": "1947: Édith Piaf's New York Debut (New York Herald Tribune review)",
+      "publisher": "The New York Times / International Herald Tribune retrospective",
+      "url": "https://archive.nytimes.com/iht-retrospective.blogs.nytimes.com/2015/04/18/1947-dith-piafs-new-york-debut/",
+      "publishedDate": "1947 / 2015",
+      "note": "Source of the quoted 1947 review line 'One part musician and three parts actress' and the account of her plain staging."
+    },
+    {
+      "title": "A singer at war (Édith Piaf: A Cultural History)",
+      "publisher": "Oxford Academic / Liverpool Scholarship Online",
+      "url": "https://academic.oup.com/liverpool-scholarship-online/book/43200/chapter/362917646",
+      "publishedDate": "2016",
+      "note": "Balanced account of the 1943–44 German tours, the 1945 purge committee, and disputed claims about Resistance activity."
+    },
+    {
+      "title": "Edith Piaf — Music and the Holocaust",
+      "publisher": "World ORT",
+      "url": "https://holocaustmusic.ort.org/resistance-and-exile/french-resistance/edith-piaf",
+      "publishedDate": "2024",
+      "note": "Andrée Bigard's false papers from photographs taken with prisoners; also notes Piaf's personal favours for Jewish colleagues rather than deep Resistance involvement."
+    },
+    {
+      "title": "Did Edith Piaf Make Fake Passports to Help Prisoners Escape from Nazi Camps?",
+      "publisher": "Snopes",
+      "url": "https://www.snopes.com/fact-check/edith-piaf-nazi-camps-passports",
+      "publishedDate": "2017",
+      "note": "Records Carolyn Burke's and Robert Belleret's accounts of Bigard's escape operation and the disputed number of prisoners helped; prose keeps Piaf's own 118 figure and notes the numbers are disputed."
+    },
+    {
+      "title": "File:Piaf Harcourt 1939.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Piaf_Harcourt_1939.jpg",
+      "publishedDate": "1939",
+      "note": "Hero portrait. Studio Harcourt / RMN, public domain."
+    },
+    {
+      "title": "File:Maison edith piaf Bernay.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Maison_edith_piaf_Bernay.jpg",
+      "publishedDate": "2018",
+      "note": "Chapter 1 image: the Bernay house of Piaf's paternal grandmother, then a brothel. Parisette, CC BY-SA 4.0."
+    },
+    {
+      "title": "File:Edith Piaf chante le \"légionnaire\" dans la nouvelle revue de la Lune Rousse - dessin - Pierre Payen - btv1b53180284t (1 of 2).jpg",
+      "publisher": "Wikimedia Commons / Bibliothèque nationale de France",
+      "url": "https://commons.wikimedia.org/wiki/File:Edith_Piaf_chante_le_%22l%C3%A9gionnaire%22_dans_la_nouvelle_revue_de_la_Lune_Rousse_-_dessin_-_Pierre_Payen_-_btv1b53180284t_(1_of_2).jpg",
+      "publishedDate": "1938",
+      "note": "Chapter 3 image: Pierre Payen's 1938 drawing of Piaf singing 'Mon légionnaire'; BnF, public domain."
+    },
+    {
+      "title": "File:Edith Piaf et les Compagnons de la Chanson.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Edith_Piaf_et_les_Compagnons_de_la_Chanson.jpg",
+      "publishedDate": "1946",
+      "note": "Chapter 5 image: Studio Harcourt photograph with Les Compagnons de la Chanson, 2 Jan 1946; Studio Harcourt / RMN, public domain."
+    },
+    {
+      "title": "File:Edith Piaf en Theo Sarapo, Bestanddeelnr 914-6445.jpg",
+      "publisher": "Wikimedia Commons / Nationaal Archief (Anefo)",
+      "url": "https://commons.wikimedia.org/wiki/File:Edith_Piaf_en_Theo_Sarapo,_Bestanddeelnr_914-6445.jpg",
+      "publishedDate": "1962",
+      "note": "Chapter 7 image: Piaf with Théo Sarapo in Rotterdam, 13 Dec 1962; Eric Koch for Anefo, CC0."
+    }
+  ],
+  "tags": ["France", "Paris", "Bernay", "chanson", "La Vie en rose", "Non je ne regrette rien", "Marcel Cerdan", "music", "resilience", "rags to riches"],
+  "verified": true,
+  "verifiedAt": "2026-12-25"
+}

@@ -2505,5 +2505,37 @@
       "Business"
     ],
     "verified": true
+  },
+  {
+    "id": 83,
+    "slug": "edith-piaf",
+    "personName": "Édith Piaf",
+    "title": "The Girl Who Became the Little Sparrow",
+    "shortDescription": "A baby left at a Paris hospital grew up in a brothel in Normandy and sang on the street for coins. She became the voice of France — and kept singing through every loss.",
+    "country": "France",
+    "state": "Île-de-France",
+    "city": "Paris",
+    "category": [
+      "Music",
+      "Culture",
+      "Resilience"
+    ],
+    "birthYear": 1915,
+    "deathYear": 1963,
+    "storyDate": "1915–1963",
+    "heroImage": "assets/images/stories/edith-piaf/portrait-1939.jpg",
+    "tags": [
+      "France",
+      "Paris",
+      "Bernay",
+      "chanson",
+      "La Vie en rose",
+      "Non je ne regrette rien",
+      "Marcel Cerdan",
+      "music",
+      "resilience",
+      "rags to riches"
+    ],
+    "verified": true
   }
 ]
