@@ -10,7 +10,7 @@
 - Story data stays in `src/assets/data/` (static GitHub Pages hosting).
 - Every static route listed in the sitemap (and every other top-level app route) must have a prerendered `index.html` shell, and router URLs must ignore trailing slashes; on GitHub Pages a missing shell returns 404/noindex and `/stories/` otherwise binds an empty `:slug`.
 - Every story has sources — the project identity is truth-first.
-- **Human touch flow**: scene-led and relatable; facts arrive through a person's choices, losses and small acts of dignity. A lived story, never a fact sheet (user rule, repeated).
+- **Story finish gate — human touch, flow and right emotion (strict, non-negotiable)**: this project is inspiration, not Wikipedia. Before ANY story is handed over or committed, read the introduction and every chapter in one pass and verify: (1) the intro opens on a human moment, never a birth record or career list; (2) every chapter turns on a real, sourced human beat — a choice, loss, risk, refusal or small act of dignity — not "In year X he did A, in year Y he did B"; (3) the emotion of each moment is right and sourced through recorded words or actions, never invented feelings; (4) the reader is carried from scene to scene, with no essay patches, moralizing or trophy counts. Write the chapter-by-chapter verdict (human turn + emotion + pass/fail) before finishing; rewrite any chapter that fails. Run `node scripts/check-story-craft.mjs <slug>` and clear every BLOCK. Full checklist: `docs/daily-story-workflow.md`.
 - **Plain novice-level English**: short sentences, everyday words, one idea per sentence; explain a special or old term at first mention. Simplifying words never changes a fact, scene or source.
 - Read the finished story start to end before handover or commit; remove repeated facts, scenes, sentences and near-duplicate passages (the Rowling story shipped with repeats; a factually correct draft is not done until this read passes).
 - Double fact-check easily confused names and relationships against two independent sources; state each relationship once with the correct name (Alice Newton was Nigel Newton's daughter, not Barry Cunningham's).
@@ -22,7 +22,8 @@
 ## Must not
 - AI-generated images of people. Real photos only, public-domain or freely licensed (GODL/CC BY(-SA)); credit author/source + license exactly as stored in `src/assets/data/*.json`.
 - Fabricate or fictionalize stories — credibility is the product.
-- Hand over a draft that only states facts or reads like a report or résumé; a first-time reader must follow, relate and enjoy it.
+- Hand over or commit a draft that only states facts or reads like a report, résumé or Wikipedia chronicle; a first-time reader must follow, relate, feel the right emotion and enjoy it.
+- Write date-chain prose ("In 1899 he did X. In 1901 he did Y."), bare achievement lists, birth-record openings, or essay/moralizing patches in place of a sourced human scene.
 - Add dependencies without asking — dependency bloat is the #1 drift source.
 - Run deploy commands — CI only via GitHub Actions.
 - Edit generated output in `dist/` — regenerate instead.

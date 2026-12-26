@@ -13,7 +13,11 @@
   "country": "France",
   "state": "Île-de-France",
   "city": "Paris",
-  "category": ["Music", "Culture", "Resilience"],
+  "category": [
+    "Music",
+    "Culture",
+    "Resilience"
+  ],
   "birthYear": 1915,
   "deathYear": 1963,
   "storyDate": "1915–1963",
@@ -72,7 +76,7 @@
     {
       "heading": "The Little Sparrow Crosses the Sea",
       "paragraphs": [
-        "Peace brought a new song. In 1945 Piaf wrote the words to 'La Vie en rose' — 'Life in Pink', a French saying for seeing the world through happy eyes — to music by Louiguy. She recorded it around 1946. In 1945 she also made 'Les Trois Cloches' — 'The Three Bells' — with Les Compagnons de la Chanson, a group of nine male singers. The song tells of a village priest and three bells that ring for a baby's birth, a wedding and a death. It was a quiet song about a whole life, and it helped carry her beyond France.",
+        "Peace brought a song that sounded like hope. In 1945 Piaf wrote the words to 'La Vie en rose' — 'Life in Pink', a French saying for seeing the world through happy eyes — to music by Louiguy, and that same year she made 'Les Trois Cloches' — 'The Three Bells' — with Les Compagnons de la Chanson, a group of nine male singers. She recorded 'La Vie en rose' around 1946. The song about the three bells tells of a village priest and three bells that ring for a baby's birth, a wedding and a death. It was a quiet song about a whole life, and it helped carry her beyond France.",
         "In October 1947 she sailed for New York on the Queen Elizabeth with the Compagnons. American crowds expected a glittering show. Instead a tiny woman walked out in a plain black dress, with almost no movement and no scenery. At first they did not know what to make of her. Then the critic Virgil Thomson wrote in the New York Herald Tribune that she blended her voice and small gestures like an actress. 'One part musician and three parts actress,' he said, and added that she crossed the language barrier without effort. Her voice did what her English could not.",
         "She went on to appear eight times on The Ed Sullivan Show and played Carnegie Hall in 1956 and 1957. She also used her name to lift other singers. She wrote 'What Can I Do?' for Yves Montand, a young singer she had met in 1944, and he became one of France's biggest stars. In the early 1950s she took the young Charles Aznavour on tour and recorded his songs, including 'Jezebel'. She knew how hard it was to be given a chance, and she kept giving it away.",
         "On that 1947 crossing she met Marcel Cerdan, a French boxer who became the world middleweight champion, the title for a certain weight class, in September 1948. He was married with three children. Their affair became front-page news on both sides of the Atlantic. For a while it seemed that she had finally landed somewhere safe."
@@ -97,8 +101,8 @@
       "heading": "No Regrets",
       "paragraphs": [
         "By 1960 Piaf's body was giving out. Years of illness, operations, morphine and alcohol had worn her down. In June she fell into a coma from a severe liver problem. She had to cancel her autumn shows at the Olympia, the great Paris music hall, and sell her country house to pay her bills. Then, on 24 October, two songwriters, Charles Dumont and Michel Vaucaire, brought her a new song. The moment she heard it, she asked them to play it again. It was called 'Non, je ne regrette rien' — 'No, I Regret Nothing'.",
-        "She recorded it on 10 November 1960 and sang it on television on 2 December. On 29 December she went back to the Olympia, which was close to going broke. The shows ran into April 1961 and saved the hall. The song was also taken up during France's war in Algeria, which ran from 1954 to 1962, and Piaf dedicated it to the Foreign Legion. For many listeners it was more than a pop song. It was a way of facing what had happened and carrying on.",
-        "In 1962 she married Théo Sarapo, a singer and former hairdresser twenty years younger than her, and they recorded 'À quoi ça sert l'amour?' — 'What Is Love For?' — together. Her last show in Paris was on 28 March 1963; her last live show anywhere was in Lille at the end of March. On 7 April she made her final recording, 'L'Homme de Berlin', with Sarapo. Days later she fell into a coma caused by liver cancer. She was taken to a villa at Plascassier, near Grasse in the south of France, and died there on 10 October 1963. She was forty-seven.",
+        "She held onto the song. On 10 November 1960 she recorded it, and a few weeks later she sang it on television. On 29 December she went back to the Olympia, the great Paris music hall, which was close to going broke. The shows ran into April 1961 and saved the hall. During France's war in Algeria, she dedicated the song to the Foreign Legion. For many listeners it was more than a pop song. It was a way of facing what had happened and carrying on.",
+        "She kept singing, and she also made room for one last love. In 1962 she married Théo Sarapo, a singer and former hairdresser twenty years younger than her, and they recorded 'À quoi ça sert l'amour?' — 'What Is Love For?' — together. Her last show in Paris came in late March, and her last live show anywhere was in Lille at the end of that month. On 7 April she made her final recording, 'L'Homme de Berlin', with Sarapo. Days later she fell into a coma caused by liver cancer. She was taken to a villa at Plascassier, near Grasse in the south of France, and died there on 10 October 1963. She was forty-seven.",
         "Her body was taken secretly back to Paris so her death certificate was signed there on 11 October. That let her be buried at Père Lachaise Cemetery beside her father and her daughter Marcelle. An estimated 100,000 people filed past her coffin. The Cardinal of Paris refused a Catholic Requiem Mass, the funeral service, because she had remarried after divorce. Traffic in Paris stopped for her burial on 14 October. Fifty years later, in 2013, the Church held a Requiem Mass for her in the Belleville church where she had been baptised."
       ],
       "media": {
@@ -238,7 +242,18 @@
       "note": "Chapter 7 image: Piaf with Théo Sarapo in Rotterdam, 13 Dec 1962; Eric Koch for Anefo, CC0."
     }
   ],
-  "tags": ["France", "Paris", "Bernay", "chanson", "La Vie en rose", "Non je ne regrette rien", "Marcel Cerdan", "music", "resilience", "rags to riches"],
+  "tags": [
+    "France",
+    "Paris",
+    "Bernay",
+    "chanson",
+    "La Vie en rose",
+    "Non je ne regrette rien",
+    "Marcel Cerdan",
+    "music",
+    "resilience",
+    "rags to riches"
+  ],
   "verified": true,
   "verifiedAt": "2026-12-25"
 }

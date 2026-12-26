@@ -4,18 +4,25 @@
   "slugKey": "stories/henry-ford",
   "title": "The Boy Who Took the Watch Apart",
   "personName": "Henry Ford",
-  "person": { "name": "Henry Ford", "gender": "male", "bornLabel": "1863–1947" },
+  "person": {
+    "name": "Henry Ford",
+    "gender": "male",
+    "bornLabel": "1863–1947"
+  },
   "shortDescription": "A farm boy who loved machines built a car ordinary people could afford — and left a record with bright and dark sides.",
   "country": "United States",
   "state": "Michigan",
   "city": "Dearborn",
-  "category": ["Business", "Technology"],
+  "category": [
+    "Business",
+    "Technology"
+  ],
   "birthYear": 1863,
   "deathYear": 1947,
   "storyDate": "1863–1947",
   "heroImage": "assets/images/stories/henry-ford/henry-ford-1919.jpg",
   "heroImageCaption": "Henry Ford in a portrait by Fred Hartsook, about 1919 · Public domain · via Wikimedia Commons",
-  "introduction": "In 1863, a boy was born in a farmhouse in Michigan, far from any city. He did not like farm work. He liked the small machines he could open up and mend. Years later, he built a car in a shed behind his house. That little car led to the Model T, which put millions of ordinary people on the road. Henry Ford changed how the world made things. He also made choices that hurt people. Both parts belong in his story.",
+  "introduction": "A boy on a Michigan farm took a pocket watch apart and put it back together. The farm work around him never felt right, but the small machine in his hands did. Years later, Henry Ford built a car in a shed behind his house in Detroit. That little car led to the Model T, which put millions of ordinary people on the road. Ford changed how the world made things. He also made choices that hurt people. Both parts belong in his story.",
   "chapters": [
     {
       "heading": "The Boy Who Took the Watch Apart",
@@ -29,8 +36,8 @@
     {
       "heading": "The Car in the Shed",
       "paragraphs": [
-        "In Detroit, Henry had learned how metal parts fit together. In Dearborn, he had learned how steam engines ran. On 11 April 1888 he married Clara Jane Bryant. They farmed and ran a sawmill, and their only child, Edsel, was born in 1893. Henry still built engines in his spare time. In 1891 he took a job as an engineer with the Edison Illuminating Company of Detroit, the city's electric power company. He became chief engineer in 1893. That job gave him steady pay and, at last, time and space to experiment.",
-        "The experiments happened in a workshop behind the house. He built a small petrol engine, then a car with two cylinders, the chambers where fuel burns. In 1892 he completed that first car, and by the spring of 1893 he had it running well enough to take on the road. By 1895 and 1896 he had driven it about a thousand miles on local roads. Then he built something better. In 1896 he finished the Quadricycle, a light four-wheeled car with wire wheels like bicycle wheels, a tiller for steering, and only two forward speeds. There was no reverse gear. On 4 June 1896 he drove it out of the shed and onto the streets of Detroit. People stared at the noisy little machine.",
+        "Henry's hands had learned metal in Detroit and steam in Dearborn. After he married Clara Jane Bryant on 11 April 1888, the couple farmed and ran a sawmill, and their only child, Edsel, was born in 1893. Henry still spent his spare hours building engines instead of resting. A job with the Edison Illuminating Company of Detroit, the city's electric power company, gave him steady pay and a place to think. He started there as an engineer and, by 1893, had become chief engineer. For the first time he had both time and space to try the machine he kept imagining.",
+        "The trying happened in a workshop behind the house. He built a small petrol engine, then a car with two cylinders, the chambers where fuel burns. The first car was finished in 1892, and within a year he was driving it on local roads, putting about a thousand miles on it over the next few years. Then he built something better. The Quadricycle, finished in 1896, was a light four-wheeled car with wire wheels like bicycle wheels, a tiller for steering, and only two forward speeds. There was no reverse gear. On 4 June 1896 he drove it out of the shed and onto the streets of Detroit. People stared at the noisy little machine, and Henry kept going.",
         "That same year, at a meeting of Edison executives, Henry met Thomas Edison. The famous inventor approved of his car work, and the encouragement mattered. Henry built a second car in 1898. But he needed money to keep going, so he sold the Quadricycle for two hundred dollars. He later bought it back, and it became the machine he kept beside the ten-millionth Model T to show how far he had come. Selling that first car was a small, practical choice. He gave up the thing he had made with his own hands to pay for the next try.",
         "His days at the power company were long. His nights belonged to the workshop. By 1899 he was ready to leave the steady job and build cars for sale. He had no rich family behind him and no formal engineering degree. What he had was practice: watches, steam engines, sawmills, and a shed full of tools."
       ],
@@ -61,7 +68,7 @@
       "paragraphs": [
         "The car that changed everything arrived on 1 October 1908: the Model T. It cost 825 dollars. Its engine and gearbox were enclosed, and its steering wheel was on the left, a layout other makers soon copied. It was simple to drive and cheap to fix. A farmer could take it apart in the barn and put it back together. Ford's publicity machine put stories and ads in every newspaper, and local dealers sold the car in towns across North America. Local motor clubs sprang up to help new drivers and to guide them out into the countryside. People who had never owned a car began to learn on the Model T.",
         "The big leap came in 1913 at the Highland Park plant near Detroit. Ford's engineers — Clarence Avery, Peter E. Martin, Charles E. Sorensen, and C. Harold Wills — developed a moving assembly line. They borrowed ideas from watchmakers, gunmakers, and meat processors. Instead of one worker building a whole car at one spot, the car moved past workers who each did one small job. The time to build a car fell from more than twelve hours to about an hour and a half. At Ford's plant, the moving line became the standard way the world built cars.",
-        "By 1918, half of all cars in the United States were Model Ts. The basic touring car sold for 360 dollars in 1916. Ford once wrote that a buyer could have any colour he wanted 'so long as it is black', because black paint dried fastest on the fast-moving line. Production ran until 1927, with 15,007,034 Model Ts built in nineteen years. No other car held that record for forty-five years. Ford held the price down even as rivals sold fancier cars, because he wanted people who worked for wages to be able to buy one.",
+        "By 1918, half of all cars in the United States were Model Ts. Ford once wrote that a buyer could have any colour he wanted 'so long as it is black', because black paint dried fastest on the fast-moving line. He kept the price low even as rivals sold fancier cars. The basic touring car cost 360 dollars in 1916, within reach of people who worked for wages. Production ran until 1927, with 15,007,034 Model Ts built in nineteen years. No other car held that record for forty-five years. The cheap black car had done what Henry wanted: it put ordinary families behind the wheel.",
         "In the mid-1920s, though, customers began to turn toward General Motors, which offered more styles and easy payment plans. Model T sales slipped. Ford resisted, then gave in. He shut the factories for eighteen months, built a huge new plant at River Rouge, and brought out the Model A in December 1927. Stopping a car that everyone still knew was a gamble. It showed that even the man who had made the Model T had to answer to the people buying cars."
       ],
       "media": {
@@ -83,9 +90,9 @@
     {
       "heading": "The Paper and the Prejudice",
       "paragraphs": [
-        "Ford also stepped into politics and public belief, with painful results. During the First World War he opposed the fighting and paid for a Peace Ship to Europe in 1915 with 170 other peace activists. He left the ship soon after it reached Sweden, and the mission was widely mocked. In 1915 he blamed 'German-Jewish bankers' for starting the war. In 1918 President Woodrow Wilson urged him to run for the Michigan Senate to support the League of Nations, a new world body meant to keep peace. Ford lost by about seven thousand votes out of more than four hundred thousand cast.",
+        "Ford also stepped into public life, and there he caused real harm. During the First World War he opposed the fighting and paid for a Peace Ship to Europe in 1915 with 170 other peace activists. He left the ship soon after it reached Sweden, and the mission was widely mocked. That same year he blamed 'German-Jewish bankers' for starting the war. President Woodrow Wilson urged him to run for the Michigan Senate in 1918 to support the League of Nations, a new world body meant to keep peace. Ford lost by about seven thousand votes out of more than four hundred thousand cast. The man who could listen to an engine could not hear the danger in his own words.",
         "That year he bought his hometown newspaper, The Dearborn Independent. In 1920 the paper began a series of articles blaming Jews for America's troubles, drawing on a fabricated text called The Protocols of the Elders of Zion. The series ran in 91 issues. Every Ford dealership had to carry the paper and hand it to customers. The articles were bound into four volumes called The International Jew and sold more than 500,000 copies. German antisemites read and circulated them. In 1931 Hitler told a Detroit News reporter, 'I regard Henry Ford as my inspiration.' Ford's name gave hatred a wide reach it would not have had alone.",
-        "A libel suit by Aaron Sapiro, a San Francisco lawyer and Jewish farm organiser, brought the series to an end. The Dearborn Independent closed in December 1927, and Ford sent a public apology to Sigmund Livingston, head of the Anti-Defamation League. Yet the record did not end cleanly. In July 1938, on his seventy-fifth birthday, Ford accepted the Grand Cross of the German Eagle, the highest medal Nazi Germany gave a foreigner. In 1940 he said he hoped to republish The International Jew again. In 1942 he wrote again to Livingston, denying any support for hatred toward Jewish citizens.",
+        "A libel suit by Aaron Sapiro, a San Francisco lawyer and Jewish farm organiser, forced a reckoning. Ford shut the Dearborn Independent in December 1927 and sent a public apology to Sigmund Livingston, head of the Anti-Defamation League. But the record did not end cleanly. On his seventy-fifth birthday in July 1938, Ford accepted the Grand Cross of the German Eagle, the highest medal Nazi Germany gave a foreigner. Two years later he said he hoped to republish The International Jew again. In 1942 he wrote again to Livingston, denying any support for hatred toward Jewish citizens. The apologies and the actions did not match.",
         "When the Second World War came, his company built warplanes for the United States. At Willow Run, the vast plant near Detroit, Ford produced nine thousand B-24 bombers, half of all those made during the war. His German factories also used forced labour, including between one and two hundred French prisoners of war from 1940. The bombers rolled out by the thousand, while the hatred in his paper had already travelled far beyond Dearborn."
       ]
     },
@@ -93,7 +100,7 @@
       "heading": "What Remained",
       "paragraphs": [
         "Ford's last years were marked by loss. His only child, Edsel, died of cancer in 1943 at the age of forty-nine. Henry came back to the presidency of the company, but a series of strokes in the late 1930s had left him frail, and senior men including Charles Sorensen and Harry Bennett made many decisions in his name. In 1945, Clara and Edsel's widow Eleanor confronted him. They threatened to sell their shares, about three-quarters of the company, if he did not step aside. He gave control to his grandson, Henry Ford II, who fired Bennett as his first act.",
-        "Henry Ford died at home in Dearborn on 7 April 1947, aged eighty-three. Most of his wealth went to the Ford Foundation, which he had set up in 1936, and control of the company stayed with his family. A photograph from 1929 shows him with Thomas Edison and Harvey Firestone, three men who helped shape modern American life. It is an easy image to hold in the mind, but it is only one image of a long and complicated man.",
+        "Henry Ford died at home in Dearborn on 7 April 1947, aged eighty-three. He left most of his wealth to the Ford Foundation and his family kept control of the company. He had set up that foundation in 1936, and a photograph from 11 February 1929 shows him with Thomas Edison and Harvey Firestone, three men who helped shape modern American life. It is an easy image to hold in the mind. But it is only one image of a long and complicated man.",
         "His name is still on cars, on a museum in Dearborn, and on the roads that Model T drivers opened up. The moving assembly line, the five-dollar day, and the low-price car changed how goods were made and who could buy them. The hatred he put into print, the violence at his factories, and the honours he accepted from Nazi Germany are part of that same name. Henry Ford left a farm because he loved machines more than the fields, and he kept testing until a car for ordinary people rolled out by the million. What he built still shapes the world. What he said and allowed still asks something of us: achievement does not cancel harm."
       ],
       "media": {
@@ -183,7 +190,17 @@
       "note": "Henry Ford, Thomas Alva Edison and Harvey Samuel Firestone, 11 February 1929; credited to Herbert Hoover Library, public domain."
     }
   ],
-  "tags": ["Henry Ford", "Ford Motor Company", "Model T", "assembly line", "Michigan", "Dearborn", "industry", "business", "technology"],
+  "tags": [
+    "Henry Ford",
+    "Ford Motor Company",
+    "Model T",
+    "assembly line",
+    "Michigan",
+    "Dearborn",
+    "industry",
+    "business",
+    "technology"
+  ],
   "verified": true,
   "verifiedAt": "2026-12-23"
 }

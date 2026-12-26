@@ -13,7 +13,10 @@
   "country": "United Kingdom",
   "state": "England",
   "city": "London",
-  "category": ["Art", "Film"],
+  "category": [
+    "Art",
+    "Film"
+  ],
   "birthYear": 1889,
   "deathYear": 1977,
   "storyDate": "1889–1977",
@@ -95,8 +98,7 @@
       "heading": "Making people laugh without hiding the hurt",
       "paragraphs": [
         "In 1921, Chaplin released The Kid, one of his most personal films. In it, the Tramp finds an abandoned baby and raises him in poverty. The story is funny, but it is also full of fear. When officials try to take the child away, the scene hits hard because Chaplin knew what it meant to be separated from family.",
-        "He kept taking risks after that. The Gold Rush (1925) turned hunger and loneliness into comedy. City Lights (1931) came out after sound films had started to spread, but Chaplin kept it mostly silent because the Tramp's voice was not the point. His body and face already said enough.",
-        "Then he did something braver. In Modern Times (1936), he used comedy to show factory workers crushed by machines and hard labour. The Tramp is pulled into gears, rushed by a conveyor belt and swallowed by the speed of modern work. People laughed, but they also recognised the feeling of being treated like a part.",
+        "He kept taking risks after that, but he did not leave the hard parts of life out of the joke. In The Gold Rush (1925), the Tramp was so hungry that he cooked a shoe and ate it like a meal. Then came City Lights (1931), made after sound films had started to spread. Chaplin kept it mostly silent because the Tramp's voice was not the point. His body and face already said enough. He followed that with Modern Times (1936), where the Tramp was pulled through the gears of a factory machine and trapped on a fast-moving conveyor belt. The scene was funny, but it also showed a worker being treated like a part.",
         "In The Great Dictator (1940), Chaplin played two roles: a poor Jewish barber and a dictator who looks like him. The dictator was a clear attack on Adolf Hitler and Nazi rule in Germany. Near the end, Chaplin dropped the comedy mask and spoke directly to the audience, asking for kindness, freedom and courage. For a man who had built his career without spoken words, the speech was a risk.",
         "Not every choice made him popular. In the United States during the Cold War, a period of fear about communism, some officials and newspapers attacked him for his politics and personal life. In 1952, while he was travelling to Britain for the film opening of Limelight, the U.S. government moved to block his return unless he faced an immigration hearing. Chaplin chose not to go back. He settled in Switzerland with his family. The country that had made him rich had also made him unwelcome, and he answered by keeping his dignity."
       ],
@@ -217,7 +219,16 @@
       "note": "Chapter image. Public domain trailer screenshot (The Great Dictator, United Artists, 1940) as recorded on Commons."
     }
   ],
-  "tags": ["charlie chaplin", "film", "silent film", "london", "poverty", "comedy", "workhouse", "united kingdom"],
+  "tags": [
+    "charlie chaplin",
+    "film",
+    "silent film",
+    "london",
+    "poverty",
+    "comedy",
+    "workhouse",
+    "united kingdom"
+  ],
   "verified": true,
   "verifiedAt": "2026-12-17"
 }

@@ -4,12 +4,20 @@
   "slugKey": "stories/jennifer-lopez",
   "title": "The Girl Who Slept on the Studio Sofa",
   "personName": "Jennifer Lopez",
-  "person": { "name": "Jennifer Lopez", "gender": "female", "bornLabel": "1969–" },
+  "person": {
+    "name": "Jennifer Lopez",
+    "gender": "female",
+    "bornLabel": "1969–"
+  },
   "shortDescription": "A Bronx girl who left home to dance slept on a studio sofa. Decades later, she was still choosing the hardest room to walk into.",
   "country": "United States",
   "state": "New York",
   "city": "Bronx",
-  "category": ["Music", "Film", "Resilience"],
+  "category": [
+    "Music",
+    "Film",
+    "Resilience"
+  ],
   "birthYear": 1969,
   "storyDate": "1969–2025",
   "heroImage": "assets/images/stories/jennifer-lopez/jennifer-lopez-glaad-2014.jpg",
@@ -72,7 +80,7 @@
       "paragraphs": [
         "In 2002, Lopez answered the question in a song. 'Jenny from the Block' said she remembered where she came from even while living a life of luxury. The New York Times reported that her handlers had pushed the idea because critics said her glamorous films and loud personal life were costing her support among Black and Hispanic hip-hop fans. She also built a business that did not depend on any studio. Glow by J.Lo, a fragrance launched with Coty in 2002, became the first of a line that Women's Wear Daily later valued at more than two billion dollars in sales.",
         "That same year she met actor Ben Affleck on the set of Gigli, a romantic crime comedy they made together. Their romance became a worldwide story, and the film became a joke. Gigli opened in August 2003 with a weak 3.8 million dollars, and Affleck said on the record, 'I don't think ultimately the movie held up as a whole.' After a planned wedding was postponed, Lopez ended the engagement on 22 January 2004. The statement asked the public to respect her privacy. There was no quiet way to fail at that size.",
-        "Less than five months later, she married salsa singer Marc Anthony in a small secret ceremony at her home in Beverly Hills on 5 June 2004. Their twins, Emme Maribel Muñiz and Maximilian David Muñiz, were born on 22 February 2008. Lopez had been married twice before, to Ojani Noa and dancer Cris Judd, and would later divorce Anthony in 2014. In the middle of those years, after a health scare in her family, she and her younger sister Lynda started the Lopez Family Foundation in 2009 to improve health care for women and children. It went on to open a center for healthy childhood in the Bronx.",
+        "The headlines moved fast, but she kept making a home. Less than five months after the broken engagement, she married salsa singer Marc Anthony in a small secret ceremony at her Beverly Hills home. Their twins, Emme Maribel Muñiz and Maximilian David Muñiz, were born on 22 February 2008. Lopez had been married twice before, to Ojani Noa and dancer Cris Judd, and would later divorce Anthony in 2014. After a health scare in her family, she and her younger sister Lynda started the Lopez Family Foundation to improve health care for women and children. It went on to open a center for healthy childhood in the Bronx. The public saw the breakups. The quieter work was going home.",
         "The public saw the headlines. The private work was quieter. She produced films, sang in Spanish and English, and sent help back to the borough where she had once slept on a sofa. Being famous had made every choice visible. It had not made any of them easier."
       ],
       "media": {
@@ -85,7 +93,7 @@
     {
       "heading": "The Comeback Nobody Ordered",
       "paragraphs": [
-        "By 2019, Lopez was fifty years old, and Hollywood had a long memory for box-office flops. She took a role in Hustlers, a small crime drama directed by Lorene Scafaria and based on Jessica Pressler's 2015 New York Magazine article 'The Hustlers at Scores.' The story follows dancers who tricked wealthy Wall Street clients after the 2008 financial crash. Lopez played Ramona, the confident older dancer who looks after a younger newcomer, and she helped produce the film. She took less money up front in exchange for a share of the profits.",
+        "Hollywood had a long memory for box-office flops, and Lopez was fifty. She still took the risk. In Hustlers, a small crime drama directed by Lorene Scafaria and based on Jessica Pressler's 2015 New York Magazine article 'The Hustlers at Scores,' she played Ramona, the confident older dancer who looks after a younger newcomer. The story follows dancers who tricked wealthy Wall Street clients after the 2008 financial crash. Lopez helped produce the film and took less money up front in exchange for a share of the profits. It was a bet on herself, the kind she had been making since the studio sofa.",
         "The gamble paid off. Made for about twenty million dollars, Hustlers earned more than one hundred and fifty million worldwide. Critics praised Lopez's performance. She received nominations for a Golden Globe and a Screen Actors Guild award for supporting actress, though no Oscar nomination followed. For once, the story around her was about a character she played, not just a headlines-by-the-hour life.",
         "Then, on 2 February 2020, she walked into the Super Bowl LIV halftime show in Miami beside Shakira. The two singers had promised each other, 'Let's show the world what two little Latin girls can do.' In twelve minutes they ran through twenty songs, with dances, drums, and a crowd of performers. Lopez draped herself in the Puerto Rican flag and brought her daughter Emme on stage. A year earlier, almost no one had guessed that a woman whose last big film had stumbled would be handed one of the biggest stages in television.",
         "The Fly Girl had come full circle, but the stakes were bigger now. She was dancing for millions, on her own terms, in a show built around two Latina stars. The dancer whom some fans had once doubted was standing in the middle of the field."
@@ -521,7 +529,15 @@
       "note": "Chapter 8 image: Chairman of the Joint Chiefs of Staff / DOD Photo by Navy Petty Officer 1st Class Carlos M. Vazquez II · Public domain · 59th Presidential Inauguration."
     }
   ],
-  "tags": ["Bronx", "Puerto Rican heritage", "Dance", "Film", "Music", "Resilience", "Business"],
+  "tags": [
+    "Bronx",
+    "Puerto Rican heritage",
+    "Dance",
+    "Film",
+    "Music",
+    "Resilience",
+    "Business"
+  ],
   "verified": true,
   "verifiedAt": "2026-12-24"
 }

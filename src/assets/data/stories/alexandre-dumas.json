@@ -13,7 +13,12 @@
   "country": "France",
   "state": "Hauts-de-France",
   "city": "Villers-Cotterêts",
-  "category": ["Literature", "Black History", "Resilience", "Rags to Riches"],
+  "category": [
+    "Literature",
+    "Black History",
+    "Resilience",
+    "Rags to Riches"
+  ],
   "birthYear": 1802,
   "deathYear": 1870,
   "storyDate": "1802–1870",
@@ -87,7 +92,7 @@
       "paragraphs": [
         "Dumas never forgot where his family came from. His grandmother had been enslaved. His father had risen to general, yet his family had been left with nothing. Dumas himself heard insults about his colour and his family all his life. In 1843 he wrote 'Georges', a short novel set on the island of Mauritius, then a French colony in the Indian Ocean. It tells of a mixed-race young man who is educated in Paris and returns home to confront the colour prejudice of the white plantation owners. He wrote about that fight as a story, not as a lecture.",
         "There was another door he wanted opened. The Académie française is a group of forty writers and scholars chosen to guard the French language. People call them the Immortals. Victor Hugo, Dumas's friend and fellow Romantic, was elected in 1841 and backed his bid. Dumas hoped for a seat, but the door stayed shut. In 1874, four years after his death, his son Alexandre Dumas fils was elected. When asked whom he was succeeding, the son said, 'My father.' It was a neat answer, and also a quiet rebuke.",
-        "Politics pushed Dumas out of France as well. Louis-Napoléon Bonaparte had been elected president of the French Republic in 1848, and he disliked the author. On 2 December 1851 Bonaparte seized power in a coup, a sudden illegal take-over of the government. Dumas never supported him. That year he left for Brussels, the capital of Belgium, partly to escape his creditors. In 1858 he went to Russia at the invitation of a count, travelling from St Petersburg to Moscow and the Caucasus, and wrote books about what he saw. From 1861 to 1864 he lived in Italy, where a movement was fighting to unite the country into one kingdom. He started a newspaper, 'L'Indépendant', to support that fight, and became friends with Giuseppe Garibaldi, one of its best-known leaders. He returned to Paris in 1864. Even abroad, he could not stop writing."
+        "Politics pushed Dumas out of France as well. Louis-Napoléon Bonaparte had been elected president of the French Republic, and he disliked the author. When Bonaparte seized power in a coup on 2 December 1851 — a sudden illegal take-over of the government — Dumas would not support him. He left for Brussels, the capital of Belgium, partly to escape his creditors. He could not sit still for long. An invitation from a count took him to Russia, travelling from St Petersburg to Moscow and the Caucasus, and he wrote books about what he saw. He then lived in Italy for a few years, where a movement was fighting to unite the country into one kingdom. He started a newspaper, 'L'Indépendant', to support that fight, and became friends with Giuseppe Garibaldi, one of its best-known leaders. He returned to Paris in 1864. Even abroad, he could not stop writing."
       ]
     },
     {
@@ -326,7 +331,20 @@
       "note": "Chapter 8 image: Dumas's tomb in the Panthéon, photographed by Benoît Prieur, CC0."
     }
   ],
-  "tags": ["France", "Haiti", "Saint-Domingue", "Villers-Cotterêts", "Paris", "The Three Musketeers", "The Count of Monte Cristo", "literature", "Panthéon", "Black History", "resilience", "rags to riches"],
+  "tags": [
+    "France",
+    "Haiti",
+    "Saint-Domingue",
+    "Villers-Cotterêts",
+    "Paris",
+    "The Three Musketeers",
+    "The Count of Monte Cristo",
+    "literature",
+    "Panthéon",
+    "Black History",
+    "resilience",
+    "rags to riches"
+  ],
   "verified": true,
   "verifiedAt": "2026-12-25"
 }

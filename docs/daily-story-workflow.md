@@ -84,30 +84,72 @@ reader should feel they have followed one life, not read a file.
   like facts being delivered? If it is the latter, find the human thread and
   lead with that.
 
-### Human touch flow — non-negotiable user rule (2026-11-25)
+### Story finish gate — human touch, flow and right emotion (strict user rule, 2026-12-25)
 
-This is the rule the user has had to repeat. A factually correct draft is not
-finished if it reads like a fact sheet. Before a story is handed over, every
-chapter must pass all of these:
+**This is inspiration, not Wikipedia.** The user found that stories 55–84
+(after Harland Sanders) drifted into date-led fact chains despite earlier
+notes. A factually correct, well-sourced story that reads like a chronicle is
+**failed work**. This gate runs **when the story finishes**, before handover
+and before commit. It is not optional and cannot be skipped on a long batch.
 
-- **Relatability before information.** Open with a problem a reader can feel —
-  a closed door, a returned dime, a question about a child, a washboard, or
-  an impossible ticket — then bring in the date and number. Never lead with the
-  inventory.
-- **One human turn per chapter.** Each chapter must contain a choice, a refusal,
-  a risk, a loss or a small act of dignity. If a chapter can be summarised as
-  'she did X, then Y, then Z', rewrite it around the human turn.
-- **Sourced emotion only.** Use recorded words or actions for feeling. Do not
-  write 'she felt proud/afraid/determined' unless a source records it; show it
-  through what the person said or did.
-- **Warmth and rhythm.** Alternate short, concrete sentences with longer
-  reflective ones. Prefer verbs to abstract nouns. End a chapter on an image or
-  a consequence, not a statistic.
-- **Enjoyment test.** Read one chapter aloud to someone who has never heard the
-  name. If they want to skip, the chapter is not done.
-- **No plain-facts handover.** 'Stating the facts' is the failure mode, not the
-  goal. The facts are the material; the reader must come away having shared a
-  life.
+Run `node scripts/check-story-craft.mjs <slug>` (or no argument for all
+stories) and clear every `BLOCK`, then do the full human read below.
+
+**Hard blocks (mechanical):**
+- Intro opens on a birth record, resume summary or career inventory instead of
+  a human moment with time and place.
+- Date-chain paragraph: 3+ year-stamped sentences in one paragraph, or 2+ in
+  a short (≤4 sentence) paragraph. Example of the failure: "In August 1899 he
+  started a company. The company closed in January 1901. In November 1901 the
+  backers formed a new firm. In 1902 he walked out."
+- Essay or moralizing patch used instead of a scene ("This shows that…",
+  "Think about what that meant…", "The lesson is…").
+- Repeated 8- or 12-word passages, missing alt text or image credit, fewer
+  than 3 images, or prose outside 2,500–3,500 words.
+
+**Human gate (read the whole story, introduction to last line, in one pass):**
+1. **Opening hook.** ~100 words. Opens on a person in a real moment — a choice,
+   a loss, a risk, a question, a small act of dignity — and orients a reader
+   who has never heard the name. Then bring in the date and number.
+2. **One human turn in every chapter.** Each chapter turns on a sourced choice,
+   refusal, risk, loss or act of dignity. If a chapter can be summarised as
+   "she did X, then Y, then Z", or as a list of titles, products or awards,
+   rewrite it around the human turn. Facts support the beat; they never replace
+   it.
+3. **Right emotion, sourced only.** Ask what the moment calls for — fear,
+   grief, stubbornness, relief, shame, wonder, quiet pride — and make sure the
+   prose carries that feeling. Use recorded words or visible actions. Never
+   invent a thought or feeling, and never write an emotion the scene has not
+   earned. Show it through what the person said or did.
+4. **Flow from scene to scene.** Each chapter opens by re-anchoring time and
+   place and ends on an image or consequence, not a statistic. No essay
+   transitions, no trophy counts, no source-conflict hedging in the prose.
+5. **Relatability before information.** A reader who knows nothing about the
+   person must care about what happens next. Read a chapter aloud: if they want
+   to skip, rewrite it.
+6. **Plain novice English, zero repeats, double fact-check** (rules below).
+
+**Worked example — chronicle vs lived story (Henry Ford, 1899–1903):**
+
+- FAIL (Wikipedia chronicle): "In August 1899, with money from Detroit lumber
+  merchant William H. Murphy, he started the Detroit Automobile Company. The
+  cars cost too much and did not work well enough. The company closed in
+  January 1901. In November 1901 the backers formed the Henry Ford Company. In
+  1902 they brought in Henry M. Leland. Ford walked out."
+- PASS (same facts, human turn + right emotion): Murphy and his backers had
+  paid for the cars that failed, so Ford answered with a racer built with C.
+  Harold Wills and won in October 1901. When the backers brought in Leland to
+  run the firm that carried Ford's own name, he refused to work under another
+  man's control and walked out — losing the right to use his name for a time.
+  Years later he proved the cars were real by driving one across frozen Lake
+  St. Clair at about 91 miles an hour. The dates and names are all still there;
+  the reader now feels the stubbornness and the cost of it.
+
+**Written verdict before handover or commit.** State it in the handover and in
+`PROJECT_STATUS.md`, chapter by chapter: the human turn, the emotion it
+carries, and pass/fail — e.g. `Intro: 2013 grandson question / wonder; ch1
+schoolroom + father's death / loss; … ; craft check 0 BLOCK; full read clean`.
+Any failing chapter is rewritten before the story is finished.
 
 ### Novice-level language — non-negotiable user rule (2026-11-27)
 
@@ -184,10 +226,13 @@ Full rules — four gates (archetype, coverage, image pre-check, truth pre-check
    3.5. Familiarity check (reader-first): scan for names/places/terms introduced
    without context; confirm coordinates (time/place/who/why) are set in the
    opening and each chapter re-anchors the reader.
-   3.6. Repetition + double fact-check pass (mandatory): read the full draft in
-   one go, remove repeated beats and sentences, verify any easily confused name
-   or relationship against two sources, and add the settling source to
-   `sources[]`. Do not commit until this passes.
+   3.6. **Story finish gate (mandatory)**: run
+   `node scripts/check-story-craft.mjs <slug>` and clear every `BLOCK`, then
+   read the full draft in one go for human touch, flow, right emotion, repeated
+   beats and sentences, and novice English; verify any easily confused name or
+   relationship against two sources and add the settling source to `sources[]`.
+   Record the chapter-by-chapter verdict. Do not hand over or commit until this
+   passes.
 4. Add free-license images (≥3):
    - source from Wikimedia Commons / government archives / open-footage sites
    - download to `src/assets/images/stories/<slug>/` (one folder per story)
