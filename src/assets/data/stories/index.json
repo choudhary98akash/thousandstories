@@ -2572,5 +2572,33 @@
       "rags to riches"
     ],
     "verified": true
+  },
+  {
+    "id": 85,
+    "slug": "dhirubhai-ambani",
+    "personName": "Dhirubhai Ambani",
+    "title": "The Boy from Chorwad Who Would Not Think Small",
+    "shortDescription": "A schoolteacher's son from a small Gujarat village went to Yemen as a young clerk, came home with little money, and built Reliance from a tiny Mumbai office.",
+    "country": "India",
+    "state": "Gujarat",
+    "city": "Chorwad",
+    "category": [
+      "Business",
+      "Entrepreneurship",
+      "Perseverance"
+    ],
+    "birthYear": 1932,
+    "deathYear": 2002,
+    "storyDate": "1932–2002",
+    "heroImage": "assets/images/stories/dhirubhai-ambani/dhirubhai-ambani-stamp-2002.jpg",
+    "tags": [
+      "reliance",
+      "business",
+      "entrepreneurship",
+      "gujarat",
+      "mumbai",
+      "self-made"
+    ],
+    "verified": true
   }
 ]
