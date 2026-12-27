@@ -2628,5 +2628,33 @@
       "immigration"
     ],
     "verified": true
+  },
+  {
+    "id": 87,
+    "slug": "freddie-mercury",
+    "personName": "Freddie Mercury",
+    "title": "The Boy Who Made Himself a King",
+    "shortDescription": "A shy boy from Zanzibar invented a new name, formed Queen with his friends, and turned stadiums into choirs.",
+    "country": "United Kingdom",
+    "state": "England",
+    "city": "London",
+    "category": [
+      "Music",
+      "Culture"
+    ],
+    "birthYear": 1946,
+    "deathYear": 1991,
+    "storyDate": "1946–1991",
+    "heroImage": "assets/images/stories/freddie-mercury/live-aid-1985.jpg",
+    "tags": [
+      "music",
+      "Queen",
+      "Zanzibar",
+      "United Kingdom",
+      "performing arts",
+      "identity",
+      "AIDS awareness"
+    ],
+    "verified": true
   }
 ]
