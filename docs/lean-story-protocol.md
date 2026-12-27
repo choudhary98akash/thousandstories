@@ -30,6 +30,10 @@ If the user asks for a name round instead of naming someone, load
 - Research: one parallel wave of ≤ 4 focused queries, then ≤ 5 page fetches.
   Batch independent calls in one parallel block or one `execute` script.
   No crawling, no skill loading, no broad site downloads.
+  Prefer narrowing to specific sections or API extracts: a full Wikipedia HTML
+  fetch dumps ~400 KB of navigation. For Commons images, use
+  `list=categorymembers` or the article's `prop=images` plus one batched
+  `imageinfo` call; Commons `srsearch` often returns `cirrussearch-too-busy-error`.
 - Images: one batched Wikimedia Commons API call to verify 3–5 photos' author
   and licence together; real free-license photos only, no AI images.
 - Facts: keep a compact `[F#] fact → source URL` ledger in chat. Check the

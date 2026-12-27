@@ -2600,5 +2600,33 @@
       "self-made"
     ],
     "verified": true
+  },
+  {
+    "id": 86,
+    "slug": "arnold-schwarzenegger",
+    "personName": "Arnold Schwarzenegger",
+    "title": "The Boy Who Chose His Own Plan",
+    "shortDescription": "A thin boy from a strict Austrian home lifted his way to bodybuilding fame, film stardom and the governor's office, then had to face what he had broken at home.",
+    "country": "Austria",
+    "state": "Styria",
+    "city": "Thal",
+    "category": [
+      "Sport",
+      "Film",
+      "Politics"
+    ],
+    "birthYear": 1947,
+    "storyDate": "1947–present",
+    "heroImage": "assets/images/stories/arnold-schwarzenegger/portrait.jpg",
+    "tags": [
+      "bodybuilding",
+      "film",
+      "California",
+      "governor",
+      "climate",
+      "Austria",
+      "immigration"
+    ],
+    "verified": true
   }
 ]
