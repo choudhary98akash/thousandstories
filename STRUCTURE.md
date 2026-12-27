@@ -56,6 +56,7 @@ thousandstories/
 │       └── deploy.yml                       # CI: sitemap → build → prerender → GitHub Pages
 ├── docs/
 │   ├── daily-story-workflow.md              # Story-writing pipeline (mandatory)
+│   ├── lean-story-protocol.md               # Named-person dispatch + read budget
 │   ├── story-template.md                    # JSON skeleton for a new story file
 │   ├── step-0-name-round.md                 # Name-round gates (read only on name rounds)
 │   ├── log/                                 # Archived PROJECT_STATUS history

@@ -164,3 +164,10 @@ node -e "const {DatabaseSync}=require('node:sqlite');const db=new DatabaseSync(p
 
 To check the new baseline, start a fresh session, ask a trivial question, then
 read the first assistant message's `tokens.input + tokens.cache.read`.
+
+Automatic per-session report (tokens + repeated file reads), added 2026-12-27:
+
+```bash
+node scripts/story-token-audit.mjs --recent 5
+node scripts/story-token-audit.mjs <session-id>
+```

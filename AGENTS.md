@@ -7,6 +7,7 @@ A factual storytelling platform: 1,000 real stories of real people. Static Angul
 - UI/design work: `COLOR.md` first
 - Status: **top 60 lines** of `PROJECT_STATUS.md` only (full history: `docs/log/`)
 - Memory: `MEMORY.md` index, then load one matching topic file
+- Named-person story: `docs/lean-story-protocol.md` first (dispatch + read budget)
 - Story work: `docs/daily-story-workflow.md` (mandatory) · JSON shape: `docs/story-template.md` · name rounds: `docs/step-0-name-round.md`
 
 ## Commands
