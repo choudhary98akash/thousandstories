@@ -2744,5 +2744,33 @@
       "resilience"
     ],
     "verified": true
+  },
+  {
+    "id": 91,
+    "slug": "konosuke-matsushita",
+    "personName": "Konosuke Matsushita",
+    "title": "The Boy Who Left School at Nine",
+    "shortDescription": "A boy who lost his family's land at four grew up to build Panasonic. He paid full wages when the world crashed, and let his workers share his secrets.",
+    "country": "Japan",
+    "state": "Wakayama Prefecture",
+    "city": "Osaka",
+    "category": [
+      "Business",
+      "Technology"
+    ],
+    "birthYear": 1894,
+    "deathYear": 1989,
+    "storyDate": "1894–1989",
+    "heroImage": "assets/images/stories/konosuke-matsushita/portrait-1929.jpg",
+    "tags": [
+      "Business",
+      "Technology",
+      "Panasonic",
+      "Japan",
+      "Osaka",
+      "Resilience",
+      "Trust"
+    ],
+    "verified": true
   }
 ]
