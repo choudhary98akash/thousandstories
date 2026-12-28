@@ -2685,5 +2685,34 @@
       "Lanzarote"
     ],
     "verified": true
+  },
+  {
+    "id": 89,
+    "slug": "marie-curie",
+    "personName": "Marie Curie",
+    "title": "The Woman Who Chased a Glow",
+    "shortDescription": "A poor student from Russian-ruled Warsaw followed her questions into a cold Paris shed and found new elements. Marie Curie changed science, then carried her knowledge to wounded soldiers in war.",
+    "country": "Poland",
+    "state": "",
+    "city": "Warsaw",
+    "category": [
+      "Science",
+      "Medicine"
+    ],
+    "birthYear": 1867,
+    "deathYear": 1934,
+    "storyDate": "1867–1934",
+    "heroImage": "assets/images/stories/marie-curie/marie-curie-1903.jpg",
+    "tags": [
+      "science",
+      "radioactivity",
+      "nobel-prize",
+      "poland",
+      "france",
+      "medicine",
+      "world-war-i",
+      "women-in-science"
+    ],
+    "verified": true
   }
 ]

@@ -1,0 +1,218 @@
+{
+  "id": 89,
+  "slug": "marie-curie",
+  "slugKey": "stories/marie-curie",
+  "title": "The Woman Who Chased a Glow",
+  "personName": "Marie Curie",
+  "person": { "name": "Marie Curie", "gender": "female", "bornLabel": "1867–1934" },
+  "shortDescription": "A poor student from Russian-ruled Warsaw followed her questions into a cold Paris shed and found new elements. Marie Curie changed science, then carried her knowledge to wounded soldiers in war.",
+  "country": "Poland",
+  "state": "",
+  "city": "Warsaw",
+  "category": ["Science", "Medicine"],
+  "birthYear": 1867,
+  "deathYear": 1934,
+  "storyDate": "1867–1934",
+  "heroImage": "assets/images/stories/marie-curie/marie-curie-1903.jpg",
+  "heroImageCaption": "Marie Curie around 1903 · Nobel Foundation, public domain, via Wikimedia Commons",
+  "introduction": "In a badly aired shed in Paris, a woman stood over great pots of dark ore and worked for hours. The roof leaked when it rained, and the task looked hopeless. But a tiny signal in her tools told her something new was hiding in the rock, so she kept going. Marie Curie had come from Russian-ruled Warsaw with little money and a stubborn mind. The faint glow she chased would change science and medicine, and it would cost her more than she knew.",
+  "chapters": [
+    {
+      "heading": "A curious child in a closed city",
+      "paragraphs": [
+        "Warsaw, in the 1870s, was not a free city. It sat under the rule of the Russian Empire, and Polish families lived with rules that tried to push their language and pride aside. In that crowded city, Maria Skłodowska grew up in a home full of books and hard lessons. Her father, Władysław, taught maths and physics, the study of how things move and work. Her mother, Bronisława, ran a school for girls until family needs pulled her away.",
+        "The family had already lost money through support for Polish uprisings against Russian rule. Her father lost his school post for his Polish loyalties and had to take lower-paid work. Russian officials had also removed laboratory teaching, the hands-on science classes, from Polish schools, so Władysław brought equipment home and taught his children with it himself. Then sorrow came closer. Maria's sister Zofia died of typhus, a dangerous illness spread by lice. In 1878, when Maria was ten, her mother died of tuberculosis, a lung disease. The losses shook the girl's Catholic faith, and she became agnostic, unsure of religious claims. She still did brilliantly at school and finished with a gold medal, but grief hit so hard that she spent a year in the countryside to rest.",
+        "There was another wall in front of her. As a woman, she could not enter a normal university in Warsaw. So she joined the Flying University, a secret set of classes that moved from place to place to avoid Russian police. She wanted to study in Paris, yet money stood in the way. With her older sister Bronisława, she made a brave bargain: Maria would work as a governess, a live-in teacher for a landowning family, and send money so Bronisława could study medicine in Paris first. Bronisława would help Maria in return.",
+        "The years of waiting were not easy. While teaching in the countryside, Maria fell in love with Kazimierz Żorawski, the son of the family she worked for. His parents would not accept a poor governess as his wife, and he did not stand up to them. The break hurt both of them, but she did not let it end her plans. She kept reading, taking secret classes, and studying in a small chemistry laboratory in Warsaw, while saving what little she could. When the chance finally came, she left for Paris, carrying her hopes with her and a name the world did not yet know."
+      ],
+      "media": {
+        "src": "assets/images/stories/marie-curie/marie-sklodowska-age-16.jpg",
+        "alt": "Black-and-white portrait of teenage Maria Sklodowska at age sixteen",
+        "caption": "Maria Skłodowska as a teenager in Poland, before she became Marie Curie.",
+        "credit": "Unknown photographer · Public domain · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "A cold room and a new name",
+      "paragraphs": [
+        "Paris gave Maria the chance she had waited for, but not comfort. She signed up at the University of Paris, in the Latin Quarter, a busy student area by the river Seine. In French, she became Marie. She lived in a tiny top-room attic, so cold in winter that she piled on every piece of clothing she owned. Sometimes she was so caught up in study that she forgot to eat.",
+        "The effort paid off. She finished first in her physics degree, then earned a second degree in mathematics with the help of a scholarship. She also began working in a laboratory, a room for science tests, under Gabriel Lippmann. Her first research looked at the magnetic qualities of steel, the way metal reacts to magnets. It was careful, practical work. Years later, once she began earning enough, she gave that scholarship money back so someone else could use it.",
+        "That work brought Pierre Curie into her life. He was a gifted scientist who taught at a Paris science school, and a friend had suggested he might find her a larger place to work. At first they talked about magnets and lab space. Then they talked about everything. Pierre admired her mind and her calm strength. He asked her to marry him, but Marie was still thinking of returning to Poland. When she went home for the summer, Kraków University turned her away because she was a woman. Pierre's letters, and the chance to keep working, pulled her back to France.",
+        "Pierre was so sure of her that he offered to move with her to Poland, even if it meant teaching French there. Instead, they married in 1895 in Sceaux, near Paris, in a simple city-hall ceremony. Marie wore a dark blue dress that could also serve in the laboratory. There was no rich wedding party, just two people who loved science and each other. On long bicycle trips through the French countryside, they found a kind of freedom. Marie had found more than a new country. She had found a partner who treated her as an equal."
+      ]
+    },
+    {
+      "heading": "The shed that glowed",
+      "paragraphs": [
+        "After the birth of their daughter Irène, Marie looked for a big question to study for her doctor's degree. She chose a mystery that had only just appeared. Henri Becquerel had found that uranium, a heavy metal, gave off rays, a kind of invisible energy. Marie wanted to know why. Using a sensitive tool made by Pierre and his brother, she measured the electric effect of those rays and found something simple but huge: the rays came from the uranium itself, not from a chemical mix around it.",
+        "This was a daring idea. It suggested that the atom, once thought to be the smallest solid piece of matter, could break apart inside. She had formed the idea herself, and she was careful to record that fact twice in her later biography of Pierre so no one could doubt who had led the work. Pierre saw how important it was and stopped his own research on crystals to join her. In a cramped, damp shed behind their school, they worked side by side, with no protection from the weather. They had no idea the strange rays could harm their bodies.",
+        "Testing mineral after mineral, Marie noticed that pitchblende, a dark uranium ore, was far more active than pure uranium. That did not make sense unless the ore held another, stronger substance. She later recalled a passionate wish to test this idea as quickly as she could. She and Pierre weighed out a small sample and ground it with a pestle and mortar, unaware they would need tonnes of ore. They ground, boiled, and filtered batch after batch, hunting for tiny traces. In 1898 they announced two new elements. They named one polonium, after Poland, still divided among three empires. They named the other radium, from a Latin word for ray, and gave the unseen effect a name: radioactivity.",
+        "The work was back-breaking and slow. For years they lived among pots and piles of waste rock, hoping each batch would bring them closer. At last they pulled out a tiny amount of radium salt, won from tonnes of ore. But it was not magic. It was proof that a poor Polish woman with a careful mind had found something no one else had seen before."
+      ],
+      "media": {
+        "src": "assets/images/stories/marie-curie/pierre-and-marie-curie-lab.jpg",
+        "alt": "Pierre and Marie Curie working with laboratory equipment in Paris",
+        "caption": "Pierre and Marie Curie in their Paris laboratory, with the equipment they used to study radioactivity.",
+        "credit": "Unknown photographer · Public domain · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "A prize and a sudden loss",
+      "paragraphs": [
+        "The world began to notice. When Marie finished her doctor's work, radium's strange power seemed to shake the foundations of physics. In June 1903, she and Pierre were invited to the Royal Institution in London to speak about radium. Marie was four months pregnant and worn out, and convention meant Pierre gave the talk in French, making clear how much of the work was hers. Afterwards, Lady Dewar presented Marie with a bouquet of La France roses in the theatre. That December, the Nobel Prize in Physics went to Henri Becquerel and both Curies. The committee had first meant to name only the men; Pierre protested when a colleague told him, and Marie's name was added. She became the first woman to win a Nobel Prize.",
+        "The prize brought money and fame, yet daily life stayed hard. The Curies were tired, often sick, and still working in poor conditions. They had a second daughter, Ève, and Marie gave part of the prize money to family, friends, and students. She kept teaching, raising her children, and asking the University of Paris for a proper laboratory. The honour mattered, but it did not protect the family from ordinary life.",
+        "Then ordinary life turned cruel. On a rainy Paris street, Pierre stepped into the road and fell under a horse-drawn wagon. He died at once, in 1906. Marie was left with two young daughters and was devastated. The man who had been her partner in love and in science was gone.",
+        "The University of Paris offered her Pierre's teaching post. She took it, becoming the first woman professor there. Her first lecture drew a crowd, not because she sought attention, but because everyone knew history was moving. Marie did not speak about her pain. She went back to the work. For her, the laboratory was both a duty and a way to carry Pierre's life forward."
+      ],
+      "media": {
+        "src": "assets/images/stories/marie-curie/eve-marie-irene-curie-1908.jpg",
+        "alt": "Marie Curie sitting outdoors with her daughters Irene and Eve in 1908",
+        "caption": "Marie Curie with her daughters Irène and Ève in 1908, two years after Pierre Curie's death.",
+        "credit": "Unknown author · CC BY 4.0 · Wellcome Collection, via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "Standing her ground",
+      "paragraphs": [
+        "Grief did not stop Marie's science. She took on the hard task of isolating pure radium metal, not just radium salt, so no one could doubt what she had found. She did it in 1910. She also helped define a standard for measuring radioactivity, later named the curie after her and Pierre.",
+        "Then came the Nobel Prize in Chemistry for discovering polonium and radium and isolating radium. No one before her had won a Nobel Prize twice. It should have been a moment of pure honour. Instead, it arrived in the middle of a storm.",
+        "French right-wing papers attacked her as a foreigner and an atheist. When her private relationship with Paul Langevin, a married former student of Pierre's, became public, the attacks turned ugly. She was mocked in the tabloids as a foreign home-wrecker. When she came back from a conference in Belgium, an angry crowd stood outside her house, and she took her daughters to a friend's home for safety.",
+        "The chairman of the Nobel committee, Svante Arrhenius, even tried to keep her away from the award ceremony, citing her private life. Marie answered plainly. She would attend because the prize had been given for her discovery, and there was, in her words, \"no relation between her scientific work and the facts of her private life\". The strain took its toll. A month after the prize she was hospitalised with depression and a kidney illness, and she stayed out of public view for much of the next year, resting in England with her friend and fellow physicist Hertha Ayrton under the name Madame Sklodowska. She returned to her laboratory in December and refused to let the noise decide her future."
+      ]
+    },
+    {
+      "heading": "The little Curies",
+      "paragraphs": [
+        "When the First World War broke out in 1914, Marie saw a new use for the science she knew so well. X-rays, a kind of powerful ray that can show bones inside the body, could help doctors find bullets and broken bones in wounded soldiers. A good picture could let a surgeon save a limb instead of cutting it off. But field hospitals, the medical tents and buildings near the fighting, had almost no X-ray machines.",
+        "Marie did not wait for someone else to solve it. She quickly studied radiology, anatomy, and how car engines worked. Then she gathered equipment, vehicles, and small generators, and helped build mobile X-ray cars. People called them \"petites Curies\", or little Curies. In the first year of the war she directed the installation of twenty of these vehicles and two hundred X-ray posts at field hospitals. Instead of guarding her knowledge, she put it on the road.",
+        "She went toward the front herself. Her daughter Irène, only seventeen, worked at her side, and a military doctor helped at first. Marie then trained other women to run the machines. She also used her own one-gram supply of radium to make hollow needles with a radioactive gas, used to clean infected tissue. Over a million wounded soldiers are estimated to have been treated with her X-ray units, and still the French government gave her no formal recognition for the work.",
+        "She tried to give even more. She offered her two Nobel gold medals to the war effort, but the French National Bank refused to take them. So she put her prize money into war bonds, including Swedish crowns she had left in Stockholm. She said plainly what she expected: \"The state needs it. Only, I have no illusions: this money will probably be lost.\" She was willing to give up what she had earned if it could ease someone else's pain."
+      ],
+      "media": {
+        "src": "assets/images/stories/marie-curie/marie-curie-mobile-xray-unit.jpg",
+        "alt": "A mobile X-ray car used by Marie Curie during World War I",
+        "caption": "A mobile X-ray unit from the First World War, part of the \"petites Curies\" effort led by Marie Curie.",
+        "credit": "Unknown author · Public domain · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The light that stayed",
+      "paragraphs": [
+        "After the war, Marie went back to her dream of a strong place for science. In Paris she led the Radium Institute, where researchers studied radioactivity and its use in medicine. She also wanted Poland, her first home, to have a modern lab of its own. She laid its foundation stone in 1925 and raised money for radium abroad. At the opening of the Warsaw Radium Institute in May 1932, she was there in person and handed over its first gram of radium, bought with gifts from Polish women's groups in the United States and Canada. Her sister Bronisława, a doctor, became its first director. In her speech Marie asked for a research lab as well as a hospital, saying that treatment had to stay linked to research, or it could not move forward.",
+        "By then she was famous around the world, yet she was not rich. Radium was valuable, but she and Pierre had never taken out a patent, the legal claim that would have paid them for their discovery. She insisted that money gifts go to her labs rather than to her. So when she needed radium for her Paris lab, help came from abroad. After journalist Marie Mattingly Meloney interviewed her, a fund was set up in the United States, and President Warren Harding presented her with a gram of radium at the White House. She also turned down the Legion of Honour, France's highest award, when the French government offered it before that visit.",
+        "The long years near radioactive materials had quietly damaged her health. She carried test tubes in her pocket and kept them in her desk drawer, admiring the faint light they gave off in the dark, because the danger was not yet understood. She was also exposed to unshielded X-rays during the war. In 1934, at the Sancellemoz sanatorium in Passy, in the French Alps, she died of aplastic anaemia, a serious illness of the blood. She was sixty-six.",
+        "She was buried beside Pierre in Sceaux. In 1995, their remains were moved to the Paris Panthéon, the hall of France's great figures, where Marie became the first woman honoured there on her own merits. Her notebooks are still kept in lead-lined boxes, and those who study them must wear protective clothing. Her daughter Irène and her son-in-law Frédéric Joliot-Curie went on to win a Nobel Prize in Chemistry. The girl who once studied in secret in Warsaw left institutes that still heal and teach. And in that city, an old professor, the young man whose parents had once turned her away, would sit quietly before her statue."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marie Curie – Biographical",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+      "publishedDate": "1903",
+      "note": "Nobel biography: Warsaw childhood, Paris studies, work with Pierre, 1903 Nobel Prize in Physics."
+    },
+    {
+      "title": "Marie Curie – Facts",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/",
+      "publishedDate": "1903",
+      "note": "Birth/death dates and places, 1903 prize motivation (shared with Pierre Curie and Henri Becquerel)."
+    },
+    {
+      "title": "Marie Curie – Facts",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/",
+      "publishedDate": "1911",
+      "note": "1911 Nobel Prize in Chemistry motivation: discovery of radium and polonium, isolation of radium."
+    },
+    {
+      "title": "Marie Curie",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Marie-Curie",
+      "publishedDate": "2026",
+      "note": "Life overview, Polish-French identity, scientific career, and legacy."
+    },
+    {
+      "title": "Maria Skłodowska-Curie",
+      "publisher": "Maria Skłodowska-Curie National Research Institute of Oncology (Poland)",
+      "url": "https://nio.gov.pl/maria-sklodowska-curie",
+      "publishedDate": "2023",
+      "note": "Settles the Warsaw Radium Institute opening: Curie attended on 29 May 1932 and handed over the first gram of radium; Bronisława Dłuska was its first director. Also confirms her 1925 cornerstone and 1932 speech on linking therapy and research."
+    },
+    {
+      "title": "Marie Curie",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+      "publishedDate": "2026",
+      "note": "Cross-reference for chronology: Flying University, Żorawski, shed/lab conditions, polonium/radium naming, 1906 accident, Langevin affair press attacks, WWI mobile radiography, Sancellemoz/Passy death details."
+    },
+    {
+      "title": "Marie Curie and the Science of Radioactivity",
+      "publisher": "American Institute of Physics",
+      "url": "https://history.aip.org/exhibits/curie/",
+      "publishedDate": "2000",
+      "note": "Context for radioactivity research, collaboration with Pierre, and public life."
+    },
+    {
+      "title": "The Nobel Prize in Physics 1903",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/physics/1903/summary/",
+      "publishedDate": "1903",
+      "note": "Confirms joint 1903 Physics prize awarded to Becquerel and the Curies."
+    },
+    {
+      "title": "The Nobel Prize in Chemistry 1911",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1911/summary/",
+      "publishedDate": "1911",
+      "note": "Confirms Marie Curie as sole 1911 Chemistry laureate."
+    },
+    {
+      "title": "Marie Curie the scientist | Biog, facts & quotes",
+      "publisher": "Science Museum (London)",
+      "url": "https://www.sciencemuseum.org.uk/objects-and-stories/marie-curie",
+      "publishedDate": "2020",
+      "note": "Accessible overview of Curie's discoveries and wartime radiography work."
+    },
+    {
+      "title": "File:Marie Curie 1903.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Marie_Curie_1903.jpg",
+      "publishedDate": "1903",
+      "note": "Hero image. Nobel Foundation, public domain."
+    },
+    {
+      "title": "File:Marie Sklodowska 16 years old.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Marie_Sklodowska_16_years_old.jpg",
+      "publishedDate": "c. 1883",
+      "note": "Chapter 1 image. Unknown photographer, public domain (scanned from Helena Skłodowska-Szalay: Ze wspomnień..., 1958)."
+    },
+    {
+      "title": "File:Pierre and Marie Curie.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Pierre_and_Marie_Curie.jpg",
+      "publishedDate": "c. 1890s",
+      "note": "Chapter 3 image. Unknown photographer, public domain."
+    },
+    {
+      "title": "File:Eve, Marie, Irene Curie 1908.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Eve,_Marie,_Irene_Curie_1908.jpg",
+      "publishedDate": "1908",
+      "note": "Chapter 4 image. Unknown author, CC BY 4.0, Wellcome Collection (via Wellcome Images)."
+    },
+    {
+      "title": "File:Marie Curie - Mobile X-Ray-Unit.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Marie_Curie_-_Mobile_X-Ray-Unit.jpg",
+      "publishedDate": "c. 1914–1918",
+      "note": "Chapter 6 image. Unknown author, public domain (published in Eve Curie: Madame Curie)."
+    }
+  ],
+  "tags": ["science", "radioactivity", "nobel-prize", "poland", "france", "medicine", "world-war-i", "women-in-science"],
+  "verified": true,
+  "verifiedAt": "2026-12-28"
+}
