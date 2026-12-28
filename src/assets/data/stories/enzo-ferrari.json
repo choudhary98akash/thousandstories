@@ -1,0 +1,240 @@
+{
+  "id": 90,
+  "slug": "enzo-ferrari",
+  "slugKey": "stories/enzo-ferrari",
+  "title": "The Man Who Kept the Red Cars Running",
+  "personName": "Enzo Ferrari",
+  "person": { "name": "Enzo Ferrari", "gender": "male", "bornLabel": "1898–1988" },
+  "shortDescription": "A boy from a Modena railway workshop built the most famous racing cars in the world, and spent a lifetime grieving the son he hoped would inherit them.",
+  "country": "Italy",
+  "state": "Emilia-Romagna",
+  "city": "Modena",
+  "category": ["Business", "Sport"],
+  "birthYear": 1898,
+  "deathYear": 1988,
+  "storyDate": "1898–1988",
+  "heroImage": "assets/images/stories/enzo-ferrari/portrait.jpg",
+  "heroImageCaption": "Enzo Ferrari speaking with journalists in the pit lane at Monza during the Italian Grand Prix weekend, September 1967 · Rainer W. Schlegelmilch, public domain, via Wikimedia Commons",
+  "introduction": "Every morning, Enzo Ferrari walked to the cemetery in Modena to see his son. In 1977, at the age of 79, he told a visitor that the boy had been dead for more than twenty years. On his desk at Maranello sat a glass prancing horse and a lit portrait of the same boy. The world knew Enzo as the man who built Ferrari, the red racing cars that changed motor racing. In Italy they called him the Old Man. He was born in Modena in 1898 and died there in 1988. His life ran from a small railway metal workshop to the top of world racing, through a loss he never escaped.",
+  "chapters": [
+    {
+      "heading": "The Boy Who Watched the Cars",
+      "paragraphs": [
+        "In 1908, Alfredo Ferrari took his two sons to Bologna to watch a motor race called the Coppa Florio. Enzo was ten, and his brother Alfredo was older. The cars roared past, and the boy never forgot the sound. Their father ran a small metal workshop in Modena, a city in northern Italy, and forged axles for the railways. He owned a few cars of his own. Enzo spent his free hours in that workshop, learning what tools felt like in his hands. School did not hold him. Engines did.",
+        "Then the First World War took everything close to him. His father died in 1916, and his elder brother died the same year. Enzo was drafted into the army and fell gravely ill. He spent months in a military hospital in Bologna. When he came home, the family workshop was not what it had been. He went to Turin hoping for a job at Fiat, the big Italian car maker. Fiat turned him down. He stayed near engines anyway, taking work at a small Milan firm that rebuilt Lancia trucks. It was not the life he had dreamed of, but it kept him in the trade.",
+        "That Milan job brought him to Ugo Sivocci, a racing driver who let him test cars for a company called CMN. Enzo entered his first race on a road between Parma and the village of Poggio di Berceto. He drove for Isotta Fraschini for a while, then joined Alfa Romeo in 1920. Alfa Romeo was the great Italian racing name of that era. At the Targa Florio in Sicily, a punishing race over mountain roads, he drove an Alfa through dust and heat and learned what a driver had to endure. As a young man he also wrote short pieces for the sports newspaper La Gazzetta dello Sport, so he learned to put his thoughts into plain words as well as metal. He was fast, stubborn and quick with a pen. Yet the seat behind the wheel would not be his for life."
+      ],
+      "media": {
+        "src": "assets/images/stories/enzo-ferrari/targa-1920.jpg",
+        "alt": "Enzo Ferrari at the 1920 Targa Florio road race in Sicily.",
+        "caption": "Enzo Ferrari at the 1920 Targa Florio, early in his years as an Alfa Romeo driver.",
+        "credit": "Unknown author · Public domain · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "A Stable of His Own",
+      "paragraphs": [
+        "The win that turned his life came at the Circuito del Savio, a road race named for the Savio river in northern Italy. It was 1923, and Enzo was driving for Alfa Romeo. After the race he met Count Enrico Baracca and his wife, Paolina. Their son Francesco had been Italy's most famous fighter pilot in the First World War, and he had painted a black prancing horse on his aeroplane. Paolina Baracca told Enzo to put that horse on his cars. 'It will bring you good fortune,' she said. Enzo carried that gift for the rest of his days. That same year he married a woman from Turin, Laura Garello.",
+        "In 1929, with money from textile businessmen who loved motor racing, he set up his own team in Modena. He called it Scuderia Ferrari. Scuderia is the Italian word for a stable of horses. The team began with three Alfa Romeo cars, parts and a well-equipped workshop, so rich amateur drivers could turn up and race. Soon Enzo also hired the finest professionals of the day: Tazio Nuvolari, Achille Varzi and Giuseppe Campari. He chose the drivers himself and watched how they met danger. He still raced with them, but his own time in the cockpit was running out. He took second place at the Circuito delle Tre Province in August 1931. That was his last race.",
+        "The reason was his son. Enzo and Laura's only child, Alfredo, was born in January 1932. Everyone called him Dino. Enzo had loved the speed and the risk of the track, yet he gave up driving to be a father. From then on he would win races through other men's hands. The prancing horse first appeared on the team's Alfa Romeos in 1932. A year later, the Scuderia became Alfa Romeo's racing arm. The man who had once chased race cheques now picked the drivers, argued with the mechanics and paid the bills. He was building something that could outlast his own driving years."
+      ],
+      "media": {
+        "src": "assets/images/stories/enzo-ferrari/alfa-drivers.jpg",
+        "alt": "Alfa Romeo racing drivers Tazio Nuvolari, Luigi Arcangeli and Enzo Ferrari standing together with team manager Prospero Gianferrari, around 1929 to 1933.",
+        "caption": "Enzo Ferrari (seventh from left) with Tazio Nuvolari, Luigi Arcangeli and Alfa Romeo manager Prospero Gianferrari, between 1929 and 1933.",
+        "credit": "Prospero Gianferrari Archive · Public domain · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The Name They Took Away",
+      "paragraphs": [
+        "Success did not buy him peace with Alfa Romeo. The company wanted tighter control of its racing, and in 1937 it took over most of the Scuderia. Enzo was named head of Alfa's racing department, Alfa Corse. It was a desk job inside another man's house, and he did not stay long. At the end of 1939 he left. The contract he signed barred him from using the name Scuderia Ferrari for four years. He was just past 40, out on his own again, and his own name was locked away.",
+        "He answered by starting a new firm, Auto Avio Costruzioni, in the same Modena workshops. It made small engines for training aircraft and later hydraulic machine tools. On the side, he built a racing car he was not allowed to call by his own name. He hired Alberto Massimino, an engineer who had worked with him on his last Alfa cars, and they put two small eight-cylinder cars together in a few months. He called the car the 815, for its eight cylinders and engine size, and trusted one of the two to a young driver named Alberto Ascari. Both cars started the Mille Miglia of 1940, a long road race across Italy. Both broke down before the finish. The result was poor, but the message to Alfa Romeo was clear: he was still a builder of racing cars.",
+        "A wartime law pushed factories out of the cities, so Enzo moved his workshop to Maranello, a small village a few miles from Modena at the foot of the hills. Allied planes bombed the new factory twice, and he kept his men at work. By 1943 more than a hundred people worked there. He never moved the company back to the city. When the fighting ended, he sent for Gioacchino Colombo, an engineer he knew from Alfa Romeo, and asked for a twelve-cylinder racing engine. Colombo finished the plans in the winter of 1945. Enzo was ready at last to put his own name on the nose of a car, after years of working under other men's rules."
+      ]
+    },
+    {
+      "heading": "The First Red Car",
+      "paragraphs": [
+        "On 12 March 1947, Enzo took a low red car out onto the open road near Modena. It was the 125 S, the first car designed and built from start to finish under the Ferrari name. The number stood for the size of each of its twelve cylinders, and the engine came from Colombo's drawings. Enzo drove it himself on that first test. In May, at a Grand Prix, a major car race, in Rome, a Ferrari took its first victory under its own badge. Six wins came from fourteen races that season. The workshop was small and the money was tight, yet the red cars kept winning.",
+        "Those wins came against Alfa Romeo, the company that had cast him out. At Silverstone in 1951, Ferrari beat the Alfa Romeos in front of a British crowd. Enzo wept, and his words held both triumph and sorrow. 'I cried for joy,' he said, 'but my tears of enthusiasm were mixed with those of sorrow because I thought, today I have killed my mother.' Alfa Romeo had taught him his craft and given him his first chance. Beating it felt like cutting a tie that had fed him for thirty years.",
+        "The victories kept coming. A Ferrari won the Mille Miglia in 1948 and the 24 Hours of Le Mans in 1949. When the Formula One world championship, the top class of racing, began in 1950, Scuderia Ferrari was there from the first race. Alberto Ascari, the young driver Enzo had trusted with an 815, brought him world titles in the years that followed. Crowds cheered the red cars, but Enzo cared most about the men who built them. In an interview late in life he described his real work: he formed an idea in his head, then argued with his technicians until they found a way to make it real. He saw himself as a man who sold ideas and sent others to carry them out. 'What we do at Ferrari is elite work,' he said. 'You can't fit many men into it.'"
+      ],
+      "media": {
+        "src": "assets/images/stories/enzo-ferrari/125-s-1947.jpg",
+        "alt": "Enzo Ferrari beside the dashboard of the 1947 Ferrari 125 S, the first car built under his own name.",
+        "caption": "Enzo Ferrari with the dashboard of the 125 S, the first Ferrari car, in the spring of 1947.",
+        "credit": "Unknown photographer · Public domain · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "The Race Is Lost",
+      "paragraphs": [
+        "Dino grew up among the cars at Maranello. He attended courses at the University of Bologna, spent time in the factory workshop and helped design a sports racer, the 750 Monza. Father and son shared the same love of speed and machinery. Yet the boy was sick. Doctors first called it a kidney illness, then named it muscular dystrophy, a disease that slowly weakens the muscles and has no cure. Enzo tried to fight it the only way he knew. In his memoir he wrote that he made a table of the calories in Dino's food and kept daily notes on his blood and urine, as if he were tuning an engine. 'I had deluded myself — as fathers often do,' he wrote, 'that our attentions would help.' He had convinced himself that his son could be measured and managed like one of his cars.",
+        "One evening, father and son climbed a hill with a small radio to follow the 24 Hours of Le Mans from far away. Word came that a Ferrari had won the race. Years later Enzo wrote that the joy faded at once. All he could think of was that his son was slipping away from him. Dino died on 30 June 1956, at the age of 24. People close to Enzo said he spoke only four words: 'The race is lost.' The next day, at the French Grand Prix at Reims, the Ferrari drivers wore black armbands. Peter Collins won the race for them.",
+        "After that, the man they called the Old Man changed. He stopped wearing the prancing horse pin on his lapel and wore a plain black tie for years. He almost never went to a race again. The one exception came in the autumn of 1957, when he went to the Modena Grand Prix to hear a new V6, a six-cylinder engine, run, because Dino had worked on it. 'I have gone nowhere since my son died,' he told a visitor two decades later. 'If I go to see people, they have an opinion of me, ready-made.' The cars kept winning, and the portrait in his office stayed lit."
+      ],
+      "media": {
+        "src": "assets/images/stories/enzo-ferrari/enzo-laura.jpg",
+        "alt": "Enzo Ferrari with his wife, Laura Garello.",
+        "caption": "Enzo Ferrari with his wife, Laura Garello, mother of his son Dino.",
+        "credit": "Unknown author · Public domain · via Wikimedia Commons"
+      }
+    },
+    {
+      "heading": "Saturn and the Road",
+      "paragraphs": [
+        "The year after Dino died brought one day of triumph and one of horror. The Mille Miglia was a thousand-mile endurance race on public roads between Brescia and Rome, with crowds standing right beside the cars. Piero Taruffi, a veteran driver of 51, had entered it thirteen times without a win. He had promised his wife he would leave racing if he ever took the prize. Enzo knew Taruffi had made his debut in a Ferrari, gave him a 315 S and urged him to keep going when he began to tire. Taruffi won and kept his promise. Later that afternoon, near the village of Guidizzolo, Alfonso de Portago's Ferrari burst a tyre at high speed and flew into the spectators.",
+        "De Portago and his co-driver, Edmund Nelson, died, along with nine people watching from the roadside. Several were children. Enzo and Englebert, the company that made the tyres, were charged with manslaughter, and the case dragged on for years before it was dismissed. The government banned racing on public roads, and the Mille Miglia was never run again after 24 editions. Eugenio Castellotti, another young Ferrari driver, had already been killed in a test at Modena two months earlier. Newspapers turned on Enzo. A priest named Luigi Azzolini called him a modern Saturn devouring his sons, after the old painting of a father who eats his own children. The words stuck because so many young drivers had died in his cars.",
+        "He could have closed the racing team and walked away. He did the opposite. He wrote a memoir, *Le mie gioie terribili* — *My Terrible Joys* — and examined his own hunger for speed and what it had cost the people around him. 'Racing is a great mania to which one must sacrifice everything, without reticence, without hesitation,' he told *The Times* of London. He kept picking drivers by hand and sending them out onto the track. He never pretended the losses were small, and he never quit the sport that caused them."
+      ]
+    },
+    {
+      "heading": "The Next Victory",
+      "paragraphs": [
+        "By the early sixties, racing had grown too costly for a firm still small in road cars. Ford, the giant American car maker, opened talks to buy Ferrari in 1963. The offer was large, but Ford's plan would have left Enzo without full control of the company. Enzo would not sign away his racing team. He broke off the talks and walked away from the money. He had watched Alfa Romeo take charge of the Scuderia once, and he would not let another company own the one thing that mattered to him.",
+        "He found a partner closer to home instead. Fiat had already built a small six-cylinder engine for him, named Dino for his son. In 1969, Fiat bought half of Ferrari, while Enzo kept full control of the races. 'I sold out because I needed the money,' he told *Car* magazine later, 'and the cash was used to make certain that I would be completely independent of any third parties.' He said Fiat never interfered with the cars or the team. The factory grew from 500 workers to 1,250 within a few years, and he remained in charge of racing. He stayed on as president until 1977 and kept a say in the company to the end of his life.",
+        "Visitors to his office found a spare room with an almost empty desk, a glass prancing horse and Dino's portrait. He rarely travelled and gave few interviews. When Laura died in 1978, he acknowledged Piero, his son with Lina Lardi, and Piero took the family name and became his heir. Asked in 1986 whether any ambition remained at 88, Enzo relaxed and smiled. 'At Ferrari the most beautiful victory is always the next one,' he said.",
+        "He lived long enough to see his racing team win again in the seventies and early eighties, and to see Maranello grow into a worldwide name. Fiat's share rose to 90 percent in the year he died, and Piero was named his heir in his will. He died at his home in Modena on 14 August 1988, with Piero at his side. One of his last orders was to hold back the news until after a private funeral. The man who had spent his life in the roar of engines left quietly, in the city where his father had first taken him to watch a race eighty years before."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Enzo Ferrari",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Enzo-Ferrari",
+      "publishedDate": "2026",
+      "note": "Birth 18 February 1898 and death 14 August 1988, family relationships (Dino, Laura Garello, Piero and Lina Lardi), 1947 125 S, 1957 Mille Miglia, 1969 Fiat deal."
+    },
+    {
+      "title": "FERRARI, Enzo — Dizionario Biografico degli Italiani, Volume 46",
+      "publisher": "Treccani",
+      "url": "https://www.treccani.it/enciclopedia/enzo-ferrari_%28Dizionario-Biografico%29/",
+      "publishedDate": "1996",
+      "note": "Alfredo Ferrari's railway-axle workshop; 1916 deaths; Caniato and Tadini backing of Scuderia Ferrari 1929; 1939 four-year name ban; Tipo 815 and Ascari; 1943 Maranello; Ford talks 1963; 1958 Azzolini article. Notes birth as 20 February 1898, against Britannica's 18 February."
+    },
+    {
+      "title": "Enzo's dream: celebrating Enzo's birthday",
+      "publisher": "Ferrari",
+      "url": "https://www.ferrari.com/en-EN/magazine/articles/enzos-dream-celebrating-enzos-birthday",
+      "publishedDate": "2024-02-18",
+      "note": "1908 Coppa Florio with father Alfredo; 1919 CMN first race; 1923 Circuito del Savio and Countess Paolina Baracca's prancing horse; 1931 retirement after Circuito delle Tre Province."
+    },
+    {
+      "title": "Last Mille Miglia: Ferrari History",
+      "publisher": "Ferrari",
+      "url": "https://www.ferrari.com/en-EN/history/moments/1957/last-mille-miglia",
+      "publishedDate": "2019-06-15",
+      "note": "Piero Taruffi's 1957 victory and promise to his wife; Eugenio Castellotti's death in March 1957; Alfonso de Portago's crash and spectator deaths."
+    },
+    {
+      "title": "Enzo Ferrari — Under the Skin exhibition",
+      "publisher": "Design Museum, London",
+      "url": "https://designmuseum.org/exhibitions-and-displays/ferrari-under-the-skin/enzo-ferrari",
+      "publishedDate": "2018",
+      "note": "12 March 1947 first road test of the 125 S and the V12 engine."
+    },
+    {
+      "title": "The pride and passion of Enzo Ferrari (CAR archive, August 1977)",
+      "publisher": "CAR Magazine",
+      "url": "https://www.carmagazine.co.uk/features/opinion/keith-botsford/the-pride-and-passion-of-enzo-ferrari/",
+      "publishedDate": "1977-08",
+      "note": "First-hand interview: bare office with glass prancing horse and lit portrait of Dino; daily cemetery visits; 'I have gone nowhere since my son died'; quoted on selling to Fiat and on teamwork."
+    },
+    {
+      "title": "Enzo Ferrari interview",
+      "publisher": "Autosport",
+      "url": "https://www.autosport.com/f1/news/enzo-ferrari-interview-5053059/5053059/",
+      "publishedDate": "1986-06-01",
+      "note": "Dino's 30 June 1956 death; black armbands at Reims; plain black tie and abandoned lapel badge; only race attended after Dino's death; 'the most beautiful victory is always the next one'."
+    },
+    {
+      "title": "The Terrible Joys",
+      "publisher": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/1966/01/15/the-terrible-joys",
+      "publishedDate": "1966-01-15",
+      "note": "Winthrop Sargeant's profile: reported remark 'The race is lost' after Dino's death; the Dino name and Fiat manufacturing agreement."
+    },
+    {
+      "title": "A portrait of a unique colossus — 5 insights into Enzo Ferrari",
+      "publisher": "Formula 1",
+      "url": "https://www.formula1.com/en/latest/article/a-portrait-of-a-unique-f1-colossus-5-insights-into-enzo-ferrari-33-years-on.5tcm0Uws0Cym9xLBjNS4yt",
+      "publishedDate": "2021-08-14",
+      "note": "David Tremayne on the 1951 Silverstone win over Alfa Romeo and Enzo's quoted 'today I have killed my mother'."
+    },
+    {
+      "title": "Enzo Ferrari, Designer-Builder of Sports, Race Cars, Dies at 90",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1988-08-16-mn-688-story.html",
+      "publishedDate": "1988-08-16",
+      "note": "Death at home in Modena with Piero at his side; last order to withhold the news until after a private funeral."
+    },
+    {
+      "title": "Enzo Ferrari — Induction biography",
+      "publisher": "International Motorsports Hall of Fame",
+      "url": "https://www.motorsportshalloffame.com/inductees/enzo-ferrari/",
+      "publishedDate": "2020-09-24",
+      "note": "Alfredo Ferrari's metal business forging railway axles and the 6 September 1908 Coppa Florio outing with his sons."
+    },
+    {
+      "title": "Enzo Ferrari: The definitive biography of an icon",
+      "publisher": "Luca Dal Monte · porschecarshistory.com archive",
+      "url": "https://porschecarshistory.com/wp-content/old/biblio6/95/Enzo_Ferrari.pdf",
+      "publishedDate": "archive",
+      "note": "Dino's first kidney diagnosis and later muscular dystrophy; father and son listening to the Le Mans result on a portable radio and Enzo's memoir words about his son slipping away; Dino's 19 January 1932 birth and 30 June 1956 death."
+    },
+    {
+      "title": "Enzo Ferrari — quotations (from Gino Rancati, Enzo Ferrari: The Man, 1988, pp. 87–88)",
+      "publisher": "Wikiquote",
+      "url": "https://en.wikiquote.org/wiki/Enzo_Ferrari",
+      "publishedDate": "1988",
+      "note": "Enzo's own words on making a table of the calorific values of Dino's food and daily medical notes."
+    },
+    {
+      "title": "Enzo Ferrari",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Enzo_Ferrari",
+      "publishedDate": "2026",
+      "note": "1961 dismissal of the manslaughter charge after the 1957 Mille Miglia; Fiat's stake rising to 90% in 1988; Ford negotiation figure."
+    },
+    {
+      "title": "File:Enzo Ferrari Monza 1967.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Enzo_Ferrari_Monza_1967.jpg",
+      "publishedDate": "1967-09",
+      "note": "Hero image credit: Rainer W. Schlegelmilch, public domain (PD Italy / PD-1996); Monza pit lane, September 1967."
+    },
+    {
+      "title": "File:Enzo Ferrari, XI Targa Florio, 1920.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Enzo_Ferrari,_XI_Targa_Florio,_1920.jpg",
+      "publishedDate": "1920-10",
+      "note": "Image credit: unknown author, public domain; Enzo Ferrari at the 1920 Targa Florio."
+    },
+    {
+      "title": "File:Piloti Alfa Romeo 3.JPG",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Piloti_Alfa_Romeo_3.JPG",
+      "publishedDate": "1929–1933",
+      "note": "Image credit: Prospero Gianferrari Archive, public domain; Nuvolari, Arcangeli, Enzo Ferrari and Prospero Gianferrari."
+    },
+    {
+      "title": "File:Enzo Ferrari, 1947.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Enzo_Ferrari,_1947.jpg",
+      "publishedDate": "1947",
+      "note": "Image credit: unknown photographer, public domain; Enzo Ferrari and the dashboard of the 1947 Ferrari 125 S."
+    },
+    {
+      "title": "File:Ferrari Garello.jpg",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ferrari_Garello.jpg",
+      "publishedDate": "20th century",
+      "note": "Image credit: unknown author, public domain; Enzo Ferrari with his wife Laura Garello."
+    }
+  ],
+  "tags": ["Italy", "Modena", "Maranello", "motor racing", "Formula One", "Scuderia Ferrari", "business", "family", "resilience"],
+  "verified": true,
+  "verifiedAt": "2026-12-28"
+}

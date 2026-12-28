@@ -2714,5 +2714,35 @@
       "women-in-science"
     ],
     "verified": true
+  },
+  {
+    "id": 90,
+    "slug": "enzo-ferrari",
+    "personName": "Enzo Ferrari",
+    "title": "The Man Who Kept the Red Cars Running",
+    "shortDescription": "A boy from a Modena railway workshop built the most famous racing cars in the world, and spent a lifetime grieving the son he hoped would inherit them.",
+    "country": "Italy",
+    "state": "Emilia-Romagna",
+    "city": "Modena",
+    "category": [
+      "Business",
+      "Sport"
+    ],
+    "birthYear": 1898,
+    "deathYear": 1988,
+    "storyDate": "1898–1988",
+    "heroImage": "assets/images/stories/enzo-ferrari/portrait.jpg",
+    "tags": [
+      "Italy",
+      "Modena",
+      "Maranello",
+      "motor racing",
+      "Formula One",
+      "Scuderia Ferrari",
+      "business",
+      "family",
+      "resilience"
+    ],
+    "verified": true
   }
 ]
