@@ -2656,5 +2656,34 @@
       "AIDS awareness"
     ],
     "verified": true
+  },
+  {
+    "id": 88,
+    "slug": "jose-saramago",
+    "personName": "José Saramago",
+    "title": "The Boy Whose Name Came from a Weed",
+    "shortDescription": "A locksmith's son from a poor Portuguese village who spent nineteen years without publishing a book, left his country over a novel, and won the Nobel Prize.",
+    "country": "Portugal",
+    "state": "Ribatejo",
+    "city": "Azinhaga",
+    "category": [
+      "Literature",
+      "Resilience",
+      "Rags to Riches"
+    ],
+    "birthYear": 1922,
+    "deathYear": 2010,
+    "storyDate": "1922–2010",
+    "heroImage": "assets/images/stories/jose-saramago/portrait.jpg",
+    "tags": [
+      "Portugal",
+      "Literature",
+      "Rags to Riches",
+      "Nobel Prize",
+      "Resilience",
+      "Azinhaga",
+      "Lanzarote"
+    ],
+    "verified": true
   }
 ]
