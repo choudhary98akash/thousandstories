@@ -2802,5 +2802,34 @@
       "superstar"
     ],
     "verified": true
+  },
+  {
+    "id": 93,
+    "slug": "zlatan-ibrahimovic",
+    "personName": "Zlatan Ibrahimović",
+    "title": "The Boy Who Would Not Be Small",
+    "shortDescription": "From a poor housing estate in Malmö to football's biggest stages, Zlatan Ibrahimović turned hunger, anger and hard work into a one-of-a-kind career.",
+    "country": "Sweden",
+    "state": "Skåne",
+    "city": "Malmö",
+    "category": [
+      "Sport",
+      "Resilience"
+    ],
+    "birthYear": 1981,
+    "deathYear": null,
+    "storyDate": "1981–2023",
+    "heroImage": "assets/images/stories/zlatan-ibrahimovic/zlatan-ibrahimovic-la-galaxy-2019.jpg",
+    "tags": [
+      "zlatan ibrahimovic",
+      "sweden",
+      "football",
+      "malmo",
+      "ac milan",
+      "psg",
+      "manchester united",
+      "resilience"
+    ],
+    "verified": true
   }
 ]
