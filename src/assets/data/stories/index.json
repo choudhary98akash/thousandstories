@@ -2772,5 +2772,35 @@
       "Trust"
     ],
     "verified": true
+  },
+  {
+    "id": 92,
+    "slug": "nora-aunor",
+    "personName": "Nora Aunor",
+    "title": "The Girl by the Tracks",
+    "shortDescription": "Born poor in Iriga and selling water beside a train station, Nora Aunor sang her way to becoming the Philippines’ Superstar.",
+    "country": "Philippines",
+    "state": "Camarines Sur",
+    "city": "Iriga",
+    "category": [
+      "Film",
+      "Music",
+      "Resilience"
+    ],
+    "birthYear": 1953,
+    "deathYear": 2025,
+    "storyDate": "1953–2025",
+    "heroImage": "assets/images/stories/nora-aunor/nora-aunor-venice-2012.jpg",
+    "tags": [
+      "nora aunor",
+      "philippine cinema",
+      "himala",
+      "iriga",
+      "tawag ng tanghalan",
+      "national artist",
+      "rags to riches",
+      "superstar"
+    ],
+    "verified": true
   }
 ]
