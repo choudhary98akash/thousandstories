@@ -2862,6 +2862,37 @@
     "verified": true
   },
   {
+    "id": 95,
+    "slug": "james-brown",
+    "personName": "James Brown",
+    "title": "The Boy Who Made a Way",
+    "shortDescription": "A poor boy from a South Carolina shack went to prison, invented a new sound and became the Godfather of Soul.",
+    "country": "United States",
+    "state": "Georgia",
+    "city": "Augusta",
+    "category": [
+      "Music",
+      "Culture",
+      "Social Change"
+    ],
+    "birthYear": 1933,
+    "deathYear": 2006,
+    "storyDate": "1933–2006",
+    "heroImage": "assets/images/stories/james-brown/portrait.png",
+    "tags": [
+      "music",
+      "soul",
+      "funk",
+      "poverty",
+      "prison",
+      "civil rights",
+      "Augusta",
+      "Georgia",
+      "resilience"
+    ],
+    "verified": true
+  },
+  {
     "id": 96,
     "slug": "dwayne-johnson",
     "personName": "Dwayne Johnson",
