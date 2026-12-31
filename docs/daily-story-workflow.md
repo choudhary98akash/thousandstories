@@ -121,9 +121,14 @@ stories) and clear every `BLOCK`, then do the full human read below.
    prose carries that feeling. Use recorded words or visible actions. Never
    invent a thought or feeling, and never write an emotion the scene has not
    earned. Show it through what the person said or did.
-4. **Flow from scene to scene.** Each chapter opens by re-anchoring time and
-   place and ends on an image or consequence, not a statistic. No essay
-   transitions, no trophy counts, no source-conflict hedging in the prose.
+4. **Flow from scene to scene.** Each chapter opens on a sourced human moment
+   that re-anchors time and place, and ends on an image, quote or consequence
+   that hands off into the next chapter — never a statistic or an inventory
+   line. Check every boundary (end of chapter N → start of chapter N+1) for an
+   unexplained time jump or a cold start; bridge it in the prose. When sources
+   are thick in numbers and thin in scenes, lead with the human beat and keep
+   figures short and in its service. No essay transitions, no trophy counts,
+   no source-conflict hedging in the prose.
 5. **Relatability before information.** A reader who knows nothing about the
    person must care about what happens next. Read a chapter aloud: if they want
    to skip, rewrite it.
