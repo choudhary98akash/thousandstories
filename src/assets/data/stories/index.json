@@ -2831,5 +2831,34 @@
       "resilience"
     ],
     "verified": true
+  },
+  {
+    "id": 94,
+    "slug": "luiz-inacio-lula-da-silva",
+    "personName": "Luiz Inácio Lula da Silva",
+    "title": "The Boy With Borrowed Sandals",
+    "shortDescription": "A poor boy from Brazil's dry north-east lost a finger at work, led the union, went to prison, and became president four times.",
+    "country": "Brazil",
+    "state": "Pernambuco",
+    "city": "Caetés",
+    "category": [
+      "Politics",
+      "Labour",
+      "Resilience"
+    ],
+    "birthYear": 1945,
+    "storyDate": "1945–2026",
+    "heroImage": "assets/images/stories/luiz-inacio-lula-da-silva/lula-portrait-2003.jpg",
+    "tags": [
+      "Brazil",
+      "labour leader",
+      "metalworker",
+      "trade union",
+      "presidency",
+      "poverty",
+      "imprisonment",
+      "resilience"
+    ],
+    "verified": true
   }
 ]
