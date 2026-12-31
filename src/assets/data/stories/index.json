@@ -2860,5 +2860,32 @@
       "resilience"
     ],
     "verified": true
+  },
+  {
+    "id": 96,
+    "slug": "dwayne-johnson",
+    "personName": "Dwayne Johnson",
+    "title": "Seven Dollars and a Name",
+    "shortDescription": "Cut from football with seven dollars in his pocket, he turned arena boos into fame as The Rock, then left the ring to learn how to be an actor.",
+    "country": "United States",
+    "state": "California",
+    "city": "Hayward",
+    "category": [
+      "Sports",
+      "Resilience"
+    ],
+    "birthYear": 1972,
+    "storyDate": "1972–present",
+    "heroImage": "assets/images/stories/dwayne-johnson/portrait.jpg",
+    "tags": [
+      "wrestling",
+      "football",
+      "film",
+      "family",
+      "mental health",
+      "Hawaii",
+      "Samoan heritage"
+    ],
+    "verified": true
   }
 ]
