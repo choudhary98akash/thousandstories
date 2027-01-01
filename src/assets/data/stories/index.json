@@ -2945,5 +2945,32 @@
       "black-history"
     ],
     "verified": true
+  },
+  {
+    "id": 100,
+    "slug": "cristiano-ronaldo",
+    "personName": "Cristiano Ronaldo",
+    "title": "The Boy Who Handed Back the Shirt",
+    "shortDescription": "The son of a gardener and a cleaner from a poor part of Madeira left school at fourteen and became the biggest name in football — then handed back the shirt he had worn for 23 years.",
+    "country": "Portugal",
+    "state": "Madeira",
+    "city": "Funchal",
+    "category": [
+      "Sport",
+      "Resilience",
+      "Rags to Riches"
+    ],
+    "birthYear": 1985,
+    "storyDate": "1985–2026",
+    "heroImage": "assets/images/stories/cristiano-ronaldo/ronaldo-2026-world-cup.jpg",
+    "tags": [
+      "Football",
+      "Portugal",
+      "Madeira",
+      "Poverty",
+      "Self-made",
+      "Resilience"
+    ],
+    "verified": true
   }
 ]
