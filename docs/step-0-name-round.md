@@ -16,7 +16,9 @@ When the user asks for the next batch:
 
 Pitch 6–8 names at once, never one at a time.
 
-**1. Archetype filter — the default target is self-made ascent.** Prioritise
+**1. Archetype gate — HARD RULE (2027-01-01): the person must have become something out of nothing.** This is not a preference. Reject anyone whose start was comfortable, whose launch used family savings or family capital, or who came from an elite school or a secure elite career — no matter how famous they became or how real their later risks were (Jeff Bezos was rejected on this gate). Check the start first, before pitching or researching.
+
+Prioritise
 people who started with nothing and reached a national or global peak on their
 own work:
 - **Rags to riches** — a materially poor start, self-made, no family capital,
