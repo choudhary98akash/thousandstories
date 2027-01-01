@@ -2918,5 +2918,32 @@
       "Samoan heritage"
     ],
     "verified": true
+  },
+  {
+    "id": 98,
+    "slug": "misty-copeland",
+    "personName": "Misty Copeland",
+    "title": "The Girl Who Started Late",
+    "shortDescription": "A girl who grew up moving from place to place found ballet at thirteen on a basketball court, an age many teachers called too late. She kept going and became the first Black woman named a principal dancer at American Ballet Theatre.",
+    "country": "United States",
+    "state": "California",
+    "city": "San Pedro, Los Angeles",
+    "category": [
+      "Dance",
+      "Courage"
+    ],
+    "birthYear": 1982,
+    "storyDate": "1982-2025",
+    "heroImage": "assets/images/stories/misty-copeland/misty-copeland-portrait-philip-romano-2026.jpg",
+    "tags": [
+      "ballet",
+      "dance",
+      "poverty",
+      "perseverance",
+      "united-states",
+      "arts",
+      "black-history"
+    ],
+    "verified": true
   }
 ]
