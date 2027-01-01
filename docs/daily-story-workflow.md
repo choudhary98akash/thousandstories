@@ -20,6 +20,7 @@ index with `node scripts/build-story-index.mjs`.
   are NOT fixed templates. Typical arc (adjust to the life):
   1. Early life & family (detailed, grounded in places and dates)
   2. Education / formative years, and the path that changed everything
+  
   3. Hardships, failures, setbacks (rendered honestly, with facts)
   4. Major works / the defining achievement (substantial detail)
   5. Legacy & impact

@@ -2920,6 +2920,34 @@
     "verified": true
   },
   {
+    "id": 97,
+    "slug": "edmund-hillary",
+    "personName": "Edmund Hillary",
+    "title": "The Boy with His Head in the Clouds",
+    "shortDescription": "A barefoot boy from a small New Zealand beekeeping family climbed Everest, drove a farm tractor to the South Pole, and built schools for the Sherpa people.",
+    "country": "New Zealand",
+    "state": "Auckland",
+    "city": "Tuakau",
+    "category": [
+      "Adventure",
+      "Mountaineering",
+      "Humanitarian"
+    ],
+    "birthYear": 1919,
+    "deathYear": 2008,
+    "storyDate": "1919–2008",
+    "heroImage": "assets/images/stories/edmund-hillary/edmund-hillary-c1953-portrait.jpg",
+    "tags": [
+      "Mount Everest",
+      "Tenzing Norgay",
+      "Himalayan Trust",
+      "Antarctica",
+      "Sherpa",
+      "New Zealand"
+    ],
+    "verified": true
+  },
+  {
     "id": 98,
     "slug": "misty-copeland",
     "personName": "Misty Copeland",
