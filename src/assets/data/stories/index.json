@@ -2975,6 +2975,33 @@
     "verified": true
   },
   {
+    "id": 99,
+    "slug": "shania-twain",
+    "personName": "Shania Twain",
+    "title": "The Girl Who Sang After Midnight",
+    "shortDescription": "A poor girl in northern Ontario sang in bars after midnight to buy food for her family. After tragedy left her raising her younger brothers, she carried that same grit to Nashville and became one of the biggest singers in the world.",
+    "country": "Canada",
+    "state": "Ontario",
+    "city": "Timmins",
+    "category": [
+      "Music",
+      "Resilience"
+    ],
+    "birthYear": 1965,
+    "deathYear": null,
+    "storyDate": "1965–present",
+    "heroImage": "assets/images/stories/shania-twain/shania-twain-juno-2011.jpg",
+    "tags": [
+      "music",
+      "country music",
+      "canada",
+      "poverty",
+      "resilience",
+      "family"
+    ],
+    "verified": true
+  },
+  {
     "id": 100,
     "slug": "cristiano-ronaldo",
     "personName": "Cristiano Ronaldo",
