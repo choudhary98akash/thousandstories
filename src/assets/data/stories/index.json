@@ -3053,5 +3053,34 @@
       "India"
     ],
     "verified": true
+  },
+  {
+    "id": 102,
+    "slug": "yuri-gagarin",
+    "personName": "Yuri Gagarin",
+    "title": "The Boy Who Asked for a Telephone",
+    "shortDescription": "A carpenter's son from a poor Russian village became the first human being in space.",
+    "country": "Russia",
+    "state": "Smolensk Oblast",
+    "city": "Klushino",
+    "category": [
+      "Science",
+      "Courage",
+      "Rags to Riches"
+    ],
+    "birthYear": 1934,
+    "deathYear": 1968,
+    "storyDate": "1934–1968",
+    "heroImage": "assets/images/stories/yuri-gagarin/portrait.jpg",
+    "tags": [
+      "space",
+      "cosmonaut",
+      "first human in space",
+      "poverty",
+      "Soviet Union",
+      "courage",
+      "Vostok 1"
+    ],
+    "verified": true
   }
 ]
