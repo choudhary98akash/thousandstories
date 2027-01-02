@@ -111,17 +111,30 @@
         No stories match these filters. Try widening your search.
       </p>
       } @else {
-      <p class="result-count">
+      <p class="result-count" aria-live="polite">
         @let list = filteredStories();
+        Showing <span class="count">{{ visibleStories().length }}</span> of
         <span class="count">{{ list.length }}</span>
-        story{{ list.length === 1 ? '' : 's' }} found
+        story{{ list.length === 1 ? '' : 's' }}
       </p>
 
       <div class="story-grid">
-        @for (story of list; track story.id) {
+        @for (story of visibleStories(); track story.id) {
         <app-story-card [story]="story" />
         }
       </div>
+
+      @if (hasMore()) {
+      <div class="load-more" #loadMoreSentinel>
+        <p class="load-more-status">
+          {{ remainingCount() }} more story{{ remainingCount() === 1 ? '' : 's' }}
+          to explore
+        </p>
+        <button class="btn btn-ghost" type="button" (click)="loadMore()">
+          Load {{ remainingCount() < 20 ? remainingCount() : 20 }} more
+        </button>
+      </div>
+      }
       }
     </section>
     } @else if (activeView() === 'people') {

@@ -35,7 +35,7 @@ export class EbookBuilder {
         story.title.toLowerCase().includes(q) ||
         story.country.toLowerCase().includes(q) ||
         story.category.some((category) => category.toLowerCase().includes(q)) ||
-        story.tags.some((tag) => tag.toLowerCase().includes(q)),
+        (story.tags ?? []).some((tag) => tag.toLowerCase().includes(q)),
     );
   });
 

@@ -649,6 +649,14 @@
     "deathYear": 1919,
     "storyDate": "1882–1919",
     "heroImage": "assets/images/stories/madam-c-j-walker/portrait.jpg",
+    "tags": [
+      "entrepreneur",
+      "hair-care",
+      "business",
+      "women",
+      "villa-lewaro",
+      "civil-rights"
+    ],
     "verified": true
   },
   {
@@ -1460,7 +1468,14 @@
     "birthYear": 1925,
     "deathYear": 1984,
     "storyDate": "c. 1925–1984",
-    "heroImage": "assets/images/stories/ladi-kwali/portrait-1972.jpg"
+    "heroImage": "assets/images/stories/ladi-kwali/portrait-1972.jpg",
+    "tags": [
+      "potter",
+      "clay",
+      "ceramics",
+      "craft",
+      "nigeria"
+    ]
   },
   {
     "id": 46,
@@ -1478,7 +1493,14 @@
     "birthYear": 1924,
     "deathYear": 2015,
     "storyDate": "1924–2015",
-    "heroImage": "assets/images/stories/nek-chand/portrait-1984.jpg"
+    "heroImage": "assets/images/stories/nek-chand/portrait-1984.jpg",
+    "tags": [
+      "rock-garden",
+      "outsider-art",
+      "chandigarh",
+      "sculpture",
+      "recycled-materials"
+    ]
   },
   {
     "id": 47,

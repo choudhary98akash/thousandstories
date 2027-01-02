@@ -48,7 +48,7 @@ export class StoryService {
             (story.state?.toLowerCase().includes(q) ?? false) ||
             (story.city?.toLowerCase().includes(q) ?? false) ||
             story.category.some((c) => c.toLowerCase().includes(q)) ||
-            story.tags.some((t) => t.toLowerCase().includes(q)),
+            (story.tags ?? []).some((t) => t.toLowerCase().includes(q)),
         ),
       ),
     );

@@ -1,4 +1,12 @@
-import { Component, computed, inject, signal } from "@angular/core";
+import {
+  Component,
+  computed,
+  effect,
+  ElementRef,
+  inject,
+  signal,
+  viewChild,
+} from "@angular/core";
 import { ActivatedRoute, Router, RouterLink } from "@angular/router";
 import { StoryService } from "../../core/services/story.service";
 import { StorySummary } from "../../core/models/story.model";
@@ -17,6 +25,7 @@ interface Collection {
 }
 
 const VIEW_ORDER: readonly ExploreView[] = ["stories", "people", "collections"];
+const PAGE_SIZE = 20;
 
 function isExploreView(value: unknown): value is ExploreView {
   return (
@@ -44,6 +53,10 @@ export class Explore {
   readonly selectedCountry = signal<string>("");
   readonly query = signal("");
   readonly loading = signal(true);
+  readonly visibleCount = signal(PAGE_SIZE);
+  readonly loadMoreSentinel = viewChild<ElementRef<HTMLElement>>(
+    "loadMoreSentinel",
+  );
 
   readonly filteredStories = computed(() => {
     const q = this.query().trim().toLowerCase();
@@ -58,11 +71,23 @@ export class Explore {
         story.personName.toLowerCase().includes(q) ||
         story.title.toLowerCase().includes(q) ||
         story.country.toLowerCase().includes(q) ||
+        (story.state?.toLowerCase().includes(q) ?? false) ||
+        (story.city?.toLowerCase().includes(q) ?? false) ||
         story.category.some((c) => c.toLowerCase().includes(q)) ||
-        story.tags.some((t) => t.toLowerCase().includes(q));
+        (story.tags ?? []).some((t) => t.toLowerCase().includes(q));
       return matchesCategory && matchesCountry && matchesQuery;
     });
   });
+
+  readonly visibleStories = computed(() =>
+    this.filteredStories().slice(0, this.visibleCount()),
+  );
+  readonly hasMore = computed(
+    () => this.visibleStories().length < this.filteredStories().length,
+  );
+  readonly remainingCount = computed(() =>
+    Math.max(0, this.filteredStories().length - this.visibleStories().length),
+  );
 
   readonly people = computed<PersonEntry[]>(() => {
     const grouped = new Map<string, StorySummary[]>();
@@ -120,7 +145,41 @@ export class Explore {
       this.activeView.set(isExploreView(view) ? view : "stories");
       this.selectedCategory.set(params["category"] ?? "");
       this.selectedCountry.set(params["country"] ?? "");
+      this.resetPagination();
     });
+
+    effect((onCleanup) => {
+      const sentinel = this.loadMoreSentinel()?.nativeElement;
+      if (
+        !sentinel ||
+        !this.hasMore() ||
+        typeof IntersectionObserver === "undefined"
+      ) {
+        return;
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((entry) => entry.isIntersecting)) {
+            this.loadMore();
+          }
+        },
+        { rootMargin: "200px 0px" },
+      );
+      observer.observe(sentinel);
+      onCleanup(() => observer.disconnect());
+    });
+  }
+
+  loadMore(): void {
+    if (!this.hasMore()) {
+      return;
+    }
+    this.visibleCount.update((count) => count + PAGE_SIZE);
+  }
+
+  resetPagination(): void {
+    this.visibleCount.set(PAGE_SIZE);
   }
 
   viewLabel(view: ExploreView): string {
@@ -190,6 +249,7 @@ export class Explore {
     const target = event.target;
     if (target instanceof HTMLInputElement) {
       this.query.set(target.value);
+      this.resetPagination();
     }
   }
 
@@ -197,6 +257,7 @@ export class Explore {
     const target = event.target;
     if (target instanceof HTMLSelectElement) {
       this.selectedCategory.set(target.value);
+      this.resetPagination();
     }
   }
 
@@ -204,6 +265,7 @@ export class Explore {
     const target = event.target;
     if (target instanceof HTMLSelectElement) {
       this.selectedCountry.set(target.value);
+      this.resetPagination();
     }
   }
 
