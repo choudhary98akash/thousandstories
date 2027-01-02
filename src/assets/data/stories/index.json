@@ -649,14 +649,6 @@
     "deathYear": 1919,
     "storyDate": "1882–1919",
     "heroImage": "assets/images/stories/madam-c-j-walker/portrait.jpg",
-    "tags": [
-      "entrepreneur",
-      "hair-care",
-      "business",
-      "women",
-      "villa-lewaro",
-      "civil-rights"
-    ],
     "verified": true
   },
   {
@@ -1468,14 +1460,7 @@
     "birthYear": 1925,
     "deathYear": 1984,
     "storyDate": "c. 1925–1984",
-    "heroImage": "assets/images/stories/ladi-kwali/portrait-1972.jpg",
-    "tags": [
-      "potter",
-      "clay",
-      "ceramics",
-      "craft",
-      "nigeria"
-    ]
+    "heroImage": "assets/images/stories/ladi-kwali/portrait-1972.jpg"
   },
   {
     "id": 46,
@@ -1493,14 +1478,7 @@
     "birthYear": 1924,
     "deathYear": 2015,
     "storyDate": "1924–2015",
-    "heroImage": "assets/images/stories/nek-chand/portrait-1984.jpg",
-    "tags": [
-      "rock-garden",
-      "outsider-art",
-      "chandigarh",
-      "sculpture",
-      "recycled-materials"
-    ]
+    "heroImage": "assets/images/stories/nek-chand/portrait-1984.jpg"
   },
   {
     "id": 47,
@@ -3047,6 +3025,32 @@
       "Poverty",
       "Self-made",
       "Resilience"
+    ],
+    "verified": true
+  },
+  {
+    "id": 101,
+    "slug": "rajinikanth",
+    "personName": "Rajinikanth",
+    "title": "The Man Who Never Forgot the Bus",
+    "shortDescription": "A poor bus conductor in Bengaluru became one of India's biggest film stars — and gave his highest award back to the driver who believed in him.",
+    "country": "India",
+    "state": "Karnataka",
+    "city": "Bengaluru",
+    "category": [
+      "Film",
+      "Courage"
+    ],
+    "birthYear": 1950,
+    "storyDate": "1950–2025",
+    "heroImage": "assets/images/stories/rajinikanth/portrait.jpg",
+    "tags": [
+      "bus conductor",
+      "Bengaluru",
+      "Tamil cinema",
+      "rags to riches",
+      "friendship",
+      "India"
     ],
     "verified": true
   }
